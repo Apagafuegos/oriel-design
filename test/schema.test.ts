@@ -2,10 +2,10 @@ import { cpSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } f
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { afterEach, beforeEach, describe, expect, it } from "vitest";
+import { LOCALES } from "../build/locales.ts";
 import { REPO_ROOT } from "../build/paths.ts";
 import {
   describeError,
-  LOCALES,
   loadValidators,
   SCHEMA_NAMES,
   type SchemaName,

@@ -1,26 +1,11 @@
 import { existsSync, globSync, readFileSync } from "node:fs";
 import { basename, join } from "node:path";
 import { Ajv2020, type ErrorObject, type ValidateFunction } from "ajv/dist/2020.js";
+import { LOCALES } from "./locales.ts";
 import { isMain, REPO_ROOT } from "./paths.ts";
 
 export const SCHEMA_NAMES = ["locale", "scoring", "frames", "quirks", "vectors"] as const;
 export type SchemaName = (typeof SCHEMA_NAMES)[number];
-
-export const LOCALES = [
-  "en",
-  "es",
-  "de",
-  "fr",
-  "pt",
-  "it",
-  "nl",
-  "pl",
-  "ru",
-  "ja",
-  "zh",
-  "ko",
-  "tr",
-] as const;
 
 export interface ValidationResult {
   readonly checked: string[];

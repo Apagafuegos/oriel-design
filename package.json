@@ -20,6 +20,8 @@
     "tokens:parity": "node build/parity.ts",
     "icons:check": "node build/icons/check.ts",
     "icons:build": "node build/generate.ts icons",
+    "i18n:check": "node build/i18n/validate.ts",
+    "i18n:build": "node build/generate.ts i18n",
     "drift": "node build/drift.ts"
   },
   "devDependencies": {
