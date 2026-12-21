@@ -199,6 +199,10 @@ describe("shipped catalogs", () => {
     expect(Object.keys(catalogs.locales).sort()).toEqual([...LOCALES].sort());
   });
 
+  it("are ready for a release", () => {
+    expect(checkCatalogs(catalogs, { release: true })).toEqual([]);
+  });
+
   it("report the keys that fall back to English", () => {
     const { "action.save": _, ...ko } = catalogs.locales.ko ?? {};
     const report = coverage({ ...catalogs, locales: { ...catalogs.locales, ko } });
@@ -210,4 +214,12 @@ describe("shipped catalogs", () => {
 it("lists arguments in order of first use", () => {
   expect(argumentsOf(parseMessage("{b} and {a} and {b}"))).toEqual(["b", "a"]);
   expect(argumentsOf(parseMessage("{n, plural, one {# {a}} other {# {a}}}"))).toEqual(["n", "a"]);
+});
+
+describe("approval prompts", () => {
+  it.each(LOCALES)("keep the names in %s apart, so none can blend into the next", (locale) => {
+    const catalog = loadCatalogs().locales[locale] ?? {};
+    const adjacent = Object.entries(catalog).filter(([, text]) => /\}\s*\{/.test(text));
+    expect(adjacent.filter(([, text]) => !text.includes(", plural, "))).toEqual([]);
+  });
 });

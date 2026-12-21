@@ -46,7 +46,7 @@
   "agent.fill.exposure": "Een agent die deze pagina kan bedienen, kan ook lezen wat er is ingevuld.",
   "agent.fill.separateProfile": "Gebruik een apart browserprofiel voor agents.",
   "agent.request.title": "{agentName} wil een geheim gebruiken",
-  "agent.request.message": "Mag {agentName} {itemName} gebruiken op {host}?",
+  "agent.request.message": "Mag {agentName} het item ‘{itemName}’ gebruiken op {host}?",
   "agent.request.allowOnce": "Eén keer toestaan",
   "agent.request.deny": "Weigeren",
   "agent.stopped": "Agent gestopt. Deze kan je geheimen niet meer gebruiken.",

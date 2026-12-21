@@ -46,7 +46,7 @@
   "agent.fill.exposure": "Ein Agent, der diese Seite steuern kann, kann auch lesen, was ausgefüllt wurde.",
   "agent.fill.separateProfile": "Verwenden Sie für Agenten ein separates Browserprofil.",
   "agent.request.title": "{agentName} möchte ein Geheimnis verwenden",
-  "agent.request.message": "Darf {agentName} {itemName} auf {host} verwenden?",
+  "agent.request.message": "Darf {agentName} den Eintrag „{itemName}“ auf {host} verwenden?",
   "agent.request.allowOnce": "Einmal erlauben",
   "agent.request.deny": "Ablehnen",
   "agent.stopped": "Agent gestoppt. Er kann Ihre Geheimnisse nicht mehr verwenden.",

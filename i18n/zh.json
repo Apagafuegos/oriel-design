@@ -55,7 +55,7 @@
   "passkey.crossOrigin": "嵌入在 {topHost} 中的 {frameHost} 正在请求通行密钥。",
   "passkey.otherDevice": "使用其他设备或安全密钥",
   "passkey.verify": "{rpId} 要求验证是你本人。",
-  "export.warn.unencrypted": "此文件不会加密。任何获得它的人都能读取你的所有密码。",
+  "export.warn.unencrypted": "此文件不会被加密。任何获得它的人都能读取你的所有密码。",
   "export.warn.password": "如果没有文件密码，将无法再次打开此导出文件。",
   "export.confirm": "不加密导出",
   "import.deleteFile": "导入文件中包含可直接读取的密码。请立即删除该文件。",
