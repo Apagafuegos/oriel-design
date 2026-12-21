@@ -1,0 +1,10 @@
+[package]
+name = "pk-design-consumer"
+version = "0.0.0"
+edition = "2024"
+publish = false
+
+[dependencies]
+pk-theme = { path = "../release/pk-theme" }
+
+[workspace]

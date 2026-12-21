@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Fails to link when the library does not deliver its resources. -->
+    <application
+        android:icon="@drawable/pk_ic_item_login"
+        android:label="@string/pk_agent_fill_notice" />
+</manifest>

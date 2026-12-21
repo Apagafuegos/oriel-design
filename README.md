@@ -15,6 +15,7 @@ This repository publishes data and generated constants only. Components belong t
 | `build/`     | Generators and gates                                                                   |
 | `generated/` | Committed generator output. Never edit by hand                                         |
 | `packages/`  | Publish manifests per ecosystem                                                        |
+| `consumers/` | Sample consumers that CI builds against a published release                            |
 
 ## Development
 
@@ -118,3 +119,6 @@ Removing or renaming a token, an icon, a copy key or a copy argument needs a new
 before 1.0. `pnpm release:check v1.2.3` compares the tree with the previous tag, and
 `pnpm release:dry-run` builds the packages without releasing them. The Android package is skipped when
 `ANDROID_HOME` is not set.
+
+After a release, run the Consumers workflow with its tag. It checks the published files against
+`SHA256SUMS` and builds one sample per language from them.
