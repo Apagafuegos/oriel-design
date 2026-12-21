@@ -1,0 +1,144 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pk-design.invalid/lexicon/schema/scoring.schema.json",
+  "title": "Scoring weights",
+  "description": "Integer signal weights, thresholds and tie-break order shared by every classifier.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "dataVersion",
+    "acceptThreshold",
+    "ambiguityMargin",
+    "totpMaxLengthRange",
+    "tieBreak",
+    "weights"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "dataVersion": {
+      "description": "Incremented whenever a weight, threshold or tie-break rule changes.",
+      "type": "integer",
+      "minimum": 1
+    },
+    "acceptThreshold": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 1000
+    },
+    "ambiguityMargin": {
+      "description": "A lead below this margin over the runner-up kind is ambiguous.",
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 1000
+    },
+    "totpMaxLengthRange": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["min", "max"],
+      "properties": {
+        "min": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "max": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        }
+      }
+    },
+    "tieBreak": {
+      "const": ["explicitAutocomplete", "domOrder"]
+    },
+    "weights": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "autocompleteToken",
+        "quirkForceField",
+        "passwordType",
+        "inputModeOrType",
+        "labelStrong",
+        "ariaLabelOrPlaceholderStrong",
+        "nameOrIdStrong",
+        "weakKeyword",
+        "nearbyTextStrong",
+        "usernamePrecedesPassword",
+        "submitActionMatch",
+        "totpMaxLength",
+        "readonlyDisabledOrList"
+      ],
+      "properties": {
+        "autocompleteToken": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "quirkForceField": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "passwordType": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "inputModeOrType": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "labelStrong": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "ariaLabelOrPlaceholderStrong": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "nameOrIdStrong": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "weakKeyword": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "nearbyTextStrong": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "usernamePrecedesPassword": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "submitActionMatch": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "totpMaxLength": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 1000
+        },
+        "readonlyDisabledOrList": {
+          "type": "integer",
+          "minimum": -1000,
+          "maximum": -1
+        }
+      }
+    }
+  }
+}

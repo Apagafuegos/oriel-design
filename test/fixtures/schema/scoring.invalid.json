@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": 1,
+  "acceptThreshold": 60,
+  "ambiguityMargin": 10,
+  "totpMaxLengthRange": {
+    "min": 6,
+    "max": 8
+  },
+  "tieBreak": ["explicitAutocomplete", "domOrder"],
+  "weights": {
+    "autocompleteToken": 100,
+    "quirkForceField": 100,
+    "passwordType": 60,
+    "inputModeOrType": 35,
+    "labelStrong": 45.5,
+    "ariaLabelOrPlaceholderStrong": 35,
+    "nameOrIdStrong": 30,
+    "weakKeyword": 12,
+    "nearbyTextStrong": 15,
+    "usernamePrecedesPassword": 25,
+    "submitActionMatch": 15,
+    "totpMaxLength": 20,
+    "readonlyDisabledOrList": -40
+  }
+}

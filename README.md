@@ -24,5 +24,6 @@ Requires Node 24 and pnpm 12. Node runs the TypeScript in `build/` directly, so 
 pnpm install --frozen-lockfile
 pnpm lint
 pnpm typecheck
+pnpm validate            # schemas and lexicon data; --release also requires the full data set
 pnpm test
 ```

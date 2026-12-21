@@ -11,7 +11,8 @@
   "scripts": {
     "lint": "biome check .",
     "typecheck": "tsc --noEmit",
-    "test": "vitest run"
+    "test": "vitest run",
+    "validate": "node build/validate.ts"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.11",

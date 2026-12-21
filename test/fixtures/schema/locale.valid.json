@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "locale": "tr",
+  "script": "latin",
+  "fields": {
+    "username": {
+      "strong": ["örnek username"],
+      "weak": []
+    },
+    "email": {
+      "strong": ["örnek email"],
+      "weak": []
+    },
+    "phone": {
+      "strong": ["örnek phone"],
+      "weak": []
+    },
+    "currentPassword": {
+      "strong": ["şifre", "parola"],
+      "weak": ["pin"]
+    },
+    "newPassword": {
+      "strong": ["örnek newPassword"],
+      "weak": []
+    },
+    "confirmPassword": {
+      "strong": ["örnek confirmPassword"],
+      "weak": []
+    },
+    "totp": {
+      "strong": ["örnek totp"],
+      "weak": []
+    },
+    "cardholder": {
+      "strong": ["örnek cardholder"],
+      "weak": []
+    },
+    "cardNumber": {
+      "strong": ["örnek cardNumber"],
+      "weak": []
+    },
+    "cardExpMonth": {
+      "strong": ["örnek cardExpMonth"],
+      "weak": []
+    },
+    "cardExpYear": {
+      "strong": ["örnek cardExpYear"],
+      "weak": []
+    },
+    "cardExpCombined": {
+      "strong": ["örnek cardExpCombined"],
+      "weak": []
+    },
+    "cardCvv": {
+      "strong": ["örnek cardCvv"],
+      "weak": []
+    },
+    "givenName": {
+      "strong": ["örnek givenName"],
+      "weak": []
+    },
+    "familyName": {
+      "strong": ["örnek familyName"],
+      "weak": []
+    },
+    "fullName": {
+      "strong": ["örnek fullName"],
+      "weak": []
+    },
+    "company": {
+      "strong": ["örnek company"],
+      "weak": []
+    },
+    "addressLine1": {
+      "strong": ["örnek addressLine1"],
+      "weak": []
+    },
+    "addressLine2": {
+      "strong": ["örnek addressLine2"],
+      "weak": []
+    },
+    "city": {
+      "strong": ["örnek city"],
+      "weak": []
+    },
+    "region": {
+      "strong": ["örnek region"],
+      "weak": []
+    },
+    "postalCode": {
+      "strong": ["örnek postalCode"],
+      "weak": []
+    },
+    "country": {
+      "strong": ["örnek country"],
+      "weak": []
+    },
+    "nationalId": {
+      "strong": ["örnek nationalId"],
+      "weak": []
+    },
+    "apiKey": {
+      "strong": ["örnek apiKey"],
+      "weak": []
+    },
+    "apiSecret": {
+      "strong": ["örnek apiSecret"],
+      "weak": []
+    }
+  },
+  "actions": {
+    "signIn": ["giriş yap"],
+    "signUp": ["kaydol"],
+    "changePassword": ["şifre değiştir"],
+    "next": ["ileri"]
+  }
+}
