@@ -4,427 +4,427 @@
     "item.type.login": {
       "description": "Item type: user name and password for a site or app",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "item.type.passkey": {
       "description": "Item type: FIDO2 passkey. Use the term your platform vendor uses",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "item.type.apiKey": {
       "description": "Item type: key and secret for a programming interface",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "item.type.paymentCard": {
       "description": "Item type: credit or debit card",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "item.type.identity": {
       "description": "Item type: name, address and contact details of a person",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "item.type.secureNote": {
       "description": "Item type: encrypted free text",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "item.type.sshKey": {
       "description": "Item type: key pair for SSH",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "item.type.customField": {
       "description": "A field the user added to an item",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "item.type.attachment": {
       "description": "Encrypted file attached to an item",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "item.type.folder": {
       "description": "Personal folder that groups items",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "item.type.collection": {
       "description": "Group of items shared in an organization",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "item.type.send": {
       "description": "Product name for an ephemeral encrypted share. Keep it untranslated",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "vault.locked": {
       "description": "State label and tooltip",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "vault.unlocked": {
       "description": "State label and tooltip",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "vault.offline": {
       "description": "Banner while the server cannot be reached",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "vault.syncing": {
       "description": "State label during a sync",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "vault.conflictCopy": {
       "description": "Name of the copy kept when two devices changed the same item. {itemName} is the name of the item",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "action.save": {
       "description": "Button",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "action.update": {
       "description": "Button that replaces the stored value of an existing item",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "action.cancel": {
       "description": "Button that closes a dialog without doing anything",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "action.continue": {
       "description": "Button that proceeds after a warning",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "action.copy": {
       "description": "Button that copies a value to the clipboard",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "action.reveal": {
       "description": "Button that reveals a concealed password or secret",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "action.conceal": {
       "description": "Button that conceals a revealed password or secret",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "action.lock": {
       "description": "Button that locks the vault immediately",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "action.fill": {
       "description": "Button that fills the saved values into the form",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "unlock.title": {
       "description": "Title of the unlock screen. Password Keeper is the product name",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "unlock.masterPassword": {
       "description": "Field label. The one password that decrypts the vault",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "unlock.action": {
       "description": "Button that unlocks the vault",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "unlock.withBiometrics": {
       "description": "Button that starts the fingerprint or face prompt of the operating system",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "unlock.wrongPassword": {
       "description": "Error after a failed unlock",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "unlock.biometricsFailed": {
       "description": "Shown after too many failed biometric attempts",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "unlock.retryIn": {
       "description": "Delay after repeated wrong master passwords",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "unlock.noRecovery": {
       "description": "Shown when the master password is created or changed",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "reprompt.title": {
       "description": "Title of the extra verification for a protected item",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "reprompt.message": {
       "description": "Text of the extra verification. {itemName} is the name of the item",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "fill.confirm.crossOrigin": {
       "description": "Confirmation before filling a form embedded from another site. {frameHost} receives the data, {topHost} is in the address bar",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "fill.warn.insecure": {
       "description": "Warning before filling on an HTTP page. {host} is the site",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "fill.warn.originMismatch": {
       "description": "Warning when the site does not match the saved login",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "fill.confirm.action": {
       "description": "Button that fills despite a warning. Must read as the risky choice",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "fill.partial": {
       "description": "Notice after an incomplete fill",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "fill.noMatch": {
       "description": "Empty state of the suggestion menu",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "agent.fill.notice": {
       "description": "Notice shown whenever an AI agent filled a form. PK is the product abbreviation. The English text is fixed",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "agent.fill.stop": {
       "description": "Button in the agent-fill notice. Revokes the agent immediately",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "agent.fill.exposure": {
       "description": "States the limit of blind fill: the value is visible to scripts in the page",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "agent.fill.separateProfile": {
       "description": "Recommendation shown when agent fill is turned on",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "agent.request.title": {
       "description": "Title of the approval request. {agentName} is the name of the enrolled agent",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "agent.request.message": {
       "description": "Approval question. {itemName} is the vault item, {host} the target site",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "agent.request.allowOnce": {
       "description": "Button that approves exactly one use",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "agent.request.deny": {
       "description": "Default button that refuses the request",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "agent.stopped": {
       "description": "Confirmation after an agent was revoked",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "passkey.create.title": {
       "description": "Prompt when a site registers a passkey. {rpId} is the site the passkey belongs to",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "passkey.use.title": {
       "description": "Prompt when a site asks for a passkey",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "passkey.crossOrigin": {
       "description": "Shown when the request comes from an embedded page of another site",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "passkey.otherDevice": {
       "description": "Button that hands over to the passkey dialog of the browser or system",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "passkey.verify": {
       "description": "Shown when a site demands user verification",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "export.warn.unencrypted": {
       "description": "Warning before an unencrypted export",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "export.warn.password": {
       "description": "Warning before a password-protected export",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "export.confirm": {
       "description": "Button that writes the unencrypted file. Must read as the risky choice",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "import.deleteFile": {
       "description": "Shown after an import from an unencrypted file",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "import.itemsImported": {
       "description": "Result of an import",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "import.itemsSkipped": {
       "description": "Result of an import: entries that could not be read",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "clipboard.copied": {
       "description": "Notice after copying. {label} is the translated name of the field, such as Password",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "clipboard.clearsIn": {
       "description": "Notice after copying a secret",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "clipboard.cleared": {
       "description": "Notice after the secret was removed from the clipboard",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "clipboard.notCleared": {
       "description": "Warning when the secret could not be removed",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "clipboard.mayOverwrite": {
       "description": "Explains automatic clearing without permission to read the clipboard",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "save.new": {
       "description": "Prompt after signing in with a login that is not stored",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "save.update": {
       "description": "Prompt after signing in with a changed password",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "save.never": {
       "description": "Button that turns off save prompts for the current site",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "totp.code": {
       "description": "Label of a time-based one-time code",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "totp.expiresIn": {
       "description": "Remaining validity of a one-time code, also read by screen readers",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "error.vaultLocked": {
       "description": "Error VaultLocked: the operation needs an unlocked vault",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "error.userDenied": {
       "description": "Error UserDenied: the user refused, or did not answer in time",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "error.invalidRpId": {
       "description": "Error InvalidRpId: the passkey belongs to another site",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "error.originMismatch": {
       "description": "Error OriginMismatch",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "error.domainNotAllowed": {
       "description": "Error DomainNotAllowed: the target is outside the grant",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "error.grantExpired": {
       "description": "Error GrantExpired",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "error.principalRevoked": {
       "description": "Error PrincipalRevoked",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "error.accountMismatch": {
       "description": "Error when desktop and extension use different accounts",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "error.decryptionFailed": {
       "description": "Error when an encrypted item fails its integrity check",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "error.rollbackDetected": {
       "description": "Error RollbackDetected: possible replay of old data by the server",
       "tags": ["security"],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "error.unsupportedVersion": {
       "description": "Error UnsupportedEnvelopeVersion",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "error.sessionExpired": {
       "description": "Error when the server no longer accepts the session",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "error.offline": {
       "description": "Error for a failed network request",
       "tags": [],
-      "machine": []
+      "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     }
   }
 }
