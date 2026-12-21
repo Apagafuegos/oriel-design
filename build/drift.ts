@@ -1,16 +1,13 @@
 import { execFileSync } from "node:child_process";
 import { rmSync } from "node:fs";
 import { join } from "node:path";
-import { renderTokens, writeOutputs } from "./build-tokens.ts";
-import { REGENERATE_COMMAND } from "./formats/format.ts";
-import { FORMATS } from "./formats/index.ts";
+import { GENERATORS, generate, REGENERATE_COMMAND } from "./generate.ts";
 import { isMain, REPO_ROOT } from "./paths.ts";
-import { loadTokenFiles } from "./token-source.ts";
 
 /** Every path that only the generators may write. */
 export const GENERATED_PATHS = [
   "generated",
-  ...FORMATS.flatMap((format) => format.packageCopy ?? []),
+  ...GENERATORS.flatMap(({ owns }) => owns).filter((path) => !path.startsWith("generated/")),
 ];
 
 export interface DriftReport {
@@ -21,13 +18,17 @@ export interface DriftReport {
 
 /** Regenerates everything from an empty directory and compares the result with the git index. */
 export async function checkDrift(root = REPO_ROOT): Promise<DriftReport> {
-  // Render first, so that a failing build deletes nothing.
-  const outputs = await renderTokens(loadTokenFiles(root));
-  for (const path of GENERATED_PATHS) rmSync(join(root, path), { recursive: true, force: true });
-  writeOutputs(outputs, root);
-
+  const written = new Set(await generate(GENERATORS, root));
   const git = (...args: string[]) =>
-    execFileSync("git", [...args, "--", ...GENERATED_PATHS], { cwd: root, encoding: "utf8" });
+    execFileSync("git", [...args, "--", ...GENERATED_PATHS], {
+      cwd: root,
+      encoding: "utf8",
+      maxBuffer: 64 * 1024 * 1024,
+    });
+  // No generator owns `generated/` itself, so files left there by nobody are removed here.
+  const present = git("ls-files", "--cached", "--others").split("\n").filter(Boolean);
+  for (const file of present) if (!written.has(file)) rmSync(join(root, file), { force: true });
+
   const changed = git("diff", "--name-only");
   // `git diff` is silent about files that nobody committed, including ignored ones.
   const untracked = git("ls-files", "--others");

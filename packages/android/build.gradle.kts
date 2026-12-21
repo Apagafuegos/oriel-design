@@ -15,6 +15,7 @@ android {
 
     sourceSets.named("main") {
         kotlin.directories.add("../../generated/kotlin")
+        res.directories.add("../../generated/android/res")
     }
 }
 

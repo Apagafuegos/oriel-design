@@ -1,6 +1,7 @@
 import { expect, it } from "vitest";
-import { BuildError, renderTokens } from "../build/build-tokens.ts";
+import { renderTokens } from "../build/build-tokens.ts";
 import { readDump } from "../build/dump.ts";
+import { BuildError } from "../build/errors.ts";
 import { cssFormat } from "../build/formats/css.ts";
 import { sourceLeaves } from "../build/leaves.ts";
 import { runStyleDictionary } from "../build/style-dictionary.ts";

@@ -4,3 +4,5 @@
 generated/** linguist-generated
 packages/pk-theme/src/tokens.rs linguist-generated
 packages/apple/Sources/PkDesign/PkTokens.swift linguist-generated
+packages/apple/Sources/PkDesign/Resources/Icons.xcassets/** linguist-generated
+packages/pk-theme/src/icons.rs linguist-generated

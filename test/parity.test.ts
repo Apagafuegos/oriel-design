@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { BuildError, renderTokens } from "../build/build-tokens.ts";
+import { renderTokens } from "../build/build-tokens.ts";
+import { BuildError } from "../build/errors.ts";
 import { FORMATS } from "../build/formats/index.ts";
 import { compareDumps, expectedDumps, readCommittedDumps } from "../build/parity.ts";
 import { loadTokenFiles, PLATFORMS, type Platform } from "../build/token-source.ts";

@@ -1,20 +1,12 @@
-import { mkdirSync, writeFileSync } from "node:fs";
-import { dirname, join } from "node:path";
 import { DUMP_FILE, expectedDump, readDump } from "./dump.ts";
+import { BuildError } from "./errors.ts";
 import type { PlatformFormat } from "./formats/format.ts";
 import { FORMATS } from "./formats/index.ts";
 import { sourceLeaves } from "./leaves.ts";
 import { lintTokens } from "./lint-tokens.ts";
 import { compareDump } from "./parity.ts";
-import { isMain, REPO_ROOT } from "./paths.ts";
 import { runStyleDictionary } from "./style-dictionary.ts";
-import { loadTokenFiles, type TokenFile } from "./token-source.ts";
-
-export class BuildError extends Error {
-  constructor(problems: readonly string[]) {
-    super(problems.join("\n"));
-  }
-}
+import type { TokenFile } from "./token-source.ts";
 
 /** Returns the content of every output file by repository-relative path. */
 export async function renderTokens(
@@ -38,24 +30,4 @@ export async function renderTokens(
   }
   if (differences.length > 0) throw new BuildError(differences);
   return outputs;
-}
-
-export function writeOutputs(outputs: ReadonlyMap<string, string>, root = REPO_ROOT): void {
-  for (const [file, content] of outputs) {
-    const path = join(root, file);
-    mkdirSync(dirname(path), { recursive: true });
-    writeFileSync(path, content);
-  }
-}
-
-if (isMain(import.meta.url)) {
-  try {
-    const outputs = await renderTokens(loadTokenFiles());
-    writeOutputs(outputs);
-    console.log(`tokens:build: ${outputs.size} files written`);
-  } catch (error) {
-    if (!(error instanceof BuildError)) throw error;
-    console.error(error.message);
-    process.exitCode = 1;
-  }
 }

@@ -9,7 +9,24 @@
 #[rustfmt::skip]
 mod tokens;
 
+#[rustfmt::skip]
+mod icons;
+
 pub use tokens::*;
+
+/// Returns the SVG document of a semantic icon such as `item.login`.
+///
+/// The shapes use `currentColor`, so they take the text color of the element that draws them.
+#[must_use]
+pub fn icon(name: &str) -> Option<&'static str> {
+    let index = icons::ICONS.binary_search_by(|(key, _)| (*key).cmp(name));
+    index.ok().map(|index| icons::ICONS[index].1)
+}
+
+/// Every semantic icon name, sorted.
+pub fn icon_names() -> impl Iterator<Item = &'static str> {
+    icons::ICONS.iter().map(|(name, _)| *name)
+}
 
 /// An sRGB color with straight (not premultiplied) alpha.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
@@ -108,6 +125,15 @@ mod tests {
             Some(&"JetBrains Mono")
         );
         assert!(typography::SECRET.font_features.contains(&("calt", 0)));
+    }
+
+    #[test]
+    fn finds_every_icon_by_its_semantic_name() {
+        assert!(icon_names().is_sorted());
+        for name in icon_names() {
+            assert!(icon(name).is_some_and(|svg| svg.contains("currentColor")));
+        }
+        assert_eq!(icon("item.unknown"), None);
     }
 
     #[test]

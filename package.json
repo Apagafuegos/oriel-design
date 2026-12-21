@@ -15,19 +15,23 @@
     "validate": "node build/validate.ts",
     "tokens:lint": "node build/lint-tokens.ts",
     "tokens:contrast": "node build/contrast.ts",
-    "tokens:build": "node build/build-tokens.ts",
-    "build": "pnpm tokens:build",
+    "tokens:build": "node build/generate.ts tokens",
+    "build": "node build/generate.ts",
     "tokens:parity": "node build/parity.ts",
+    "icons:check": "node build/icons/check.ts",
+    "icons:build": "node build/generate.ts icons",
     "drift": "node build/drift.ts"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
+    "@resvg/resvg-js": "2.6.2",
     "@types/node": "24.19.5",
     "ajv": "8.20.0",
     "lucide-static": "1.94.0",
     "style-dictionary": "4.4.0",
     "svg2vectordrawable": "2.9.1",
     "svgo": "4.1.0",
+    "tldts": "7.6.9",
     "typescript": "5.9.3",
     "vitest": "5.1.2"
   }
