@@ -1,0 +1,222 @@
+{
+  "font": {
+    "family": {
+      "interface": {
+        "$type": "fontFamily",
+        "$value": ["Inter", "system-ui", "sans-serif"],
+        "$description": "Interface text. Inter on the extension and desktop, Roboto Flex on Android, SF Pro on Apple.",
+        "$extensions": {
+          "com.pk.design": {
+            "platforms": {
+              "kotlin": ["Roboto Flex", "sans-serif"],
+              "swift": ["SF Pro", "Helvetica Neue"]
+            }
+          }
+        }
+      },
+      "secret": {
+        "$type": "fontFamily",
+        "$value": ["JetBrains Mono", "ui-monospace", "monospace"],
+        "$description": "Passwords, keys and codes. JetBrains Mono everywhere, then the platform monospace.",
+        "$extensions": {
+          "com.pk.design": {
+            "platforms": {
+              "kotlin": ["JetBrains Mono", "monospace"],
+              "swift": ["JetBrains Mono", "Menlo"]
+            }
+          }
+        }
+      }
+    },
+    "size": {
+      "xs": {
+        "$type": "dimension",
+        "$value": "12px",
+        "$description": "12 px text at the default scale."
+      },
+      "sm": {
+        "$type": "dimension",
+        "$value": "13px",
+        "$description": "13 px text at the default scale."
+      },
+      "md": {
+        "$type": "dimension",
+        "$value": "14px",
+        "$description": "14 px text at the default scale."
+      },
+      "lg": {
+        "$type": "dimension",
+        "$value": "16px",
+        "$description": "16 px text at the default scale."
+      },
+      "xl": {
+        "$type": "dimension",
+        "$value": "20px",
+        "$description": "20 px text at the default scale."
+      },
+      "xxl": {
+        "$type": "dimension",
+        "$value": "28px",
+        "$description": "28 px text at the default scale."
+      }
+    },
+    "weight": {
+      "regular": {
+        "$type": "fontWeight",
+        "$value": 400,
+        "$description": "Body text."
+      },
+      "medium": {
+        "$type": "fontWeight",
+        "$value": 500,
+        "$description": "Labels and large secrets."
+      },
+      "semibold": {
+        "$type": "fontWeight",
+        "$value": 600,
+        "$description": "Titles and emphasis."
+      },
+      "bold": {
+        "$type": "fontWeight",
+        "$value": 700,
+        "$description": "Display text."
+      }
+    },
+    "lineHeight": {
+      "tight": {
+        "$type": "number",
+        "$value": 1.2,
+        "$description": "Display text."
+      },
+      "snug": {
+        "$type": "number",
+        "$value": 1.35,
+        "$description": "Titles and captions."
+      },
+      "normal": {
+        "$type": "number",
+        "$value": 1.5,
+        "$description": "Body text and secrets."
+      }
+    }
+  },
+  "typography": {
+    "caption": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.interface}",
+        "fontSize": "{font.size.xs}",
+        "fontWeight": "{font.weight.regular}",
+        "lineHeight": "{font.lineHeight.snug}",
+        "letterSpacing": "0px"
+      },
+      "$description": "Hints, timestamps and metadata."
+    },
+    "label": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.interface}",
+        "fontSize": "{font.size.sm}",
+        "fontWeight": "{font.weight.medium}",
+        "lineHeight": "{font.lineHeight.snug}",
+        "letterSpacing": "0px"
+      },
+      "$description": "Field labels, buttons and tabs."
+    },
+    "body": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.interface}",
+        "fontSize": "{font.size.md}",
+        "fontWeight": "{font.weight.regular}",
+        "lineHeight": "{font.lineHeight.normal}",
+        "letterSpacing": "0px"
+      },
+      "$description": "Default text."
+    },
+    "bodyStrong": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.interface}",
+        "fontSize": "{font.size.md}",
+        "fontWeight": "{font.weight.semibold}",
+        "lineHeight": "{font.lineHeight.normal}",
+        "letterSpacing": "0px"
+      },
+      "$description": "Emphasized default text and item names."
+    },
+    "title": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.interface}",
+        "fontSize": "{font.size.lg}",
+        "fontWeight": "{font.weight.semibold}",
+        "lineHeight": "{font.lineHeight.snug}",
+        "letterSpacing": "0px"
+      },
+      "$description": "Section and dialog titles."
+    },
+    "heading": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.interface}",
+        "fontSize": "{font.size.xl}",
+        "fontWeight": "{font.weight.semibold}",
+        "lineHeight": "{font.lineHeight.snug}",
+        "letterSpacing": "0px"
+      },
+      "$description": "Screen headings."
+    },
+    "display": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.interface}",
+        "fontSize": "{font.size.xxl}",
+        "fontWeight": "{font.weight.bold}",
+        "lineHeight": "{font.lineHeight.tight}",
+        "letterSpacing": "0px"
+      },
+      "$description": "Onboarding and unlock headline."
+    },
+    "secret": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.secret}",
+        "fontSize": "{font.size.md}",
+        "fontWeight": "{font.weight.regular}",
+        "lineHeight": "{font.lineHeight.normal}",
+        "letterSpacing": "0px"
+      },
+      "$description": "Secret values. Ligatures are off so every character stays distinct.",
+      "$extensions": {
+        "com.pk.design": {
+          "fontFeatures": {
+            "liga": 0,
+            "clig": 0,
+            "calt": 0
+          }
+        }
+      }
+    },
+    "secretLarge": {
+      "$type": "typography",
+      "$value": {
+        "fontFamily": "{font.family.secret}",
+        "fontSize": "{font.size.xl}",
+        "fontWeight": "{font.weight.medium}",
+        "lineHeight": "{font.lineHeight.normal}",
+        "letterSpacing": "1px"
+      },
+      "$description": "One-time codes and secrets shown enlarged. Ligatures are off.",
+      "$extensions": {
+        "com.pk.design": {
+          "fontFeatures": {
+            "liga": 0,
+            "clig": 0,
+            "calt": 0
+          }
+        }
+      }
+    }
+  }
+}

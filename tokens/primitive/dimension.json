@@ -1,0 +1,213 @@
+{
+  "space": {
+    "x0": {
+      "$type": "dimension",
+      "$value": "0px",
+      "$description": "No space."
+    },
+    "x1": {
+      "$type": "dimension",
+      "$value": "4px",
+      "$description": "1 spacing unit of 4 px."
+    },
+    "x2": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$description": "2 spacing units of 4 px."
+    },
+    "x3": {
+      "$type": "dimension",
+      "$value": "12px",
+      "$description": "3 spacing units of 4 px."
+    },
+    "x4": {
+      "$type": "dimension",
+      "$value": "16px",
+      "$description": "4 spacing units of 4 px."
+    },
+    "x5": {
+      "$type": "dimension",
+      "$value": "20px",
+      "$description": "5 spacing units of 4 px."
+    },
+    "x6": {
+      "$type": "dimension",
+      "$value": "24px",
+      "$description": "6 spacing units of 4 px."
+    },
+    "x8": {
+      "$type": "dimension",
+      "$value": "32px",
+      "$description": "8 spacing units of 4 px."
+    },
+    "x10": {
+      "$type": "dimension",
+      "$value": "40px",
+      "$description": "10 spacing units of 4 px."
+    },
+    "x12": {
+      "$type": "dimension",
+      "$value": "48px",
+      "$description": "12 spacing units of 4 px."
+    },
+    "x16": {
+      "$type": "dimension",
+      "$value": "64px",
+      "$description": "16 spacing units of 4 px."
+    }
+  },
+  "radius": {
+    "none": {
+      "$type": "dimension",
+      "$value": "0px",
+      "$description": "Square corners."
+    },
+    "sm": {
+      "$type": "dimension",
+      "$value": "4px",
+      "$description": "Badges and checkboxes."
+    },
+    "md": {
+      "$type": "dimension",
+      "$value": "6px",
+      "$description": "Buttons and inputs."
+    },
+    "lg": {
+      "$type": "dimension",
+      "$value": "8px",
+      "$description": "Cards and menus."
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "12px",
+      "$description": "Dialogs and sheets."
+    },
+    "full": {
+      "$type": "dimension",
+      "$value": "9999px",
+      "$description": "Pills and circles."
+    }
+  },
+  "stroke": {
+    "thin": {
+      "$type": "dimension",
+      "$value": "1px",
+      "$description": "Dividers and control borders."
+    },
+    "focus": {
+      "$type": "dimension",
+      "$value": "2px",
+      "$description": "Focus ring thickness."
+    },
+    "focusOffset": {
+      "$type": "dimension",
+      "$value": "2px",
+      "$description": "Gap between a control and its focus ring."
+    }
+  },
+  "target": {
+    "pointer": {
+      "$type": "dimension",
+      "$value": "24px",
+      "$description": "Minimum interactive target for pointer clients (WCAG 2.2, 2.5.8)."
+    },
+    "touchAndroid": {
+      "$type": "dimension",
+      "$value": "48px",
+      "$description": "Minimum touch target on Android."
+    },
+    "touchApple": {
+      "$type": "dimension",
+      "$value": "44px",
+      "$description": "Minimum touch target on Apple platforms."
+    }
+  },
+  "elevation": {
+    "none": {
+      "$type": "shadow",
+      "$value": {
+        "color": "{color.blackAlpha.20}",
+        "offsetX": "0px",
+        "offsetY": "0px",
+        "blur": "0px",
+        "spread": "0px"
+      },
+      "$description": "Flat, no visible shadow."
+    },
+    "low": {
+      "$type": "shadow",
+      "$value": {
+        "color": "{color.blackAlpha.20}",
+        "offsetX": "0px",
+        "offsetY": "1px",
+        "blur": "2px",
+        "spread": "0px"
+      },
+      "$description": "Raised cards and sticky headers."
+    },
+    "medium": {
+      "$type": "shadow",
+      "$value": {
+        "color": "{color.blackAlpha.20}",
+        "offsetX": "0px",
+        "offsetY": "4px",
+        "blur": "12px",
+        "spread": "0px"
+      },
+      "$description": "Menus and popovers."
+    },
+    "high": {
+      "$type": "shadow",
+      "$value": {
+        "color": "{color.blackAlpha.30}",
+        "offsetX": "0px",
+        "offsetY": "12px",
+        "blur": "32px",
+        "spread": "0px"
+      },
+      "$description": "Dialogs and the quick launcher."
+    }
+  },
+  "layer": {
+    "base": {
+      "$type": "number",
+      "$value": 0,
+      "$description": "Normal content."
+    },
+    "sticky": {
+      "$type": "number",
+      "$value": 100,
+      "$description": "Sticky headers and toolbars."
+    },
+    "dropdown": {
+      "$type": "number",
+      "$value": 200,
+      "$description": "Menus, selects and popovers."
+    },
+    "scrim": {
+      "$type": "number",
+      "$value": 300,
+      "$description": "Backdrop behind modal content."
+    },
+    "dialog": {
+      "$type": "number",
+      "$value": 400,
+      "$description": "Modal dialogs and sheets."
+    },
+    "toast": {
+      "$type": "number",
+      "$value": 500,
+      "$description": "Transient notices."
+    },
+    "tooltip": {
+      "$type": "number",
+      "$value": 600,
+      "$description": "Tooltips."
+    },
+    "pageOverlay": {
+      "$type": "number",
+      "$value": 2147483647,
+      "$description": "Extension overlay on third-party pages, the largest z-index browsers accept."
+    }
+  }
+}
