@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 1,
+  "locale": "en",
+  "vectors": [
+    {
+      "id": "en-001",
+      "input": {
+        "tag": "input",
+        "type": "text",
+        "name": "userName",
+        "autocomplete": "username"
+      },
+      "expected": {
+        "tokens": {
+          "name": ["user", "name"]
+        },
+        "kind": "username",
+        "score": 130,
+        "veto": null
+      }
+    },
+    {
+      "id": "en-002",
+      "input": {
+        "tag": "input",
+        "type": "text",
+        "name": "userName",
+        "autocomplete": "username"
+      },
+      "expected": {
+        "tokens": {
+          "name": ["user", "name"]
+        },
+        "kind": "username",
+        "score": 130,
+        "veto": null
+      }
+    },
+    {
+      "id": "en-003",
+      "input": {
+        "tag": "input",
+        "type": "text",
+        "name": "userName",
+        "autocomplete": "username"
+      },
+      "expected": {
+        "tokens": {
+          "name": ["user", "name"]
+        },
+        "kind": "username",
+        "score": 130,
+        "veto": null
+      }
+    },
+    {
+      "id": "en-004",
+      "input": {
+        "tag": "input",
+        "type": "text",
+        "name": "userName",
+        "autocomplete": "username"
+      },
+      "expected": {
+        "tokens": {
+          "name": ["user", "name"]
+        },
+        "kind": "username",
+        "score": 130,
+        "veto": null
+      }
+    },
+    {
+      "id": "en-005",
+      "input": {
+        "tag": "input",
+        "type": "text",
+        "name": "userName",
+        "autocomplete": "username"
+      },
+      "expected": {
+        "tokens": {
+          "name": ["user", "name"]
+        },
+        "kind": "username",
+        "score": 130,
+        "veto": null
+      }
+    },
+    {
+      "id": "en-006",
+      "input": {
+        "tag": "input",
+        "type": "text",
+        "name": "userName",
+        "autocomplete": "username"
+      },
+      "expected": {
+        "tokens": {
+          "name": ["user", "name"]
+        },
+        "kind": "username",
+        "score": 130,
+        "veto": null
+      }
+    },
+    {
+      "id": "en-007",
+      "input": {
+        "tag": "input",
+        "type": "text",
+        "name": "userName",
+        "autocomplete": "username"
+      },
+      "expected": {
+        "tokens": {
+          "name": ["user", "name"]
+        },
+        "kind": "username",
+        "score": 130,
+        "veto": null
+      }
+    },
+    {
+      "id": "en-008",
+      "input": {
+        "tag": "input",
+        "type": "text",
+        "name": "userName",
+        "autocomplete": "username"
+      },
+      "expected": {
+        "tokens": {
+          "name": ["user", "name"]
+        },
+        "kind": "username",
+        "score": 130,
+        "veto": null
+      }
+    },
+    {
+      "id": "en-009",
+      "input": {
+        "tag": "input",
+        "type": "text",
+        "name": "userName",
+        "autocomplete": "username"
+      },
+      "expected": {
+        "tokens": {
+          "name": ["user", "name"]
+        },
+        "kind": "username",
+        "score": 130,
+        "veto": null
+      }
+    },
+    {
+      "id": "en-010",
+      "input": {
+        "tag": "input",
+        "type": "text",
+        "name": "userName",
+        "autocomplete": "username"
+      },
+      "expected": {
+        "tokens": {
+          "name": ["user", "name"]
+        },
+        "kind": "username",
+        "score": 130,
+        "veto": null
+      }
+    },
+    {
+      "id": "en-011",
+      "input": {
+        "tag": "input",
+        "type": "text",
+        "name": "userName",
+        "autocomplete": "username"
+      },
+      "expected": {
+        "tokens": {
+          "name": ["user", "name"]
+        },
+        "kind": "username",
+        "score": 130,
+        "veto": null
+      }
+    },
+    {
+      "id": "en-012",
+      "input": {
+        "tag": "input",
+        "type": "text",
+        "name": "userName",
+        "autocomplete": "username"
+      },
+      "expected": {
+        "tokens": {
+          "name": ["user", "name"]
+        },
+        "kind": "username",
+        "score": 130,
+        "veto": null
+      }
+    },
+    {
+      "id": "en-013",
+      "input": {
+        "tag": "input",
+        "type": "text",
+        "name": "userName",
+        "autocomplete": "username"
+      },
+      "expected": {
+        "tokens": {
+          "name": ["user", "name"]
+        },
+        "kind": "username",
+        "score": 130,
+        "veto": null
+      }
+    },
+    {
+      "id": "en-014",
+      "input": {
+        "tag": "input",
+        "type": "text",
+        "name": "userName",
+        "autocomplete": "username"
+      },
+      "expected": {
+        "tokens": {
+          "name": ["user", "name"]
+        },
+        "kind": "username",
+        "score": 130,
+        "veto": null
+      }
+    },
+    {
+      "id": "en-015",
+      "input": {
+        "tag": "input",
+        "type": "text",
+        "name": "userName",
+        "autocomplete": "username"
+      },
+      "expected": {
+        "tokens": {
+          "name": ["user", "name"]
+        },
+        "kind": "username",
+        "score": 130,
+        "veto": null
+      }
+    },
+    {
+      "id": "en-016",
+      "input": {
+        "tag": "input",
+        "type": "search",
+        "label": "Search"
+      },
+      "expected": {
+        "tokens": {
+          "label": ["search"]
+        },
+        "kind": null,
+        "score": 0,
+        "veto": "search"
+      }
+    },
+    {
+      "id": "en-017",
+      "input": {
+        "tag": "input",
+        "type": "search",
+        "label": "Search"
+      },
+      "expected": {
+        "tokens": {
+          "label": ["search"]
+        },
+        "kind": null,
+        "score": 0,
+        "veto": "search"
+      }
+    },
+    {
+      "id": "en-018",
+      "input": {
+        "tag": "input",
+        "type": "search",
+        "label": "Search"
+      },
+      "expected": {
+        "tokens": {
+          "label": ["search"]
+        },
+        "kind": null,
+        "score": 0,
+        "veto": "search"
+      }
+    },
+    {
+      "id": "en-019",
+      "input": {
+        "tag": "input",
+        "type": "search",
+        "label": "Search"
+      },
+      "expected": {
+        "tokens": {
+          "label": ["search"]
+        },
+        "kind": null,
+        "score": 0,
+        "veto": "search"
+      }
+    }
+  ]
+}

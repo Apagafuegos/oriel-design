@@ -1,0 +1,112 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pk-design.invalid/lexicon/schema/quirks.schema.json",
+  "title": "Site quirks",
+  "description": "Declarative per-site corrections. A quirk cannot express code or relax a security check: unknown properties are rejected.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "quirks"],
+  "properties": {
+    "schemaVersion": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "quirks": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/quirk"
+      }
+    }
+  },
+  "$defs": {
+    "quirk": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "site", "fixture", "issue"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^Q-\\d{4}$"
+        },
+        "site": {
+          "$ref": "common.schema.json#/$defs/hostname"
+        },
+        "path": {
+          "description": "Regular expression matched against the URL path.",
+          "type": "string",
+          "maxLength": 200,
+          "pattern": "^\\^"
+        },
+        "fields": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["selector", "kind"],
+            "properties": {
+              "selector": {
+                "$ref": "common.schema.json#/$defs/selector"
+              },
+              "kind": {
+                "$ref": "common.schema.json#/$defs/fieldKind"
+              }
+            }
+          }
+        },
+        "ignore": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "common.schema.json#/$defs/selector"
+          }
+        },
+        "strategy": {
+          "enum": ["native", "insertText", "keystroke"]
+        },
+        "events": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "enum": ["focus", "keydown", "keyup", "input", "change", "blur"]
+          }
+        },
+        "submit": {
+          "$ref": "common.schema.json#/$defs/selector"
+        },
+        "step": {
+          "enum": ["identifier", "password", "totp"]
+        },
+        "fixture": {
+          "description": "Regression fixture in the pk-extension corpus.",
+          "type": "string",
+          "pattern": "^quirk-\\d{4}$"
+        },
+        "issue": {
+          "type": "string",
+          "pattern": "^#[1-9]\\d*$"
+        }
+      },
+      "anyOf": [
+        {
+          "required": ["fields"]
+        },
+        {
+          "required": ["ignore"]
+        },
+        {
+          "required": ["strategy"]
+        },
+        {
+          "required": ["events"]
+        },
+        {
+          "required": ["submit"]
+        },
+        {
+          "required": ["step"]
+        }
+      ]
+    }
+  }
+}

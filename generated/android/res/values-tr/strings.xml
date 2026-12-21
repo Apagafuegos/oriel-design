@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Do not edit. Generated from i18n/ by `pnpm i18n:build`. -->
+<resources>
+    <string name="pk_item_type_login">Giriş bilgisi</string>
+    <string name="pk_item_type_passkey">Geçiş anahtarı</string>
+    <string name="pk_item_type_api_key">API anahtarı</string>
+    <string name="pk_item_type_payment_card">Ödeme kartı</string>
+    <string name="pk_item_type_identity">Kimlik</string>
+    <string name="pk_item_type_secure_note">Güvenli not</string>
+    <string name="pk_item_type_ssh_key">SSH anahtarı</string>
+    <string name="pk_item_type_custom_field">Özel alan</string>
+    <string name="pk_item_type_attachment">Ek</string>
+    <string name="pk_item_type_folder">Klasör</string>
+    <string name="pk_item_type_collection">Koleksiyon</string>
+    <string name="pk_item_type_send">Send</string>
+    <string name="pk_vault_locked">Kasa kilitli</string>
+    <string name="pk_vault_unlocked">Kasanın kilidi açık</string>
+    <string name="pk_vault_offline">Çevrimdışı. Son eşitlenen veriler gösteriliyor.</string>
+    <string name="pk_vault_syncing">Eşitleniyor…</string>
+    <string name="pk_vault_conflict_copy">%1$s (çakışan kopya)</string>
+    <string name="pk_action_save">Kaydet</string>
+    <string name="pk_action_update">Güncelle</string>
+    <string name="pk_action_cancel">İptal</string>
+    <string name="pk_action_continue">Devam et</string>
+    <string name="pk_action_copy">Kopyala</string>
+    <string name="pk_action_reveal">Göster</string>
+    <string name="pk_action_conceal">Gizle</string>
+    <string name="pk_action_lock">Şimdi kilitle</string>
+    <string name="pk_action_fill">Doldur</string>
+    <string name="pk_unlock_title">Password Keeper kilidini aç</string>
+    <string name="pk_unlock_master_password">Ana parola</string>
+    <string name="pk_unlock_action">Kilidi aç</string>
+    <string name="pk_unlock_with_biometrics">Biyometriyle kilidi aç</string>
+    <string name="pk_unlock_wrong_password">Ana parola yanlış. Yeniden deneyin.</string>
+    <string name="pk_unlock_biometrics_failed">Biyometrik kilit açma başarısız oldu. Ana parolanızı girin.</string>
+    <plurals name="pk_unlock_retry_in">
+        <item quantity="one">Çok fazla deneme yapıldı. %1$d saniye sonra yeniden deneyin.</item>
+        <item quantity="other">Çok fazla deneme yapıldı. %1$d saniye sonra yeniden deneyin.</item>
+    </plurals>
+    <string name="pk_unlock_no_recovery">Ana parolanızı hiç kimse kurtaramaz. Güvenli bir yerde saklayın.</string>
+    <string name="pk_reprompt_title">Siz olduğunuzu doğrulayın</string>
+    <string name="pk_reprompt_message">%1$s korunuyor. Devam etmek için ana parolanızı girin veya biyometri kullanın.</string>
+    <string name="pk_fill_confirm_cross_origin">Bu form %1$s sitesine ait, ancak siz %2$s sitesindesiniz. Formu yalnızca %1$s sitesine güveniyorsanız doldurun.</string>
+    <string name="pk_fill_warn_insecure">%1$s bağlantısı güvenli değil. Ağdaki başka kişiler gönderdiklerinizi okuyabilir.</string>
+    <string name="pk_fill_warn_origin_mismatch">Bu giriş bilgisi %2$s için değil, %1$s için kaydedildi. Bu bir kimlik avı sitesi olabilir.</string>
+    <string name="pk_fill_confirm_action">Yine de doldur</string>
+    <string name="pk_fill_partial">Bazı alanlar doldurulamadı.</string>
+    <string name="pk_fill_no_match">Bu site için kayıtlı giriş bilgisi yok</string>
+    <string name="pk_agent_fill_notice">PK üzerinden ajan tarafından dolduruldu</string>
+    <string name="pk_agent_fill_stop">Ajanı durdur</string>
+    <string name="pk_agent_fill_exposure">Bu sayfayı denetleyebilen bir ajan, doldurulan bilgileri de okuyabilir.</string>
+    <string name="pk_agent_fill_separate_profile">Ajanlar için ayrı bir tarayıcı profili kullanın.</string>
+    <string name="pk_agent_request_title">%1$s gizli bir bilgiyi kullanmak istiyor</string>
+    <string name="pk_agent_request_message">%1$s ajanının %3$s sitesinde %2$s öğesini kullanmasına izin verilsin mi?</string>
+    <string name="pk_agent_request_allow_once">Bir kez izin ver</string>
+    <string name="pk_agent_request_deny">Reddet</string>
+    <string name="pk_agent_stopped">Ajan durduruldu. Gizli bilgilerinizi artık kullanamaz.</string>
+    <string name="pk_passkey_create_title">%1$s için geçiş anahtarı kaydedilsin mi?</string>
+    <string name="pk_passkey_use_title">%1$s sitesinde geçiş anahtarıyla oturum açılsın mı?</string>
+    <string name="pk_passkey_cross_origin">%2$s içine yerleştirilmiş %1$s bir geçiş anahtarı istiyor.</string>
+    <string name="pk_passkey_other_device">Başka bir cihaz veya güvenlik anahtarı kullan</string>
+    <string name="pk_passkey_verify">%1$s siz olduğunuzu doğrulamanızı istiyor.</string>
+    <string name="pk_export_warn_unencrypted">Bu dosya şifrelenmeyecek. Dosyayı ele geçiren herkes tüm parolalarınızı okuyabilir.</string>
+    <string name="pk_export_warn_password">Dosya parolası olmadan bu dışa aktarma dosyası bir daha açılamaz.</string>
+    <string name="pk_export_confirm">Şifrelemeden dışa aktar</string>
+    <string name="pk_import_delete_file">İçe aktarma dosyası parolalarınızı okunabilir biçimde içeriyor. Dosyayı şimdi silin.</string>
+    <plurals name="pk_import_items_imported">
+        <item quantity="one">%1$d öğe içe aktarıldı</item>
+        <item quantity="other">%1$d öğe içe aktarıldı</item>
+    </plurals>
+    <plurals name="pk_import_items_skipped">
+        <item quantity="one">%1$d öğe atlandı</item>
+        <item quantity="other">%1$d öğe atlandı</item>
+    </plurals>
+    <string name="pk_clipboard_copied">%1$s kopyalandı</string>
+    <plurals name="pk_clipboard_clears_in">
+        <item quantity="one">Pano %1$d saniye sonra temizlenecek.</item>
+        <item quantity="other">Pano %1$d saniye sonra temizlenecek.</item>
+    </plurals>
+    <string name="pk_clipboard_cleared">Pano temizlendi</string>
+    <string name="pk_clipboard_not_cleared">Pano temizlenemedi. Hâlâ gizli bir bilgi içeriyor olabilir.</string>
+    <string name="pk_clipboard_may_overwrite">Panoyu temizlemek, daha sonra kopyaladığınız bir şeyi de silebilir.</string>
+    <string name="pk_save_new">Bu giriş bilgisi kaydedilsin mi?</string>
+    <string name="pk_save_update">Kayıtlı parola güncellensin mi?</string>
+    <string name="pk_save_never">Bu site için asla</string>
+    <string name="pk_totp_code">Tek kullanımlık kod</string>
+    <plurals name="pk_totp_expires_in">
+        <item quantity="one">%1$d saniye içinde sona eriyor</item>
+        <item quantity="other">%1$d saniye içinde sona eriyor</item>
+    </plurals>
+    <string name="pk_error_vault_locked">Devam etmek için kasanızın kilidini açın.</string>
+    <string name="pk_error_user_denied">İstek reddedildi.</string>
+    <string name="pk_error_invalid_rp_id">Bu sitenin bu geçiş anahtarını kullanmasına izin verilmiyor.</string>
+    <string name="pk_error_origin_mismatch">Site bu öğeyle eşleşmiyor. Hiçbir şey doldurulmadı.</string>
+    <string name="pk_error_domain_not_allowed">Ajanın bu gizli bilgiyi bu sitede kullanmasına izin verilmiyor.</string>
+    <string name="pk_error_grant_expired">Ajanın izninin süresi doldu.</string>
+    <string name="pk_error_principal_revoked">Bu ajanın erişimi iptal edildi.</string>
+    <string name="pk_error_account_mismatch">Uygulama ve uzantı farklı hesaplarda oturum açmış.</string>
+    <string name="pk_error_decryption_failed">Bu öğenin şifresi çözülemedi. Öğe bozulmuş veya değiştirilmiş olabilir.</string>
+    <string name="pk_error_rollback_detected">Sunucu, bu cihazda zaten bulunandan daha eski veriler gönderdi. Eşitleme durduruldu.</string>
+    <string name="pk_error_unsupported_version">Bu veriler için Password Keeper uygulamasının daha yeni bir sürümü gerekiyor.</string>
+    <string name="pk_error_session_expired">Oturumunuzun süresi doldu. Yeniden oturum açın.</string>
+    <string name="pk_error_offline">Sunucuya ulaşılamıyor. Bağlantınızı kontrol edin.</string>
+</resources>

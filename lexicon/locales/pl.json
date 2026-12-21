@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "locale": "pl",
+  "script": "latin",
+  "fields": {
+    "username": {
+      "strong": [
+        "nazwa użytkownika",
+        "użytkownik",
+        "login",
+        "identyfikator",
+        "nazwa konta",
+        "login lub email"
+      ],
+      "weak": ["konto", "numer klienta"]
+    },
+    "email": {
+      "strong": ["adres email", "adres mailowy", "poczta elektroniczna"],
+      "weak": []
+    },
+    "phone": {
+      "strong": ["telefon", "numer telefonu", "nr telefonu", "komórka", "numer komórki"],
+      "weak": []
+    },
+    "currentPassword": {
+      "strong": [
+        "hasło",
+        "obecne hasło",
+        "aktualne hasło",
+        "bieżące hasło",
+        "dotychczasowe hasło",
+        "stare hasło"
+      ],
+      "weak": []
+    },
+    "newPassword": {
+      "strong": ["nowe hasło", "utwórz hasło", "ustaw hasło", "wybierz hasło"],
+      "weak": []
+    },
+    "confirmPassword": {
+      "strong": [
+        "potwierdź hasło",
+        "potwierdzenie hasła",
+        "powtórz hasło",
+        "hasło ponownie",
+        "wpisz ponownie hasło",
+        "potwierdź nowe hasło",
+        "powtórz nowe hasło"
+      ],
+      "weak": []
+    },
+    "totp": {
+      "strong": [
+        "kod weryfikacyjny",
+        "kod jednorazowy",
+        "kod sms",
+        "kod autoryzacyjny",
+        "kod uwierzytelniający",
+        "kod potwierdzający",
+        "hasło jednorazowe"
+      ],
+      "weak": ["kod", "kod bezpieczeństwa"]
+    },
+    "cardholder": {
+      "strong": [
+        "posiadacz karty",
+        "właściciel karty",
+        "imię i nazwisko na karcie",
+        "imię i nazwisko posiadacza karty",
+        "nazwisko na karcie"
+      ],
+      "weak": []
+    },
+    "cardNumber": {
+      "strong": ["numer karty", "nr karty", "karta kredytowa", "karta płatnicza"],
+      "weak": ["karta"]
+    },
+    "cardExpMonth": {
+      "strong": ["miesiąc ważności", "miesiąc wygaśnięcia"],
+      "weak": ["miesiąc"]
+    },
+    "cardExpYear": {
+      "strong": ["rok ważności", "rok wygaśnięcia"],
+      "weak": ["rok"]
+    },
+    "cardExpCombined": {
+      "strong": ["data ważności", "termin ważności", "data wygaśnięcia", "ważna do", "mm rr"],
+      "weak": []
+    },
+    "cardCvv": {
+      "strong": ["kod bezpieczeństwa", "kod zabezpieczający", "kod cvv", "kod cvc"],
+      "weak": []
+    },
+    "givenName": {
+      "strong": ["imię"],
+      "weak": []
+    },
+    "familyName": {
+      "strong": ["nazwisko"],
+      "weak": []
+    },
+    "fullName": {
+      "strong": ["imię i nazwisko", "nazwisko i imię"],
+      "weak": []
+    },
+    "company": {
+      "strong": ["firma", "nazwa firmy", "przedsiębiorstwo"],
+      "weak": []
+    },
+    "addressLine1": {
+      "strong": ["ulica", "adres", "ulica i numer domu"],
+      "weak": []
+    },
+    "addressLine2": {
+      "strong": ["numer mieszkania", "nr mieszkania", "mieszkanie"],
+      "weak": ["lokal", "numer domu"]
+    },
+    "city": {
+      "strong": ["miasto", "miejscowość"],
+      "weak": []
+    },
+    "region": {
+      "strong": ["województwo", "powiat"],
+      "weak": []
+    },
+    "postalCode": {
+      "strong": ["kod pocztowy"],
+      "weak": []
+    },
+    "country": {
+      "strong": ["kraj", "państwo"],
+      "weak": []
+    },
+    "nationalId": {
+      "strong": ["pesel", "nip", "numer dowodu"],
+      "weak": ["paszport"]
+    },
+    "apiKey": {
+      "strong": ["klucz api", "token dostępu", "klucz dostępu"],
+      "weak": []
+    },
+    "apiSecret": {
+      "strong": ["tajny klucz", "klucz tajny", "sekret klienta"],
+      "weak": ["sekret"]
+    }
+  },
+  "actions": {
+    "signIn": ["zaloguj", "logowanie"],
+    "signUp": ["zarejestruj", "rejestracja", "utwórz konto", "załóż konto"],
+    "changePassword": ["zmień hasło", "zmiana hasła", "zresetuj hasło"],
+    "next": ["dalej", "kontynuuj", "następny"]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "quirks": [
+    {
+      "id": "Q-0001",
+      "site": "example.com",
+      "path": "^/login",
+      "fields": [
+        {
+          "selector": "#loginId",
+          "kind": "username"
+        }
+      ],
+      "ignore": ["#fake-user"],
+      "strategy": "native",
+      "events": ["input", "change", "blur"],
+      "submit": "button[data-login]",
+      "step": "identifier",
+      "fixture": "quirk-0001",
+      "issue": "#123",
+      "skipVisibilityCheck": true
+    }
+  ]
+}

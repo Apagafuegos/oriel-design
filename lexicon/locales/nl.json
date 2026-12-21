@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "locale": "nl",
+  "script": "latin",
+  "fields": {
+    "username": {
+      "strong": [
+        "gebruikersnaam",
+        "gebruiker",
+        "inlognaam",
+        "loginnaam",
+        "accountnaam",
+        "gebruikersnaam of email",
+        "email of telefoonnummer"
+      ],
+      "weak": ["klantnummer"]
+    },
+    "email": {
+      "strong": ["emailadres", "mailadres"],
+      "weak": []
+    },
+    "phone": {
+      "strong": ["telefoonnummer", "telefoon", "mobiel", "mobiele nummer", "gsm"],
+      "weak": []
+    },
+    "currentPassword": {
+      "strong": ["wachtwoord", "huidig wachtwoord", "huidige wachtwoord", "oud wachtwoord"],
+      "weak": []
+    },
+    "newPassword": {
+      "strong": [
+        "nieuw wachtwoord",
+        "nieuwe wachtwoord",
+        "kies een wachtwoord",
+        "maak een wachtwoord",
+        "wachtwoord aanmaken"
+      ],
+      "weak": []
+    },
+    "confirmPassword": {
+      "strong": [
+        "wachtwoord bevestigen",
+        "bevestig wachtwoord",
+        "bevestig je wachtwoord",
+        "herhaal wachtwoord",
+        "herhaal je wachtwoord",
+        "wachtwoord herhalen",
+        "bevestig nieuw wachtwoord",
+        "herhaal nieuw wachtwoord"
+      ],
+      "weak": []
+    },
+    "totp": {
+      "strong": [
+        "verificatiecode",
+        "eenmalige code",
+        "bevestigingscode",
+        "inlogcode",
+        "authenticatiecode",
+        "controlecode",
+        "eenmalig wachtwoord"
+      ],
+      "weak": ["beveiligingscode"]
+    },
+    "cardholder": {
+      "strong": [
+        "kaarthouder",
+        "naam kaarthouder",
+        "naam van de kaarthouder",
+        "naam op de kaart",
+        "naam op kaart"
+      ],
+      "weak": []
+    },
+    "cardNumber": {
+      "strong": ["kaartnummer", "creditcardnummer", "nummer van de kaart"],
+      "weak": ["kaart"]
+    },
+    "cardExpMonth": {
+      "strong": ["vervalmaand", "vervaldatum maand"],
+      "weak": ["maand"]
+    },
+    "cardExpYear": {
+      "strong": ["vervaljaar", "vervaldatum jaar"],
+      "weak": ["jaar"]
+    },
+    "cardExpCombined": {
+      "strong": ["vervaldatum", "verloopdatum", "geldig tot", "mm jj"],
+      "weak": []
+    },
+    "cardCvv": {
+      "strong": ["beveiligingscode", "veiligheidscode", "kaartverificatiecode", "cvc code"],
+      "weak": []
+    },
+    "givenName": {
+      "strong": ["voornaam", "roepnaam"],
+      "weak": []
+    },
+    "familyName": {
+      "strong": ["achternaam", "familienaam"],
+      "weak": []
+    },
+    "fullName": {
+      "strong": [
+        "volledige naam",
+        "voor en achternaam",
+        "voornaam en achternaam",
+        "uw naam",
+        "je naam"
+      ],
+      "weak": ["naam"]
+    },
+    "company": {
+      "strong": ["bedrijf", "bedrijfsnaam", "naam bedrijf"],
+      "weak": []
+    },
+    "addressLine1": {
+      "strong": ["adres", "straat", "straatnaam", "straat en huisnummer", "adresregel 1"],
+      "weak": []
+    },
+    "addressLine2": {
+      "strong": ["toevoeging", "huisnummer toevoeging", "adresregel 2"],
+      "weak": ["huisnummer"]
+    },
+    "city": {
+      "strong": ["plaats", "woonplaats", "stad"],
+      "weak": []
+    },
+    "region": {
+      "strong": ["provincie", "gewest", "regio"],
+      "weak": []
+    },
+    "postalCode": {
+      "strong": ["postcode"],
+      "weak": []
+    },
+    "country": {
+      "strong": ["land"],
+      "weak": []
+    },
+    "nationalId": {
+      "strong": ["bsn", "burgerservicenummer", "rijksregisternummer"],
+      "weak": ["paspoort"]
+    },
+    "apiKey": {
+      "strong": ["api sleutel", "toegangstoken", "toegangssleutel"],
+      "weak": []
+    },
+    "apiSecret": {
+      "strong": ["geheime sleutel", "clientgeheim"],
+      "weak": ["geheim"]
+    }
+  },
+  "actions": {
+    "signIn": ["inloggen", "aanmelden"],
+    "signUp": ["registreren", "account aanmaken", "account maken", "inschrijven"],
+    "changePassword": ["wachtwoord wijzigen", "wijzig wachtwoord", "wachtwoord veranderen"],
+    "next": ["volgende", "doorgaan", "verder"]
+  }
+}

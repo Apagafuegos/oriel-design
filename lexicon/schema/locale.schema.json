@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pk-design.invalid/lexicon/schema/locale.schema.json",
+  "title": "Locale vocabulary",
+  "description": "Keywords for every supported field kind and action in one language.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "locale", "script", "fields", "actions"],
+  "properties": {
+    "schemaVersion": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "locale": {
+      "$ref": "common.schema.json#/$defs/locale"
+    },
+    "script": {
+      "description": "Writing system. Keywords with CJK characters match as substrings, all others at token boundaries.",
+      "enum": ["latin", "cyrillic", "cjk"]
+    },
+    "fields": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "username",
+        "email",
+        "phone",
+        "currentPassword",
+        "newPassword",
+        "confirmPassword",
+        "totp",
+        "cardholder",
+        "cardNumber",
+        "cardExpMonth",
+        "cardExpYear",
+        "cardExpCombined",
+        "cardCvv",
+        "givenName",
+        "familyName",
+        "fullName",
+        "company",
+        "addressLine1",
+        "addressLine2",
+        "city",
+        "region",
+        "postalCode",
+        "country",
+        "nationalId",
+        "apiKey",
+        "apiSecret"
+      ],
+      "properties": {
+        "username": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "email": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "phone": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "currentPassword": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "newPassword": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "confirmPassword": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "totp": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "cardholder": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "cardNumber": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "cardExpMonth": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "cardExpYear": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "cardExpCombined": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "cardCvv": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "givenName": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "familyName": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "fullName": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "company": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "addressLine1": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "addressLine2": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "city": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "region": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "postalCode": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "country": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "nationalId": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "apiKey": {
+          "$ref": "#/$defs/fieldKeywords"
+        },
+        "apiSecret": {
+          "$ref": "#/$defs/fieldKeywords"
+        }
+      }
+    },
+    "actions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["signIn", "signUp", "changePassword", "next"],
+      "properties": {
+        "signIn": {
+          "$ref": "#/$defs/actionKeywords"
+        },
+        "signUp": {
+          "$ref": "#/$defs/actionKeywords"
+        },
+        "changePassword": {
+          "$ref": "#/$defs/actionKeywords"
+        },
+        "next": {
+          "$ref": "#/$defs/actionKeywords"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "fieldKeywords": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["strong", "weak"],
+      "properties": {
+        "strong": {
+          "type": "array",
+          "$ref": "common.schema.json#/$defs/keywordList",
+          "minItems": 1
+        },
+        "weak": {
+          "$ref": "common.schema.json#/$defs/keywordList"
+        }
+      }
+    },
+    "actionKeywords": {
+      "type": "array",
+      "$ref": "common.schema.json#/$defs/keywordList",
+      "minItems": 1
+    }
+  }
+}

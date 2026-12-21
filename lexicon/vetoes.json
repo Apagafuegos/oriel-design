@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": 1,
+  "categories": {
+    "decoy": {
+      "scope": "field",
+      "absolute": true,
+      "keywords": {
+        "en": [
+          "honeypot",
+          "leave this field blank",
+          "leave this field empty",
+          "leave blank",
+          "leave empty",
+          "do not fill",
+          "dont fill",
+          "bot field",
+          "if you are human"
+        ],
+        "es": [
+          "no rellenar",
+          "no rellenes este campo",
+          "dejar en blanco",
+          "deja este campo en blanco",
+          "dejar vacío"
+        ],
+        "de": ["nicht ausfüllen", "leer lassen"],
+        "fr": [
+          "ne pas remplir",
+          "ne remplissez pas ce champ",
+          "laisser vide",
+          "laissez ce champ vide"
+        ],
+        "pt": [
+          "não preencher",
+          "não preencha",
+          "deixar em branco",
+          "deixe em branco",
+          "deixe este campo em branco"
+        ],
+        "it": [
+          "non compilare",
+          "lasciare vuoto",
+          "lascia vuoto questo campo",
+          "lasciare in bianco"
+        ],
+        "nl": ["niet invullen", "vul dit veld niet in", "leeg laten", "laat dit veld leeg"],
+        "pl": ["nie wypełniaj", "nie wypełniać", "pozostaw puste", "zostaw to pole puste"],
+        "ru": [
+          "не заполнять",
+          "не заполняйте это поле",
+          "оставьте пустым",
+          "оставьте это поле пустым"
+        ],
+        "ja": ["入力しないでください", "記入しないでください", "何も入力しない", "空欄のまま"],
+        "zh": ["请勿填写", "不要填写", "请留空", "請勿填寫", "請留空"],
+        "ko": ["입력하지 마세요", "작성하지 마세요", "비워 두세요"],
+        "tr": ["boş bırakın", "doldurmayın"]
+      }
+    },
+    "search": {
+      "scope": "form",
+      "absolute": false,
+      "keywords": {
+        "en": ["search", "search term", "query", "keyword", "keywords", "q"],
+        "es": ["buscar", "búsqueda", "buscador", "palabra clave", "palabras clave"],
+        "de": ["suche", "suchen", "suchbegriff", "stichwort"],
+        "fr": ["rechercher", "recherche", "mot clé", "mots clés"],
+        "pt": ["pesquisar", "pesquisa", "buscar", "busca"],
+        "it": ["cerca", "ricerca", "parola chiave"],
+        "nl": ["zoeken", "zoek", "zoekterm", "trefwoord"],
+        "pl": ["szukaj", "wyszukaj", "wyszukiwanie", "szukana fraza"],
+        "ru": ["поиск", "найти", "искать", "ключевое слово"],
+        "ja": ["検索", "キーワード"],
+        "zh": ["搜索", "查询", "关键字", "关键词", "搜尋", "查詢"],
+        "ko": ["검색", "키워드"],
+        "tr": ["ara", "arama", "anahtar kelime"]
+      }
+    },
+    "captcha": {
+      "scope": "field",
+      "absolute": false,
+      "keywords": {
+        "en": [
+          "captcha",
+          "recaptcha",
+          "hcaptcha",
+          "turnstile",
+          "type the characters",
+          "enter the characters",
+          "characters in the image"
+        ],
+        "es": [
+          "escribe los caracteres",
+          "introduce los caracteres",
+          "caracteres de la imagen",
+          "código de la imagen"
+        ],
+        "de": [
+          "sicherheitsabfrage",
+          "zeichen eingeben",
+          "zeichen im bild",
+          "geben sie die zeichen ein"
+        ],
+        "fr": ["recopiez les caractères", "saisissez les caractères", "code de l’image"],
+        "pt": ["digite os caracteres", "caracteres da imagem", "código da imagem"],
+        "it": ["inserisci i caratteri", "caratteri dell’immagine", "codice dell’immagine"],
+        "nl": ["typ de tekens", "voer de tekens in", "tekens in de afbeelding"],
+        "pl": ["przepisz kod", "przepisz znaki", "kod z obrazka", "wpisz znaki z obrazka"],
+        "ru": ["капча", "код с картинки", "символы с картинки", "введите символы"],
+        "ja": ["画像認証", "画像の文字", "画像に表示", "表示されている文字"],
+        "zh": ["图形验证码", "图片验证码", "图中字符", "图片中的字符", "圖形驗證碼", "圖片驗證碼"],
+        "ko": ["자동입력 방지", "보안문자", "그림 문자"],
+        "tr": ["güvenlik resmi", "resimdeki karakterler", "resimdeki kodu girin"]
+      }
+    },
+    "coupon": {
+      "scope": "field",
+      "absolute": false,
+      "keywords": {
+        "en": [
+          "coupon",
+          "coupon code",
+          "promo",
+          "promo code",
+          "promotion code",
+          "promotional code",
+          "discount code",
+          "voucher",
+          "voucher code",
+          "gift card",
+          "gift card number",
+          "gift card code"
+        ],
+        "es": [
+          "cupón",
+          "código de cupón",
+          "código promocional",
+          "código de descuento",
+          "tarjeta regalo"
+        ],
+        "de": ["gutschein", "gutscheincode", "gutscheinnummer", "rabattcode", "geschenkkarte"],
+        "fr": [
+          "code promo",
+          "code promotionnel",
+          "code de réduction",
+          "code avantage",
+          "carte cadeau"
+        ],
+        "pt": ["cupom", "cupão", "código promocional", "código de desconto", "cartão presente"],
+        "it": [
+          "codice sconto",
+          "codice promo",
+          "codice promozionale",
+          "buono sconto",
+          "carta regalo"
+        ],
+        "nl": ["kortingscode", "kortingsbon", "actiecode", "cadeaubon", "cadeaukaart"],
+        "pl": ["kupon", "kod kuponu", "kod rabatowy", "kod promocyjny", "karta podarunkowa"],
+        "ru": ["промокод", "купон", "код купона", "скидочный код", "подарочная карта"],
+        "ja": [
+          "クーポン",
+          "クーポンコード",
+          "プロモーションコード",
+          "割引コード",
+          "ギフトカード",
+          "ギフトカード番号"
+        ],
+        "zh": [
+          "优惠码",
+          "优惠券",
+          "优惠代码",
+          "折扣码",
+          "兑换码",
+          "促销代码",
+          "礼品卡",
+          "礼品卡号",
+          "優惠碼",
+          "優惠券",
+          "折扣碼",
+          "禮品卡"
+        ],
+        "ko": ["쿠폰", "할인 코드", "프로모션 코드", "상품권", "기프트 카드", "기프트 카드 번호"],
+        "tr": ["kupon", "indirim kodu", "promosyon kodu", "hediye kartı"]
+      }
+    },
+    "newsletter": {
+      "scope": "form",
+      "absolute": false,
+      "keywords": {
+        "en": ["newsletter", "subscribe", "mailing list", "email updates"],
+        "es": ["boletín", "suscribirse", "suscribirme"],
+        "de": ["rundbrief", "abonnieren", "newsletter anmeldung"],
+        "fr": ["infolettre", "lettre d’information", "s’abonner"],
+        "pt": ["boletim", "receba novidades", "assinar"],
+        "it": ["notiziario"],
+        "nl": ["nieuwsbrief", "abonneren"],
+        "pl": ["biuletyn", "subskrybuj", "zapisz się do newslettera"],
+        "ru": ["рассылка", "подписаться", "подписка"],
+        "ja": ["メルマガ", "メールマガジン", "ニュースレター"],
+        "zh": ["订阅", "电子报", "新闻邮件", "訂閱", "電子報"],
+        "ko": ["뉴스레터", "구독", "소식 받기"],
+        "tr": ["bülten", "abone ol"]
+      }
+    },
+    "quantity": {
+      "scope": "field",
+      "absolute": false,
+      "keywords": {
+        "en": ["quantity", "qty", "number of items"],
+        "es": ["cantidad", "unidades"],
+        "de": ["menge", "anzahl", "stückzahl"],
+        "fr": ["quantité", "nombre d’articles"],
+        "pt": ["quantidade", "qtd", "qtde"],
+        "it": ["quantità", "numero di pezzi"],
+        "nl": ["aantal", "hoeveelheid"],
+        "pl": ["ilość", "liczba sztuk"],
+        "ru": ["количество", "кол во"],
+        "ja": ["数量", "個数"],
+        "zh": ["数量", "件数", "數量", "件數"],
+        "ko": ["수량", "개수"],
+        "tr": ["miktar", "adet"]
+      }
+    },
+    "amount": {
+      "scope": "field",
+      "absolute": false,
+      "keywords": {
+        "en": ["amount", "price", "total", "donation"],
+        "es": ["importe", "monto", "precio", "cantidad a pagar"],
+        "de": ["betrag", "preis", "summe"],
+        "fr": ["montant", "prix", "somme"],
+        "pt": ["valor", "preço", "montante"],
+        "it": ["importo", "prezzo", "totale"],
+        "nl": ["bedrag", "prijs", "totaalbedrag"],
+        "pl": ["kwota", "cena", "suma"],
+        "ru": ["сумма", "цена", "стоимость"],
+        "ja": ["金額", "価格", "合計"],
+        "zh": ["金额", "价格", "总计", "金額", "價格"],
+        "ko": ["금액", "가격", "합계"],
+        "tr": ["tutar", "fiyat", "toplam"]
+      }
+    },
+    "comment": {
+      "scope": "field",
+      "absolute": false,
+      "keywords": {
+        "en": ["comment", "comments", "message", "feedback", "review", "notes"],
+        "es": ["comentario", "comentarios", "mensaje"],
+        "de": ["kommentar", "kommentare", "nachricht"],
+        "fr": ["commentaire", "commentaires", "votre avis"],
+        "pt": ["comentário", "comentários", "mensagem"],
+        "it": ["commento", "commenti", "messaggio"],
+        "nl": ["opmerking", "opmerkingen", "bericht"],
+        "pl": ["komentarz", "wiadomość", "uwagi"],
+        "ru": ["комментарий", "сообщение", "отзыв"],
+        "ja": ["コメント", "メッセージ", "お問い合わせ"],
+        "zh": ["评论", "留言", "备注", "反馈", "意见"],
+        "ko": ["댓글", "메시지", "문의 내용"],
+        "tr": ["yorum", "yorumunuz", "mesaj"]
+      }
+    }
+  }
+}

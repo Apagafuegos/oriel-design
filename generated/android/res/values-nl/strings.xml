@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Do not edit. Generated from i18n/ by `pnpm i18n:build`. -->
+<resources>
+    <string name="pk_item_type_login">Inloggegevens</string>
+    <string name="pk_item_type_passkey">Passkey</string>
+    <string name="pk_item_type_api_key">API-sleutel</string>
+    <string name="pk_item_type_payment_card">Betaalkaart</string>
+    <string name="pk_item_type_identity">Identiteit</string>
+    <string name="pk_item_type_secure_note">Beveiligde notitie</string>
+    <string name="pk_item_type_ssh_key">SSH-sleutel</string>
+    <string name="pk_item_type_custom_field">Aangepast veld</string>
+    <string name="pk_item_type_attachment">Bijlage</string>
+    <string name="pk_item_type_folder">Map</string>
+    <string name="pk_item_type_collection">Verzameling</string>
+    <string name="pk_item_type_send">Send</string>
+    <string name="pk_vault_locked">Kluis vergrendeld</string>
+    <string name="pk_vault_unlocked">Kluis ontgrendeld</string>
+    <string name="pk_vault_offline">Offline. De laatst gesynchroniseerde gegevens worden getoond.</string>
+    <string name="pk_vault_syncing">Synchroniseren…</string>
+    <string name="pk_vault_conflict_copy">%1$s (conflictkopie)</string>
+    <string name="pk_action_save">Opslaan</string>
+    <string name="pk_action_update">Bijwerken</string>
+    <string name="pk_action_cancel">Annuleren</string>
+    <string name="pk_action_continue">Doorgaan</string>
+    <string name="pk_action_copy">Kopiëren</string>
+    <string name="pk_action_reveal">Tonen</string>
+    <string name="pk_action_conceal">Verbergen</string>
+    <string name="pk_action_lock">Nu vergrendelen</string>
+    <string name="pk_action_fill">Invullen</string>
+    <string name="pk_unlock_title">Password Keeper ontgrendelen</string>
+    <string name="pk_unlock_master_password">Hoofdwachtwoord</string>
+    <string name="pk_unlock_action">Ontgrendelen</string>
+    <string name="pk_unlock_with_biometrics">Ontgrendelen met biometrie</string>
+    <string name="pk_unlock_wrong_password">Onjuist hoofdwachtwoord. Probeer het opnieuw.</string>
+    <string name="pk_unlock_biometrics_failed">Biometrisch ontgrendelen is mislukt. Voer je hoofdwachtwoord in.</string>
+    <plurals name="pk_unlock_retry_in">
+        <item quantity="one">Te veel pogingen. Probeer het over %1$d seconde opnieuw.</item>
+        <item quantity="other">Te veel pogingen. Probeer het over %1$d seconden opnieuw.</item>
+    </plurals>
+    <string name="pk_unlock_no_recovery">Niemand kan je hoofdwachtwoord herstellen. Bewaar het goed.</string>
+    <string name="pk_reprompt_title">Bevestig dat jij het bent</string>
+    <string name="pk_reprompt_message">%1$s is beveiligd. Voer je hoofdwachtwoord in of gebruik biometrie om door te gaan.</string>
+    <string name="pk_fill_confirm_cross_origin">Dit formulier hoort bij %1$s, maar je bent op %2$s. Vul het alleen in als je %1$s vertrouwt.</string>
+    <string name="pk_fill_warn_insecure">De verbinding met %1$s is niet beveiligd. Anderen op het netwerk kunnen lezen wat je verstuurt.</string>
+    <string name="pk_fill_warn_origin_mismatch">Deze inloggegevens zijn opgeslagen voor %1$s, niet voor %2$s. Dit kan een phishingsite zijn.</string>
+    <string name="pk_fill_confirm_action">Toch invullen</string>
+    <string name="pk_fill_partial">Sommige velden konden niet worden ingevuld.</string>
+    <string name="pk_fill_no_match">Geen inloggegevens opgeslagen voor deze site</string>
+    <string name="pk_agent_fill_notice">Ingevuld door een agent via PK</string>
+    <string name="pk_agent_fill_stop">Agent stoppen</string>
+    <string name="pk_agent_fill_exposure">Een agent die deze pagina kan bedienen, kan ook lezen wat er is ingevuld.</string>
+    <string name="pk_agent_fill_separate_profile">Gebruik een apart browserprofiel voor agents.</string>
+    <string name="pk_agent_request_title">%1$s wil een geheim gebruiken</string>
+    <string name="pk_agent_request_message">Mag %1$s het item ‘%2$s’ gebruiken op %3$s?</string>
+    <string name="pk_agent_request_allow_once">Eén keer toestaan</string>
+    <string name="pk_agent_request_deny">Weigeren</string>
+    <string name="pk_agent_stopped">Agent gestopt. Deze kan je geheimen niet meer gebruiken.</string>
+    <string name="pk_passkey_create_title">Een passkey opslaan voor %1$s?</string>
+    <string name="pk_passkey_use_title">Inloggen bij %1$s met een passkey?</string>
+    <string name="pk_passkey_cross_origin">%1$s, ingesloten in %2$s, vraagt om een passkey.</string>
+    <string name="pk_passkey_other_device">Ander apparaat of beveiligingssleutel gebruiken</string>
+    <string name="pk_passkey_verify">%1$s vereist dat je bevestigt dat jij het bent.</string>
+    <string name="pk_export_warn_unencrypted">Dit bestand wordt niet versleuteld. Iedereen die het in handen krijgt, kan al je wachtwoorden lezen.</string>
+    <string name="pk_export_warn_password">Zonder het bestandswachtwoord kan deze export niet meer worden geopend.</string>
+    <string name="pk_export_confirm">Exporteren zonder versleuteling</string>
+    <string name="pk_import_delete_file">Het importbestand bevat je wachtwoorden in leesbare vorm. Verwijder het nu.</string>
+    <plurals name="pk_import_items_imported">
+        <item quantity="one">%1$d item geïmporteerd</item>
+        <item quantity="other">%1$d items geïmporteerd</item>
+    </plurals>
+    <plurals name="pk_import_items_skipped">
+        <item quantity="one">%1$d item overgeslagen</item>
+        <item quantity="other">%1$d items overgeslagen</item>
+    </plurals>
+    <string name="pk_clipboard_copied">%1$s gekopieerd</string>
+    <plurals name="pk_clipboard_clears_in">
+        <item quantity="one">Het klembord wordt over %1$d seconde gewist.</item>
+        <item quantity="other">Het klembord wordt over %1$d seconden gewist.</item>
+    </plurals>
+    <string name="pk_clipboard_cleared">Klembord gewist</string>
+    <string name="pk_clipboard_not_cleared">Het klembord kon niet worden gewist. Het bevat mogelijk nog een geheim.</string>
+    <string name="pk_clipboard_may_overwrite">Het wissen van het klembord kan ook iets verwijderen dat je later hebt gekopieerd.</string>
+    <string name="pk_save_new">Deze inloggegevens opslaan?</string>
+    <string name="pk_save_update">Het opgeslagen wachtwoord bijwerken?</string>
+    <string name="pk_save_never">Nooit voor deze site</string>
+    <string name="pk_totp_code">Eenmalige code</string>
+    <plurals name="pk_totp_expires_in">
+        <item quantity="one">Verloopt over %1$d seconde</item>
+        <item quantity="other">Verloopt over %1$d seconden</item>
+    </plurals>
+    <string name="pk_error_vault_locked">Ontgrendel je kluis om door te gaan.</string>
+    <string name="pk_error_user_denied">Het verzoek is geweigerd.</string>
+    <string name="pk_error_invalid_rp_id">Deze site mag deze passkey niet gebruiken.</string>
+    <string name="pk_error_origin_mismatch">De site komt niet overeen met dit item. Er is niets ingevuld.</string>
+    <string name="pk_error_domain_not_allowed">De agent mag dit geheim niet gebruiken op deze site.</string>
+    <string name="pk_error_grant_expired">De toestemming van de agent is verlopen.</string>
+    <string name="pk_error_principal_revoked">De toegang van deze agent is ingetrokken.</string>
+    <string name="pk_error_account_mismatch">De app en de extensie zijn bij verschillende accounts ingelogd.</string>
+    <string name="pk_error_decryption_failed">Dit item kon niet worden ontsleuteld. Het is mogelijk beschadigd of gewijzigd.</string>
+    <string name="pk_error_rollback_detected">De server heeft oudere gegevens gestuurd dan er al op dit apparaat staan. De synchronisatie is gestopt.</string>
+    <string name="pk_error_unsupported_version">Voor deze gegevens is een nieuwere versie van Password Keeper nodig.</string>
+    <string name="pk_error_session_expired">Je sessie is verlopen. Log opnieuw in.</string>
+    <string name="pk_error_offline">De server is niet bereikbaar. Controleer je verbinding.</string>
+</resources>

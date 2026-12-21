@@ -1,0 +1,22 @@
+{
+  "name": "@pk/autofill-lexicon",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Autofill vocabulary, scoring, frame allowlist and conformance vectors for Password Keeper",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Apagafuegos/pk-design.git",
+    "directory": "packages/npm/autofill-lexicon"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    "./compact.json": "./compact.json",
+    "./lexicon.json": "./lexicon.json",
+    "./vectors/*.json": "./vectors/*.json",
+    "./reference": {
+      "types": "./reference/index.d.ts",
+      "default": "./reference/index.js"
+    }
+  }
+}

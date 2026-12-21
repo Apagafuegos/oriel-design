@@ -1,0 +1,45 @@
+{
+  "pairs": {
+    "color.text.default": {
+      "role": "text",
+      "on": ["color.surface.base", "color.surface.raised", "color.surface.subtle"]
+    },
+    "color.text.muted": {
+      "role": "text",
+      "on": ["color.surface.base", "color.surface.raised", "color.surface.subtle"]
+    },
+    "color.text.brand": {
+      "role": "text",
+      "on": ["color.surface.base", "color.surface.raised", "color.surface.subtle"]
+    },
+    "color.action.primary.fg": {
+      "role": "text",
+      "on": [
+        "color.action.primary.bg",
+        "color.action.primary.hover",
+        "color.action.primary.pressed"
+      ]
+    },
+    "color.status.danger.fg": {
+      "role": "text",
+      "on": ["color.surface.base", "color.surface.raised", "color.surface.subtle"]
+    },
+    "color.status.warning.fg": {
+      "role": "text",
+      "on": ["color.surface.base", "color.surface.raised", "color.surface.subtle"]
+    },
+    "color.border.control": {
+      "role": "ui",
+      "on": ["color.surface.base", "color.surface.raised", "color.surface.subtle"]
+    },
+    "color.focus.indicator": {
+      "role": "ui",
+      "on": ["color.surface.base", "color.surface.raised", "color.surface.subtle"]
+    }
+  },
+  "decorative": {
+    "color.border.divider": "Separates regions that spacing and surface color already distinguish.",
+    "color.focus.glow": "Halo around color.focus.indicator, which carries the contrast requirement.",
+    "color.brand.anchor": "Logo and large decorative fills only. White body text on it reaches 3.30:1."
+  }
+}

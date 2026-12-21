@@ -1,0 +1,86 @@
+{
+  "motion": {
+    "full": {
+      "duration": {
+        "state": {
+          "$type": "duration",
+          "$value": "80ms",
+          "$description": "Hover, press and selection color changes."
+        },
+        "enter": {
+          "$type": "duration",
+          "$value": "160ms",
+          "$description": "Surfaces that fade, slide or scale in."
+        },
+        "exit": {
+          "$type": "duration",
+          "$value": "120ms",
+          "$description": "Surfaces that leave."
+        },
+        "move": {
+          "$type": "duration",
+          "$value": "200ms",
+          "$description": "Elements that change position or size."
+        }
+      },
+      "easing": {
+        "standard": {
+          "$type": "cubicBezier",
+          "$value": [0.2, 0, 0, 1],
+          "$description": "Movement that starts and ends on screen."
+        },
+        "enter": {
+          "$type": "cubicBezier",
+          "$value": [0, 0, 0, 1],
+          "$description": "Decelerates into place."
+        },
+        "exit": {
+          "$type": "cubicBezier",
+          "$value": [0.3, 0, 1, 1],
+          "$description": "Accelerates away."
+        }
+      }
+    },
+    "reduced": {
+      "duration": {
+        "state": {
+          "$type": "duration",
+          "$value": "0ms",
+          "$description": "State changes apply immediately."
+        },
+        "enter": {
+          "$type": "duration",
+          "$value": "0ms",
+          "$description": "Surfaces appear in place."
+        },
+        "exit": {
+          "$type": "duration",
+          "$value": "0ms",
+          "$description": "Surfaces disappear in place."
+        },
+        "move": {
+          "$type": "duration",
+          "$value": "0ms",
+          "$description": "Position and size change immediately."
+        }
+      },
+      "easing": {
+        "standard": {
+          "$type": "cubicBezier",
+          "$value": [0, 0, 1, 1],
+          "$description": "Linear. Has no effect at 0 ms."
+        },
+        "enter": {
+          "$type": "cubicBezier",
+          "$value": [0, 0, 1, 1],
+          "$description": "Linear. Has no effect at 0 ms."
+        },
+        "exit": {
+          "$type": "cubicBezier",
+          "$value": [0, 0, 1, 1],
+          "$description": "Linear. Has no effect at 0 ms."
+        }
+      }
+    }
+  }
+}

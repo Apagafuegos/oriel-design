@@ -1,0 +1,401 @@
+{
+  "schemaVersion": 1,
+  "symbols": {
+    "item.login": {
+      "symbol": "key",
+      "minIos": "14.0",
+      "minMacos": "11.0",
+      "fallback": "pk-item-login"
+    },
+    "item.passkey": {
+      "symbol": "person.badge.key",
+      "minIos": "15.4",
+      "minMacos": "12.3",
+      "fallback": "pk-item-passkey"
+    },
+    "item.apiKey": {
+      "symbol": "curlybraces",
+      "minIos": "14.0",
+      "minMacos": "11.0",
+      "fallback": "pk-item-api-key"
+    },
+    "item.paymentCard": {
+      "symbol": "creditcard",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-item-payment-card"
+    },
+    "item.identity": {
+      "symbol": "person.text.rectangle",
+      "minIos": "15.0",
+      "minMacos": "12.0",
+      "fallback": "pk-item-identity"
+    },
+    "item.secureNote": {
+      "symbol": "note.text",
+      "minIos": "14.0",
+      "minMacos": "11.0",
+      "fallback": "pk-item-secure-note"
+    },
+    "item.sshKey": {
+      "symbol": "terminal",
+      "minIos": "14.0",
+      "minMacos": "11.0",
+      "fallback": "pk-item-ssh-key"
+    },
+    "item.customField": {
+      "symbol": "character.cursor.ibeam",
+      "minIos": "14.5",
+      "minMacos": "11.3",
+      "fallback": "pk-item-custom-field"
+    },
+    "item.attachment": {
+      "symbol": "paperclip",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-item-attachment"
+    },
+    "item.folder": {
+      "symbol": "folder",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-item-folder"
+    },
+    "item.collection": {
+      "symbol": "books.vertical",
+      "minIos": "14.0",
+      "minMacos": "11.0",
+      "fallback": "pk-item-collection"
+    },
+    "item.send": {
+      "symbol": "paperplane",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-item-send"
+    },
+    "vault.allItems": {
+      "symbol": "square.stack",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-vault-all-items"
+    },
+    "vault.favorites": {
+      "symbol": "star",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-vault-favorites"
+    },
+    "vault.tags": {
+      "symbol": "tag",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-vault-tags"
+    },
+    "vault.trash": {
+      "symbol": "trash",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-vault-trash"
+    },
+    "vault.health": {
+      "symbol": "waveform.path.ecg",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-vault-health"
+    },
+    "vault.organization": {
+      "symbol": "person.2",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-vault-organization"
+    },
+    "state.locked": {
+      "symbol": "lock",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-state-locked"
+    },
+    "state.unlocked": {
+      "symbol": "lock.open",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-state-unlocked"
+    },
+    "state.syncing": {
+      "symbol": "arrow.triangle.2.circlepath",
+      "minIos": "14.0",
+      "minMacos": "11.0",
+      "fallback": "pk-state-syncing"
+    },
+    "state.synced": {
+      "symbol": "checkmark.icloud",
+      "minIos": "14.0",
+      "minMacos": "11.0",
+      "fallback": "pk-state-synced"
+    },
+    "state.offline": {
+      "symbol": "icloud.slash",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-state-offline"
+    },
+    "state.conflict": {
+      "symbol": "doc.on.doc",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-state-conflict"
+    },
+    "state.success": {
+      "symbol": "checkmark.circle",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-state-success"
+    },
+    "state.info": {
+      "symbol": "info.circle",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-state-info"
+    },
+    "state.warning": {
+      "symbol": "exclamationmark.triangle",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-state-warning"
+    },
+    "state.error": {
+      "symbol": "xmark.octagon",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-state-error"
+    },
+    "state.secure": {
+      "symbol": "checkmark.shield",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-state-secure"
+    },
+    "state.insecure": {
+      "symbol": "exclamationmark.shield",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-state-insecure"
+    },
+    "state.compromised": {
+      "symbol": "xmark.shield",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-state-compromised"
+    },
+    "state.agentActive": {
+      "symbol": "cpu",
+      "minIos": "14.0",
+      "minMacos": "11.0",
+      "fallback": "pk-state-agent-active"
+    },
+    "action.add": {
+      "symbol": "plus",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-add"
+    },
+    "action.edit": {
+      "symbol": "pencil",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-edit"
+    },
+    "action.duplicate": {
+      "symbol": "plus.square.on.square",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-duplicate"
+    },
+    "action.restore": {
+      "symbol": "arrow.uturn.backward",
+      "minIos": "14.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-restore"
+    },
+    "action.archive": {
+      "symbol": "archivebox",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-archive"
+    },
+    "action.save": {
+      "symbol": "square.and.arrow.down",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-save"
+    },
+    "action.copy": {
+      "symbol": "square.on.square",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-copy"
+    },
+    "action.copied": {
+      "symbol": "list.clipboard",
+      "minIos": "16.0",
+      "minMacos": "13.0",
+      "fallback": "pk-action-copied"
+    },
+    "action.reveal": {
+      "symbol": "eye",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-reveal"
+    },
+    "action.conceal": {
+      "symbol": "eye.slash",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-conceal"
+    },
+    "action.fill": {
+      "symbol": "wand.and.stars",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-fill"
+    },
+    "action.generate": {
+      "symbol": "dice",
+      "minIos": "15.0",
+      "minMacos": "12.0",
+      "fallback": "pk-action-generate"
+    },
+    "action.oneTimeCode": {
+      "symbol": "timer",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-one-time-code"
+    },
+    "action.scanQr": {
+      "symbol": "qrcode",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-scan-qr"
+    },
+    "action.history": {
+      "symbol": "clock.arrow.circlepath",
+      "minIos": "14.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-history"
+    },
+    "action.lock": {
+      "symbol": "lock.fill",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-lock"
+    },
+    "action.unlock": {
+      "symbol": "lock.open.fill",
+      "minIos": "14.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-unlock"
+    },
+    "action.biometricFingerprint": {
+      "symbol": "touchid",
+      "minIos": "14.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-biometric-fingerprint"
+    },
+    "action.biometricFace": {
+      "symbol": "faceid",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-biometric-face"
+    },
+    "action.stopAgent": {
+      "symbol": "stop.circle",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-stop-agent"
+    },
+    "action.search": {
+      "symbol": "magnifyingglass",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-search"
+    },
+    "action.filter": {
+      "symbol": "line.3.horizontal.decrease",
+      "minIos": "15.0",
+      "minMacos": "12.0",
+      "fallback": "pk-action-filter"
+    },
+    "action.settings": {
+      "symbol": "gearshape",
+      "minIos": "14.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-settings"
+    },
+    "action.share": {
+      "symbol": "square.and.arrow.up",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-share"
+    },
+    "action.openExternal": {
+      "symbol": "arrow.up.forward.square",
+      "minIos": "14.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-open-external"
+    },
+    "action.import": {
+      "symbol": "arrow.down.doc",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-import"
+    },
+    "action.export": {
+      "symbol": "arrow.up.doc",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-export"
+    },
+    "action.signOut": {
+      "symbol": "rectangle.portrait.and.arrow.right",
+      "minIos": "15.0",
+      "minMacos": "12.0",
+      "fallback": "pk-action-sign-out"
+    },
+    "action.confirm": {
+      "symbol": "checkmark",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-confirm"
+    },
+    "action.close": {
+      "symbol": "xmark",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-close"
+    },
+    "action.back": {
+      "symbol": "arrow.backward",
+      "minIos": "14.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-back"
+    },
+    "action.forward": {
+      "symbol": "chevron.forward",
+      "minIos": "14.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-forward"
+    },
+    "action.expand": {
+      "symbol": "chevron.down",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-expand"
+    },
+    "action.more": {
+      "symbol": "ellipsis",
+      "minIos": "13.0",
+      "minMacos": "11.0",
+      "fallback": "pk-action-more"
+    }
+  }
+}

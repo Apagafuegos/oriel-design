@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "frames": [
+    {
+      "host": "js.stripe.com",
+      "match": "host",
+      "purpose": "payment",
+      "kinds": [
+        "cardNumber",
+        "cardExpCombined",
+        "cardCvv",
+        "fullName",
+        "addressLine1",
+        "addressLine2",
+        "city",
+        "region",
+        "postalCode",
+        "country"
+      ],
+      "evidence": "https://docs.stripe.com/security/guide",
+      "reviewed": "2026-12-21"
+    },
+    {
+      "host": "checkout.stripe.com",
+      "match": "host",
+      "purpose": "payment",
+      "kinds": [
+        "cardholder",
+        "cardNumber",
+        "cardExpCombined",
+        "cardCvv",
+        "fullName",
+        "addressLine1",
+        "addressLine2",
+        "city",
+        "region",
+        "postalCode",
+        "country"
+      ],
+      "evidence": "https://docs.stripe.com/security/guide",
+      "reviewed": "2026-12-21"
+    },
+    {
+      "host": "checkoutshopper-live.adyen.com",
+      "match": "host",
+      "purpose": "payment",
+      "kinds": ["cardNumber", "cardExpMonth", "cardExpYear", "cardExpCombined", "cardCvv"],
+      "evidence": "https://github.com/Adyen/adyen-web/blob/main/packages/lib/src/core/Environment/constants.ts",
+      "reviewed": "2026-12-21"
+    },
+    {
+      "host": "checkoutshopper-live-us.adyen.com",
+      "match": "host",
+      "purpose": "payment",
+      "kinds": ["cardNumber", "cardExpMonth", "cardExpYear", "cardExpCombined", "cardCvv"],
+      "evidence": "https://github.com/Adyen/adyen-web/blob/main/packages/lib/src/core/Environment/constants.ts",
+      "reviewed": "2026-12-21"
+    },
+    {
+      "host": "checkoutshopper-live-au.adyen.com",
+      "match": "host",
+      "purpose": "payment",
+      "kinds": ["cardNumber", "cardExpMonth", "cardExpYear", "cardExpCombined", "cardCvv"],
+      "evidence": "https://github.com/Adyen/adyen-web/blob/main/packages/lib/src/core/Environment/constants.ts",
+      "reviewed": "2026-12-21"
+    },
+    {
+      "host": "checkoutshopper-live-apse.adyen.com",
+      "match": "host",
+      "purpose": "payment",
+      "kinds": ["cardNumber", "cardExpMonth", "cardExpYear", "cardExpCombined", "cardCvv"],
+      "evidence": "https://github.com/Adyen/adyen-web/blob/main/packages/lib/src/core/Environment/constants.ts",
+      "reviewed": "2026-12-21"
+    },
+    {
+      "host": "checkoutshopper-live-in.adyen.com",
+      "match": "host",
+      "purpose": "payment",
+      "kinds": ["cardNumber", "cardExpMonth", "cardExpYear", "cardExpCombined", "cardCvv"],
+      "evidence": "https://github.com/Adyen/adyen-web/blob/main/packages/lib/src/core/Environment/constants.ts",
+      "reviewed": "2026-12-21"
+    },
+    {
+      "host": "checkoutshopper-live-nea.adyen.com",
+      "match": "host",
+      "purpose": "payment",
+      "kinds": ["cardNumber", "cardExpMonth", "cardExpYear", "cardExpCombined", "cardCvv"],
+      "evidence": "https://github.com/Adyen/adyen-web/blob/main/packages/lib/src/core/Environment/constants.ts",
+      "reviewed": "2026-12-21"
+    },
+    {
+      "host": "assets.braintreegateway.com",
+      "match": "host",
+      "purpose": "payment",
+      "kinds": [
+        "cardholder",
+        "cardNumber",
+        "cardExpMonth",
+        "cardExpYear",
+        "cardExpCombined",
+        "cardCvv",
+        "postalCode"
+      ],
+      "evidence": "https://braintree.github.io/braintree-web/current/",
+      "reviewed": "2026-12-21"
+    },
+    {
+      "host": "web.squarecdn.com",
+      "match": "host",
+      "purpose": "payment",
+      "kinds": ["cardNumber", "cardExpCombined", "cardCvv", "postalCode"],
+      "evidence": "https://developer.squareup.com/docs/web-payments/content-security-policy",
+      "reviewed": "2026-12-21"
+    },
+    {
+      "host": "js.mollie.com",
+      "match": "host",
+      "purpose": "payment",
+      "kinds": ["cardholder", "cardNumber", "cardExpCombined", "cardCvv"],
+      "evidence": "https://docs.mollie.com/docs/mollie-components",
+      "reviewed": "2026-12-21"
+    },
+    {
+      "host": "idmsa.apple.com",
+      "match": "host",
+      "purpose": "sso",
+      "kinds": ["username", "email", "phone", "currentPassword", "totp"],
+      "evidence": "https://account.apple.com/",
+      "reviewed": "2026-12-21"
+    },
+    {
+      "host": "idmsa.apple.com.cn",
+      "match": "host",
+      "purpose": "sso",
+      "kinds": ["username", "email", "phone", "currentPassword", "totp"],
+      "evidence": "https://account.apple.com/",
+      "reviewed": "2026-12-21"
+    }
+  ]
+}

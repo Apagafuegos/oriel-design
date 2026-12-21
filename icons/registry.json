@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 1,
+  "itemTypes": [
+    "login",
+    "passkey",
+    "apiKey",
+    "paymentCard",
+    "identity",
+    "secureNote",
+    "sshKey",
+    "customField",
+    "attachment",
+    "folder",
+    "collection",
+    "send"
+  ],
+  "icons": {
+    "item.login": {
+      "lucide": "key-round",
+      "description": "Login item"
+    },
+    "item.passkey": {
+      "lucide": "user-round-key",
+      "description": "Passkey stored with a login"
+    },
+    "item.apiKey": {
+      "lucide": "braces",
+      "description": "API key item"
+    },
+    "item.paymentCard": {
+      "lucide": "credit-card",
+      "description": "Payment card item"
+    },
+    "item.identity": {
+      "lucide": "id-card",
+      "description": "Identity item"
+    },
+    "item.secureNote": {
+      "lucide": "notebook-text",
+      "description": "Secure note item"
+    },
+    "item.sshKey": {
+      "lucide": "square-terminal",
+      "description": "SSH key item"
+    },
+    "item.customField": {
+      "lucide": "text-cursor-input",
+      "description": "User-defined custom field"
+    },
+    "item.attachment": {
+      "lucide": "paperclip",
+      "description": "Encrypted file attachment"
+    },
+    "item.folder": {
+      "lucide": "folder",
+      "description": "Folder"
+    },
+    "item.collection": {
+      "lucide": "library",
+      "description": "Collection shared in an organization"
+    },
+    "item.send": {
+      "lucide": "send",
+      "description": "Send: an ephemeral share"
+    },
+    "vault.allItems": {
+      "lucide": "layers",
+      "description": "Every item in the vault"
+    },
+    "vault.favorites": {
+      "lucide": "star",
+      "description": "Favorite items, and the mark-as-favorite action"
+    },
+    "vault.tags": {
+      "lucide": "tag",
+      "description": "Tags"
+    },
+    "vault.trash": {
+      "lucide": "trash-2",
+      "description": "Trash, and the move-to-trash action"
+    },
+    "vault.health": {
+      "lucide": "heart-pulse",
+      "description": "Vault health report"
+    },
+    "vault.organization": {
+      "lucide": "users-round",
+      "description": "Organization"
+    },
+    "state.locked": {
+      "lucide": "lock-keyhole",
+      "description": "The vault is locked"
+    },
+    "state.unlocked": {
+      "lucide": "lock-keyhole-open",
+      "description": "The vault is unlocked"
+    },
+    "state.syncing": {
+      "lucide": "refresh-cw",
+      "description": "A sync is running, and the sync-now action"
+    },
+    "state.synced": {
+      "lucide": "cloud-check",
+      "description": "All changes are synced"
+    },
+    "state.offline": {
+      "lucide": "cloud-off",
+      "description": "No connection to the server"
+    },
+    "state.conflict": {
+      "lucide": "files",
+      "description": "A conflicting copy was kept"
+    },
+    "state.success": {
+      "lucide": "circle-check",
+      "description": "The operation succeeded"
+    },
+    "state.info": {
+      "lucide": "info",
+      "description": "Neutral information"
+    },
+    "state.warning": {
+      "lucide": "triangle-alert",
+      "description": "Warning that needs attention"
+    },
+    "state.error": {
+      "lucide": "octagon-x",
+      "description": "The operation failed or was refused"
+    },
+    "state.secure": {
+      "lucide": "shield-check",
+      "description": "Verified origin or verified user"
+    },
+    "state.insecure": {
+      "lucide": "shield-alert",
+      "description": "Insecure connection or origin mismatch"
+    },
+    "state.compromised": {
+      "lucide": "shield-x",
+      "description": "Secret found in a known breach"
+    },
+    "state.agentActive": {
+      "lucide": "bot",
+      "description": "An AI agent is using a secret or filled a field"
+    },
+    "action.add": {
+      "lucide": "plus",
+      "description": "Create an item"
+    },
+    "action.edit": {
+      "lucide": "pencil",
+      "description": "Edit"
+    },
+    "action.duplicate": {
+      "lucide": "copy-plus",
+      "description": "Duplicate an item"
+    },
+    "action.restore": {
+      "lucide": "undo-2",
+      "description": "Restore from trash, or undo"
+    },
+    "action.archive": {
+      "lucide": "archive",
+      "description": "Archive"
+    },
+    "action.save": {
+      "lucide": "save",
+      "description": "Save"
+    },
+    "action.copy": {
+      "lucide": "copy",
+      "description": "Copy to the clipboard"
+    },
+    "action.copied": {
+      "lucide": "clipboard-check",
+      "description": "The value was copied"
+    },
+    "action.reveal": {
+      "lucide": "eye",
+      "description": "Reveal a concealed value"
+    },
+    "action.conceal": {
+      "lucide": "eye-off",
+      "description": "Conceal a revealed value"
+    },
+    "action.fill": {
+      "lucide": "wand-sparkles",
+      "description": "Fill the current form"
+    },
+    "action.generate": {
+      "lucide": "dices",
+      "description": "Generate a password or passphrase"
+    },
+    "action.oneTimeCode": {
+      "lucide": "timer",
+      "description": "One-time code and its remaining time"
+    },
+    "action.scanQr": {
+      "lucide": "qr-code",
+      "description": "Scan a QR code"
+    },
+    "action.history": {
+      "lucide": "history",
+      "description": "Password or item history"
+    },
+    "action.lock": {
+      "lucide": "lock",
+      "description": "Lock the vault now"
+    },
+    "action.unlock": {
+      "lucide": "lock-open",
+      "description": "Unlock the vault"
+    },
+    "action.biometricFingerprint": {
+      "lucide": "fingerprint-pattern",
+      "description": "Unlock or confirm with a fingerprint"
+    },
+    "action.biometricFace": {
+      "lucide": "scan-face",
+      "description": "Unlock or confirm with the face"
+    },
+    "action.stopAgent": {
+      "lucide": "circle-stop",
+      "description": "Stop an agent immediately"
+    },
+    "action.search": {
+      "lucide": "search",
+      "description": "Search"
+    },
+    "action.filter": {
+      "lucide": "list-filter",
+      "description": "Filter a list"
+    },
+    "action.settings": {
+      "lucide": "settings",
+      "description": "Settings"
+    },
+    "action.share": {
+      "lucide": "share-2",
+      "description": "Share"
+    },
+    "action.openExternal": {
+      "lucide": "external-link",
+      "description": "Open an address outside the application"
+    },
+    "action.import": {
+      "lucide": "file-down",
+      "description": "Import from a file"
+    },
+    "action.export": {
+      "lucide": "file-up",
+      "description": "Export to a file"
+    },
+    "action.signOut": {
+      "lucide": "log-out",
+      "description": "Sign out"
+    },
+    "action.confirm": {
+      "lucide": "check",
+      "description": "Confirm, or mark a selection"
+    },
+    "action.close": {
+      "lucide": "x",
+      "description": "Close or dismiss"
+    },
+    "action.back": {
+      "lucide": "arrow-left",
+      "description": "Go back"
+    },
+    "action.forward": {
+      "lucide": "chevron-right",
+      "description": "Open the next level"
+    },
+    "action.expand": {
+      "lucide": "chevron-down",
+      "description": "Expand a section or menu"
+    },
+    "action.more": {
+      "lucide": "ellipsis",
+      "description": "More actions"
+    }
+  }
+}

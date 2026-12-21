@@ -1,0 +1,244 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pk-design.invalid/lexicon/schema/vectors.schema.json",
+  "title": "Conformance vectors",
+  "description": "Language-neutral classifier inputs and expected results for one locale.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "locale", "vectors"],
+  "properties": {
+    "schemaVersion": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "locale": {
+      "$ref": "common.schema.json#/$defs/locale"
+    },
+    "vectors": {
+      "description": "At least 20 vectors, of which at least 5 are negative (no kind returned).",
+      "type": "array",
+      "minItems": 20,
+      "items": {
+        "$ref": "#/$defs/vector"
+      },
+      "contains": {
+        "type": "object",
+        "required": ["expected"],
+        "properties": {
+          "expected": {
+            "type": "object",
+            "required": ["kind"],
+            "properties": {
+              "kind": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      },
+      "minContains": 5
+    }
+  },
+  "$defs": {
+    "vector": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["id", "input", "expected"],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z]{2}-\\d{3}$"
+        },
+        "description": {
+          "type": "string",
+          "minLength": 1
+        },
+        "input": {
+          "$ref": "#/$defs/input"
+        },
+        "expected": {
+          "$ref": "#/$defs/expected"
+        }
+      }
+    },
+    "input": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tag"],
+      "properties": {
+        "tag": {
+          "enum": ["input", "select", "textarea"]
+        },
+        "type": {
+          "type": "string",
+          "maxLength": 512
+        },
+        "inputmode": {
+          "type": "string",
+          "maxLength": 512
+        },
+        "autocomplete": {
+          "type": "string",
+          "maxLength": 512
+        },
+        "label": {
+          "type": "string",
+          "maxLength": 512
+        },
+        "ariaLabel": {
+          "type": "string",
+          "maxLength": 512
+        },
+        "placeholder": {
+          "type": "string",
+          "maxLength": 512
+        },
+        "name": {
+          "type": "string",
+          "maxLength": 512
+        },
+        "id": {
+          "type": "string",
+          "maxLength": 512
+        },
+        "nearbyText": {
+          "type": "string",
+          "maxLength": 512
+        },
+        "maxlength": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "readonly": {
+          "type": "boolean"
+        },
+        "disabled": {
+          "type": "boolean"
+        },
+        "hasListOptions": {
+          "type": "boolean"
+        },
+        "visible": {
+          "description": "False marks a decoy: the client found the field not visible to the user.",
+          "type": "boolean"
+        },
+        "quirkKind": {
+          "description": "Kind that a site quirk assigns to the field.",
+          "$ref": "common.schema.json#/$defs/fieldKind"
+        },
+        "form": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [],
+          "properties": {
+            "text": {
+              "type": "string",
+              "maxLength": 512
+            },
+            "submit": {
+              "type": "string",
+              "maxLength": 512
+            },
+            "passwordFieldCount": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "passwordIndex": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "precedesPassword": {
+              "type": "boolean"
+            }
+          }
+        }
+      }
+    },
+    "expected": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["tokens", "kind", "score", "veto"],
+      "properties": {
+        "tokens": {
+          "description": "Normalized tokens per text source.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": [],
+          "properties": {
+            "label": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "ariaLabel": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "placeholder": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "name": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "id": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "nearbyText": {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "kind": {
+          "oneOf": [
+            {
+              "$ref": "common.schema.json#/$defs/fieldKind"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "score": {
+          "type": "integer"
+        },
+        "veto": {
+          "enum": [
+            null,
+            "search",
+            "captcha",
+            "coupon",
+            "newsletter",
+            "quantity",
+            "amount",
+            "comment",
+            "decoy"
+          ]
+        },
+        "ambiguous": {
+          "description": "True when the lead over the runner-up kind is below the ambiguity margin.",
+          "type": "boolean"
+        }
+      }
+    }
+  }
+}

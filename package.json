@@ -1,0 +1,47 @@
+{
+  "name": "pk-design",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Design tokens, icons, shared copy and autofill lexicon for Password Keeper clients",
+  "type": "module",
+  "packageManager": "pnpm@12.16.1",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "lint": "biome check .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "validate": "node build/validate.ts",
+    "vectors": "node build/lexicon/vectors.ts",
+    "vectors:update": "node build/lexicon/vectors.ts --update && biome format --write lexicon/vectors",
+    "tokens:lint": "node build/lint-tokens.ts",
+    "tokens:contrast": "node build/contrast.ts",
+    "tokens:build": "node build/generate.ts tokens",
+    "build": "node build/generate.ts",
+    "tokens:parity": "node build/parity.ts",
+    "icons:check": "node build/icons/check.ts",
+    "icons:build": "node build/generate.ts icons",
+    "i18n:check": "node build/i18n/validate.ts",
+    "i18n:build": "node build/generate.ts i18n",
+    "lexicon:build": "node build/generate.ts lexicon",
+    "size": "node build/size.ts",
+    "release:check": "node build/release/semver-check.ts",
+    "release:build": "node build/release/release.ts",
+    "release:dry-run": "node build/release/release.ts --dry-run",
+    "drift": "node build/drift.ts"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.6.11",
+    "@resvg/resvg-js": "2.6.2",
+    "@types/node": "24.19.5",
+    "ajv": "8.20.0",
+    "lucide-static": "1.94.0",
+    "style-dictionary": "4.4.0",
+    "svg2vectordrawable": "2.9.1",
+    "svgo": "4.1.0",
+    "tldts": "7.6.9",
+    "typescript": "5.9.3",
+    "vitest": "5.1.2"
+  }
+}

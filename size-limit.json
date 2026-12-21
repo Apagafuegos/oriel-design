@@ -1,0 +1,12 @@
+[
+  {
+    "name": "content-script lexicon",
+    "path": "generated/lexicon/compact.json",
+    "limit": 12288
+  },
+  {
+    "name": "full lexicon package",
+    "path": "generated/lexicon/lexicon.json",
+    "limit": 61440
+  }
+]

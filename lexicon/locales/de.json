@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 1,
+  "locale": "de",
+  "script": "latin",
+  "fields": {
+    "username": {
+      "strong": [
+        "benutzername",
+        "anmeldename",
+        "benutzerkennung",
+        "nutzername",
+        "benutzer",
+        "anmeldekennung",
+        "email oder benutzername"
+      ],
+      "weak": ["konto", "kennung", "kundennummer"]
+    },
+    "email": {
+      "strong": ["email adresse", "mailadresse"],
+      "weak": []
+    },
+    "phone": {
+      "strong": ["telefon", "telefonnummer", "handy", "handynummer", "mobilnummer", "mobiltelefon"],
+      "weak": []
+    },
+    "currentPassword": {
+      "strong": [
+        "passwort",
+        "kennwort",
+        "aktuelles passwort",
+        "altes passwort",
+        "bisheriges passwort",
+        "aktuelles kennwort"
+      ],
+      "weak": ["geheimzahl"]
+    },
+    "newPassword": {
+      "strong": [
+        "neues passwort",
+        "neues kennwort",
+        "passwort neu",
+        "passwort erstellen",
+        "passwort wählen",
+        "passwort festlegen"
+      ],
+      "weak": []
+    },
+    "confirmPassword": {
+      "strong": [
+        "passwort bestätigen",
+        "passwort bestaetigen",
+        "passwortbestätigung",
+        "passwort wiederholen",
+        "passwort erneut eingeben",
+        "kennwort bestätigen",
+        "kennwort wiederholen",
+        "neues passwort bestätigen",
+        "neues passwort wiederholen"
+      ],
+      "weak": []
+    },
+    "totp": {
+      "strong": [
+        "bestätigungscode",
+        "verifizierungscode",
+        "einmalcode",
+        "einmalpasswort",
+        "einmalkennwort",
+        "authentifizierungscode",
+        "sms code"
+      ],
+      "weak": ["sicherheitscode", "tan"]
+    },
+    "cardholder": {
+      "strong": ["karteninhaber", "name des karteninhabers", "name auf der karte"],
+      "weak": []
+    },
+    "cardNumber": {
+      "strong": ["kartennummer", "kreditkartennummer", "kreditkarte"],
+      "weak": ["karte"]
+    },
+    "cardExpMonth": {
+      "strong": ["ablaufmonat", "gültig bis monat"],
+      "weak": ["monat"]
+    },
+    "cardExpYear": {
+      "strong": ["ablaufjahr", "gültig bis jahr"],
+      "weak": ["jahr"]
+    },
+    "cardExpCombined": {
+      "strong": ["ablaufdatum", "verfallsdatum", "gültig bis", "gültigkeit", "mm jj"],
+      "weak": []
+    },
+    "cardCvv": {
+      "strong": [
+        "prüfziffer",
+        "pruefziffer",
+        "prüfnummer",
+        "kartenprüfnummer",
+        "kartenprüfziffer",
+        "sicherheitscode"
+      ],
+      "weak": []
+    },
+    "givenName": {
+      "strong": ["vorname"],
+      "weak": []
+    },
+    "familyName": {
+      "strong": ["nachname", "familienname", "zuname"],
+      "weak": []
+    },
+    "fullName": {
+      "strong": [
+        "vollständiger name",
+        "vor und nachname",
+        "vorname nachname",
+        "vorname und nachname",
+        "name vorname"
+      ],
+      "weak": ["name"]
+    },
+    "company": {
+      "strong": ["firma", "firmenname", "unternehmen"],
+      "weak": []
+    },
+    "addressLine1": {
+      "strong": ["straße", "straße und hausnummer", "straße hausnummer", "anschrift", "adresse"],
+      "weak": []
+    },
+    "addressLine2": {
+      "strong": ["adresszusatz", "adresszeile 2", "wohnung"],
+      "weak": ["hausnummer", "zusatz"]
+    },
+    "city": {
+      "strong": ["ort", "stadt", "wohnort"],
+      "weak": []
+    },
+    "region": {
+      "strong": ["bundesland", "kanton", "region"],
+      "weak": []
+    },
+    "postalCode": {
+      "strong": ["plz", "postleitzahl"],
+      "weak": []
+    },
+    "country": {
+      "strong": ["land", "staat", "wohnsitzland"],
+      "weak": []
+    },
+    "nationalId": {
+      "strong": ["ausweisnummer", "personalausweis", "personalausweisnummer"],
+      "weak": ["reisepass"]
+    },
+    "apiKey": {
+      "strong": ["api schlüssel", "api schluessel", "zugriffstoken"],
+      "weak": []
+    },
+    "apiSecret": {
+      "strong": ["geheimer schlüssel", "geheimschlüssel", "client geheimnis"],
+      "weak": ["geheimnis"]
+    }
+  },
+  "actions": {
+    "signIn": ["anmelden", "anmeldung", "einloggen"],
+    "signUp": ["registrieren", "registrierung", "konto erstellen", "konto anlegen"],
+    "changePassword": ["passwort ändern", "passwort aktualisieren", "passwort zurücksetzen"],
+    "next": ["weiter", "fortfahren"]
+  }
+}

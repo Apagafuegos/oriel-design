@@ -1,0 +1,168 @@
+{
+  "color": {
+    "base": {
+      "white": {
+        "$type": "color",
+        "$value": "#ffffff",
+        "$description": "Pure white."
+      },
+      "black": {
+        "$type": "color",
+        "$value": "#000000",
+        "$description": "Pure black. High-contrast surfaces and on-green text."
+      }
+    },
+    "zinc": {
+      "50": {
+        "$type": "color",
+        "$value": "#fafafa",
+        "$description": "Zinc 50."
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#f4f4f5",
+        "$description": "Zinc 100."
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#e4e4e7",
+        "$description": "Zinc 200."
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#d4d4d8",
+        "$description": "Zinc 300."
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#a1a1aa",
+        "$description": "Zinc 400."
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#71717a",
+        "$description": "Zinc 500."
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#52525b",
+        "$description": "Zinc 600."
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#3f3f46",
+        "$description": "Zinc 700."
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#27272a",
+        "$description": "Zinc 800."
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#18181b",
+        "$description": "Zinc 900."
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#09090b",
+        "$description": "Zinc 950."
+      }
+    },
+    "green": {
+      "300": {
+        "$type": "color",
+        "$value": "#86efac",
+        "$description": "Green 300."
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#4ade80",
+        "$description": "Green 400."
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#22c55e",
+        "$description": "Green 500. Dark-mode primary."
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#16a34a",
+        "$description": "Green 600, the brand anchor. Fails WCAG AA under white body text (3.30:1)."
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#15803d",
+        "$description": "Green 700. Light-mode primary."
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#166534",
+        "$description": "Green 800."
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#14532d",
+        "$description": "Green 900."
+      },
+      "950": {
+        "$type": "color",
+        "$value": "#052e16",
+        "$description": "Green 950. Text on dark-mode primary."
+      }
+    },
+    "greenAlpha": {
+      "40": {
+        "$type": "color",
+        "$value": "#16a34a66",
+        "$description": "Brand anchor at 40 percent opacity."
+      }
+    },
+    "red": {
+      "300": {
+        "$type": "color",
+        "$value": "#fca5a5",
+        "$description": "Red 300."
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#f87171",
+        "$description": "Red 400."
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#b91c1c",
+        "$description": "Red 700."
+      }
+    },
+    "amber": {
+      "300": {
+        "$type": "color",
+        "$value": "#fcd34d",
+        "$description": "Amber 300."
+      },
+      "400": {
+        "$type": "color",
+        "$value": "#fbbf24",
+        "$description": "Amber 400."
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#b45309",
+        "$description": "Amber 700."
+      }
+    },
+    "blackAlpha": {
+      "20": {
+        "$type": "color",
+        "$value": "#00000033",
+        "$description": "Black at 20 percent opacity."
+      },
+      "30": {
+        "$type": "color",
+        "$value": "#0000004d",
+        "$description": "Black at 30 percent opacity."
+      }
+    }
+  }
+}

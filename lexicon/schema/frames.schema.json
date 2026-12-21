@@ -1,0 +1,119 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pk-design.invalid/lexicon/schema/frames.schema.json",
+  "title": "Cross-origin frame allowlist",
+  "description": "Reviewed payment and single sign-on frames. An entry lets a cross-origin frame receive vault data.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "frames"],
+  "properties": {
+    "schemaVersion": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "frames": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/frame"
+      }
+    }
+  },
+  "$defs": {
+    "frame": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["host", "match", "purpose", "kinds", "evidence", "reviewed"],
+      "properties": {
+        "host": {
+          "$ref": "common.schema.json#/$defs/hostname"
+        },
+        "match": {
+          "enum": ["host", "registrableDomain"]
+        },
+        "purpose": {
+          "enum": ["payment", "sso"]
+        },
+        "kinds": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "$ref": "common.schema.json#/$defs/fieldKind"
+          }
+        },
+        "evidence": {
+          "description": "Public page that documents this frame host.",
+          "type": "string",
+          "maxLength": 2048,
+          "pattern": "^https://[^\\s/]+(?:/\\S*)?$"
+        },
+        "reviewed": {
+          "type": "string",
+          "pattern": "^20\\d{2}-(?:0[1-9]|1[0-2])-(?:0[1-9]|[12]\\d|3[01])$"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "purpose": {
+                "const": "payment"
+              }
+            },
+            "required": ["purpose"]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "kinds": {
+                "type": "array",
+                "items": {
+                  "enum": [
+                    "cardholder",
+                    "cardNumber",
+                    "cardExpMonth",
+                    "cardExpYear",
+                    "cardExpCombined",
+                    "cardCvv",
+                    "givenName",
+                    "familyName",
+                    "fullName",
+                    "company",
+                    "addressLine1",
+                    "addressLine2",
+                    "city",
+                    "region",
+                    "postalCode",
+                    "country"
+                  ]
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "type": "object",
+            "properties": {
+              "purpose": {
+                "const": "sso"
+              }
+            },
+            "required": ["purpose"]
+          },
+          "then": {
+            "type": "object",
+            "properties": {
+              "kinds": {
+                "type": "array",
+                "items": {
+                  "enum": ["username", "email", "phone", "currentPassword", "totp"]
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

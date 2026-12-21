@@ -1,0 +1,69 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pk-design.invalid/lexicon/schema/common.schema.json",
+  "title": "Shared lexicon definitions",
+  "$defs": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "locale": {
+      "enum": ["en", "es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
+    },
+    "fieldKind": {
+      "description": "Field kinds a classifier may return. Names stay aligned with the pk-domain item schema.",
+      "enum": [
+        "username",
+        "email",
+        "phone",
+        "currentPassword",
+        "newPassword",
+        "confirmPassword",
+        "totp",
+        "cardholder",
+        "cardNumber",
+        "cardExpMonth",
+        "cardExpYear",
+        "cardExpCombined",
+        "cardCvv",
+        "givenName",
+        "familyName",
+        "fullName",
+        "company",
+        "addressLine1",
+        "addressLine2",
+        "city",
+        "region",
+        "postalCode",
+        "country",
+        "nationalId",
+        "apiKey",
+        "apiSecret"
+      ]
+    },
+    "keyword": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 64,
+      "pattern": "^\\S(?:.*\\S)?$"
+    },
+    "keywordList": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/keyword"
+      }
+    },
+    "hostname": {
+      "description": "Lowercase ASCII (punycode) hostname with at least two labels. Wildcards, ports and paths are not hostnames.",
+      "type": "string",
+      "maxLength": 253,
+      "pattern": "^(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\\.)+(?:[a-z]{2,63}|xn--[a-z0-9-]{1,58}[a-z0-9])$"
+    },
+    "selector": {
+      "description": "CSS selector. Data only: never evaluated as code.",
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 256
+    }
+  }
+}
