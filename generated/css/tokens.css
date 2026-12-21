@@ -1,0 +1,208 @@
+/*
+ * Do not edit. Generated from tokens/ by Style Dictionary.
+ * Change the token sources, then run `pnpm tokens:build`.
+ */
+
+:root, :host {
+  color-scheme: light;
+  --pk-color-surface-base: #ffffff;
+  --pk-color-surface-raised: #fafafa;
+  --pk-color-surface-subtle: #f4f4f5;
+  --pk-color-text-default: #09090b;
+  --pk-color-text-muted: #52525b;
+  --pk-color-text-brand: #15803d;
+  --pk-color-action-primary-bg: #15803d;
+  --pk-color-action-primary-fg: #ffffff;
+  --pk-color-action-primary-hover: #166534;
+  --pk-color-action-primary-pressed: #14532d;
+  --pk-color-border-control: #71717a;
+  --pk-color-border-divider: #e4e4e7;
+  --pk-color-status-danger-fg: #b91c1c;
+  --pk-color-status-warning-fg: #b45309;
+  --pk-color-focus-indicator: #15803d;
+  --pk-color-focus-glow: #16a34a66;
+  --pk-color-brand-anchor: #16a34a;
+  --pk-space-x0: 0px;
+  --pk-space-x1: 4px;
+  --pk-space-x2: 8px;
+  --pk-space-x3: 12px;
+  --pk-space-x4: 16px;
+  --pk-space-x5: 20px;
+  --pk-space-x6: 24px;
+  --pk-space-x8: 32px;
+  --pk-space-x10: 40px;
+  --pk-space-x12: 48px;
+  --pk-space-x16: 64px;
+  --pk-radius-none: 0px;
+  --pk-radius-sm: 4px;
+  --pk-radius-md: 6px;
+  --pk-radius-lg: 8px;
+  --pk-radius-xl: 12px;
+  --pk-radius-full: 9999px;
+  --pk-stroke-thin: 1px;
+  --pk-stroke-focus: 2px;
+  --pk-stroke-focus-offset: 2px;
+  --pk-target-pointer: 24px;
+  --pk-target-touch-android: 48px;
+  --pk-target-touch-apple: 44px;
+  --pk-elevation-none: 0px 0px 0px 0px #00000033;
+  --pk-elevation-low: 0px 1px 2px 0px #00000033;
+  --pk-elevation-medium: 0px 4px 12px 0px #00000033;
+  --pk-elevation-high: 0px 12px 32px 0px #0000004d;
+  --pk-layer-base: 0;
+  --pk-layer-sticky: 100;
+  --pk-layer-dropdown: 200;
+  --pk-layer-scrim: 300;
+  --pk-layer-dialog: 400;
+  --pk-layer-toast: 500;
+  --pk-layer-tooltip: 600;
+  --pk-layer-page-overlay: 2147483647;
+  --pk-typography-caption-font-family: "Inter", system-ui, sans-serif;
+  --pk-typography-caption-font-size: 12px;
+  --pk-typography-caption-font-weight: 400;
+  --pk-typography-caption-line-height: 1.35;
+  --pk-typography-caption-letter-spacing: 0px;
+  --pk-typography-caption-font-features: normal;
+  --pk-typography-label-font-family: "Inter", system-ui, sans-serif;
+  --pk-typography-label-font-size: 13px;
+  --pk-typography-label-font-weight: 500;
+  --pk-typography-label-line-height: 1.35;
+  --pk-typography-label-letter-spacing: 0px;
+  --pk-typography-label-font-features: normal;
+  --pk-typography-body-font-family: "Inter", system-ui, sans-serif;
+  --pk-typography-body-font-size: 14px;
+  --pk-typography-body-font-weight: 400;
+  --pk-typography-body-line-height: 1.5;
+  --pk-typography-body-letter-spacing: 0px;
+  --pk-typography-body-font-features: normal;
+  --pk-typography-body-strong-font-family: "Inter", system-ui, sans-serif;
+  --pk-typography-body-strong-font-size: 14px;
+  --pk-typography-body-strong-font-weight: 600;
+  --pk-typography-body-strong-line-height: 1.5;
+  --pk-typography-body-strong-letter-spacing: 0px;
+  --pk-typography-body-strong-font-features: normal;
+  --pk-typography-title-font-family: "Inter", system-ui, sans-serif;
+  --pk-typography-title-font-size: 16px;
+  --pk-typography-title-font-weight: 600;
+  --pk-typography-title-line-height: 1.35;
+  --pk-typography-title-letter-spacing: 0px;
+  --pk-typography-title-font-features: normal;
+  --pk-typography-heading-font-family: "Inter", system-ui, sans-serif;
+  --pk-typography-heading-font-size: 20px;
+  --pk-typography-heading-font-weight: 600;
+  --pk-typography-heading-line-height: 1.35;
+  --pk-typography-heading-letter-spacing: 0px;
+  --pk-typography-heading-font-features: normal;
+  --pk-typography-display-font-family: "Inter", system-ui, sans-serif;
+  --pk-typography-display-font-size: 28px;
+  --pk-typography-display-font-weight: 700;
+  --pk-typography-display-line-height: 1.2;
+  --pk-typography-display-letter-spacing: 0px;
+  --pk-typography-display-font-features: normal;
+  --pk-typography-secret-font-family: "JetBrains Mono", ui-monospace, monospace;
+  --pk-typography-secret-font-size: 14px;
+  --pk-typography-secret-font-weight: 400;
+  --pk-typography-secret-line-height: 1.5;
+  --pk-typography-secret-letter-spacing: 0px;
+  --pk-typography-secret-font-features: "liga" 0, "clig" 0, "calt" 0;
+  --pk-typography-secret-large-font-family: "JetBrains Mono", ui-monospace, monospace;
+  --pk-typography-secret-large-font-size: 20px;
+  --pk-typography-secret-large-font-weight: 500;
+  --pk-typography-secret-large-line-height: 1.5;
+  --pk-typography-secret-large-letter-spacing: 1px;
+  --pk-typography-secret-large-font-features: "liga" 0, "clig" 0, "calt" 0;
+  --pk-motion-duration-state: 80ms;
+  --pk-motion-duration-enter: 160ms;
+  --pk-motion-duration-exit: 120ms;
+  --pk-motion-duration-move: 200ms;
+  --pk-motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  --pk-motion-easing-enter: cubic-bezier(0, 0, 0, 1);
+  --pk-motion-easing-exit: cubic-bezier(0.3, 0, 1, 1);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-pk-theme]), :host(:not([data-pk-theme])) {
+    color-scheme: dark;
+    --pk-color-surface-base: #09090b;
+    --pk-color-surface-raised: #18181b;
+    --pk-color-surface-subtle: #27272a;
+    --pk-color-text-default: #fafafa;
+    --pk-color-text-muted: #a1a1aa;
+    --pk-color-text-brand: #22c55e;
+    --pk-color-action-primary-bg: #22c55e;
+    --pk-color-action-primary-fg: #052e16;
+    --pk-color-action-primary-hover: #4ade80;
+    --pk-color-action-primary-pressed: #16a34a;
+    --pk-color-border-control: #71717a;
+    --pk-color-border-divider: #3f3f46;
+    --pk-color-status-danger-fg: #f87171;
+    --pk-color-status-warning-fg: #fbbf24;
+    --pk-color-focus-indicator: #22c55e;
+    --pk-color-focus-glow: #16a34a66;
+    --pk-color-brand-anchor: #16a34a;
+  }
+}
+
+:root[data-pk-theme="dark"], :host([data-pk-theme="dark"]) {
+  color-scheme: dark;
+  --pk-color-surface-base: #09090b;
+  --pk-color-surface-raised: #18181b;
+  --pk-color-surface-subtle: #27272a;
+  --pk-color-text-default: #fafafa;
+  --pk-color-text-muted: #a1a1aa;
+  --pk-color-text-brand: #22c55e;
+  --pk-color-action-primary-bg: #22c55e;
+  --pk-color-action-primary-fg: #052e16;
+  --pk-color-action-primary-hover: #4ade80;
+  --pk-color-action-primary-pressed: #16a34a;
+  --pk-color-border-control: #71717a;
+  --pk-color-border-divider: #3f3f46;
+  --pk-color-status-danger-fg: #f87171;
+  --pk-color-status-warning-fg: #fbbf24;
+  --pk-color-focus-indicator: #22c55e;
+  --pk-color-focus-glow: #16a34a66;
+  --pk-color-brand-anchor: #16a34a;
+}
+
+:root[data-pk-theme="high-contrast"], :host([data-pk-theme="high-contrast"]) {
+  color-scheme: dark;
+  --pk-color-surface-base: #000000;
+  --pk-color-surface-raised: #09090b;
+  --pk-color-surface-subtle: #18181b;
+  --pk-color-text-default: #ffffff;
+  --pk-color-text-muted: #d4d4d8;
+  --pk-color-text-brand: #4ade80;
+  --pk-color-action-primary-bg: #4ade80;
+  --pk-color-action-primary-fg: #000000;
+  --pk-color-action-primary-hover: #86efac;
+  --pk-color-action-primary-pressed: #22c55e;
+  --pk-color-border-control: #d4d4d8;
+  --pk-color-border-divider: #71717a;
+  --pk-color-status-danger-fg: #fca5a5;
+  --pk-color-status-warning-fg: #fcd34d;
+  --pk-color-focus-indicator: #86efac;
+  --pk-color-focus-glow: #16a34a66;
+  --pk-color-brand-anchor: #16a34a;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root, :host {
+    --pk-motion-duration-state: 0ms;
+    --pk-motion-duration-enter: 0ms;
+    --pk-motion-duration-exit: 0ms;
+    --pk-motion-duration-move: 0ms;
+    --pk-motion-easing-standard: cubic-bezier(0, 0, 1, 1);
+    --pk-motion-easing-enter: cubic-bezier(0, 0, 1, 1);
+    --pk-motion-easing-exit: cubic-bezier(0, 0, 1, 1);
+  }
+}
+
+:root[data-pk-motion="reduced"], :host([data-pk-motion="reduced"]) {
+  --pk-motion-duration-state: 0ms;
+  --pk-motion-duration-enter: 0ms;
+  --pk-motion-duration-exit: 0ms;
+  --pk-motion-duration-move: 0ms;
+  --pk-motion-easing-standard: cubic-bezier(0, 0, 1, 1);
+  --pk-motion-easing-enter: cubic-bezier(0, 0, 1, 1);
+  --pk-motion-easing-exit: cubic-bezier(0, 0, 1, 1);
+}

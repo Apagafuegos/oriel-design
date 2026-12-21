@@ -14,7 +14,9 @@
     "test": "vitest run",
     "validate": "node build/validate.ts",
     "tokens:lint": "node build/lint-tokens.ts",
-    "tokens:contrast": "node build/contrast.ts"
+    "tokens:contrast": "node build/contrast.ts",
+    "tokens:build": "node build/build-tokens.ts",
+    "build": "pnpm tokens:build"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.11",

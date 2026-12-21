@@ -25,4 +25,5 @@ jobs:
       - run: pnpm validate
       - run: pnpm tokens:lint
       - run: pnpm tokens:contrast
+      - run: pnpm build
       - run: pnpm test
