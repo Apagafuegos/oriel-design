@@ -1,0 +1,30 @@
+plugins {
+    // AGP 9 compiles Kotlin itself, so there is no separate Kotlin plugin.
+    id("com.android.library") version "9.5.3"
+}
+
+group = "com.pk"
+
+android {
+    namespace = "com.pk.design"
+    compileSdk = 37
+
+    defaultConfig {
+        minSdk = 29
+    }
+
+    sourceSets.named("main") {
+        kotlin.directories.add("../../generated/kotlin")
+    }
+}
+
+kotlin {
+    explicitApi()
+}
+
+dependencies {
+    api(platform("androidx.compose:compose-bom:2026.12.00"))
+    api("androidx.compose.ui:ui-graphics")
+    api("androidx.compose.ui:ui-text")
+    api("androidx.compose.ui:ui-unit")
+}
