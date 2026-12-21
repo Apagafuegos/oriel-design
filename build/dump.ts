@@ -1,6 +1,8 @@
 import { type PlatformFormat, readEntries } from "./formats/format.ts";
 import { canonical, canonicalLeaf, type Leaf } from "./leaves.ts";
 
+export const DUMP_FILE = "tokens.normalized.json";
+
 /** Normalized values keyed by leaf id. */
 export type Dump = Readonly<Record<string, string>>;
 

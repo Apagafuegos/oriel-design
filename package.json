@@ -16,7 +16,9 @@
     "tokens:lint": "node build/lint-tokens.ts",
     "tokens:contrast": "node build/contrast.ts",
     "tokens:build": "node build/build-tokens.ts",
-    "build": "pnpm tokens:build"
+    "build": "pnpm tokens:build",
+    "tokens:parity": "node build/parity.ts",
+    "drift": "node build/drift.ts"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.11",

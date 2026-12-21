@@ -1,15 +1,14 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
-import { readDump } from "./dump.ts";
+import { DUMP_FILE, expectedDump, readDump } from "./dump.ts";
 import type { PlatformFormat } from "./formats/format.ts";
 import { FORMATS } from "./formats/index.ts";
 import { sourceLeaves } from "./leaves.ts";
 import { lintTokens } from "./lint-tokens.ts";
+import { compareDump } from "./parity.ts";
 import { isMain, REPO_ROOT } from "./paths.ts";
 import { runStyleDictionary } from "./style-dictionary.ts";
 import { loadTokenFiles, type TokenFile } from "./token-source.ts";
-
-export const DUMP_FILE = "tokens.normalized.json";
 
 export class BuildError extends Error {
   constructor(problems: readonly string[]) {
@@ -27,13 +26,17 @@ export async function renderTokens(
 
   const rendered = await runStyleDictionary(files, formats);
   const outputs = new Map<string, string>();
+  const differences: string[] = [];
   for (const format of formats) {
     const text = rendered.get(format.platform) as string;
-    const dump = readDump(format, text, sourceLeaves(files, format.platform));
+    const leaves = sourceLeaves(files, format.platform);
+    const dump = readDump(format, text, leaves);
+    differences.push(...compareDump(format.platform, dump, expectedDump(leaves)));
     outputs.set(`generated/${format.platform}/${format.file}`, text);
     if (format.packageCopy !== undefined) outputs.set(format.packageCopy, text);
     outputs.set(`generated/${format.platform}/${DUMP_FILE}`, `${JSON.stringify(dump, null, 2)}\n`);
   }
+  if (differences.length > 0) throw new BuildError(differences);
   return outputs;
 }
 
