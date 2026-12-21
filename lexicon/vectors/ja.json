@@ -630,6 +630,25 @@
         "score": 0,
         "veto": "comment"
       }
+    },
+    {
+      "id": "ja-034",
+      "description": "Not a payment card",
+      "input": {
+        "tag": "input",
+        "label": "ギフトカード番号",
+        "type": "text",
+        "name": "f10"
+      },
+      "expected": {
+        "tokens": {
+          "label": ["ギフトカード番号"],
+          "name": ["f", "10"]
+        },
+        "kind": null,
+        "score": 0,
+        "veto": "coupon"
+      }
     }
   ]
 }

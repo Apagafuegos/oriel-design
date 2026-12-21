@@ -7,32 +7,19 @@
       "strong": [
         "kullanıcı adı",
         "kullanıcı",
-        "kullanıcı ismi",
-        "kullanıcı kodu",
         "oturum adı",
         "üye adı",
         "kullanıcı adı veya e posta",
-        "e posta veya kullanıcı adı",
-        "e posta veya telefon"
+        "e posta veya kullanıcı adı"
       ],
       "weak": ["hesap", "üye", "müşteri numarası"]
     },
     "email": {
-      "strong": ["e posta", "e posta adresi", "elektronik posta", "mail adresi"],
+      "strong": ["e posta", "elektronik posta", "mail adresi"],
       "weak": []
     },
     "phone": {
-      "strong": [
-        "telefon",
-        "telefon numarası",
-        "telefon no",
-        "cep telefonu",
-        "cep telefonu numarası",
-        "cep numarası",
-        "cep no",
-        "gsm",
-        "gsm numarası"
-      ],
+      "strong": ["telefon", "cep telefonu", "cep numarası", "cep no", "gsm"],
       "weak": []
     },
     "currentPassword": {
@@ -43,10 +30,7 @@
         "parolanız",
         "mevcut şifre",
         "geçerli şifre",
-        "eski şifre",
-        "mevcut parola",
-        "geçerli parola",
-        "eski parola"
+        "mevcut parola"
       ],
       "weak": []
     },
@@ -71,13 +55,10 @@
         "şifreyi onayla",
         "şifreyi doğrula",
         "şifreyi tekrarla",
-        "şifrenizi tekrar girin",
         "parola tekrar",
         "parola onayı",
-        "parolayı onayla",
         "yeni şifre tekrar",
         "yeni şifre tekrarı",
-        "yeni şifreyi onayla",
         "yeni parola tekrar"
       ],
       "weak": []
@@ -89,8 +70,7 @@
         "kimlik doğrulama kodu",
         "tek kullanımlık kod",
         "tek kullanımlık şifre",
-        "tek kullanımlık parola",
-        "sms kodu"
+        "tek kullanımlık parola"
       ],
       "weak": ["kod", "güvenlik kodu"]
     },
@@ -106,14 +86,7 @@
       "weak": []
     },
     "cardNumber": {
-      "strong": [
-        "kart numarası",
-        "kart no",
-        "kredi kartı",
-        "kredi kartı numarası",
-        "kredi kartı no",
-        "banka kartı"
-      ],
+      "strong": ["kart numarası", "kart no", "kredi kartı", "banka kartı"],
       "weak": ["kart"]
     },
     "cardExpMonth": {
@@ -125,18 +98,11 @@
       "weak": ["yıl"]
     },
     "cardExpCombined": {
-      "strong": [
-        "son kullanma tarihi",
-        "son kullanma",
-        "geçerlilik tarihi",
-        "ay yıl",
-        "aa yy",
-        "skt"
-      ],
+      "strong": ["son kullanma", "geçerlilik tarihi", "ay yıl", "aa yy", "skt"],
       "weak": []
     },
     "cardCvv": {
-      "strong": ["güvenlik kodu", "kart güvenlik kodu", "cvv kodu", "cvc kodu"],
+      "strong": ["güvenlik kodu", "kart güvenlik kodu"],
       "weak": []
     },
     "givenName": {
@@ -154,29 +120,20 @@
         "adı soyadı",
         "ad ve soyad",
         "adınız soyadınız",
-        "isim soyisim",
-        "tam ad"
+        "isim soyisim"
       ],
       "weak": []
     },
     "company": {
-      "strong": ["şirket", "şirket adı", "firma", "firma adı", "kurum", "kuruluş", "işyeri"],
+      "strong": ["şirket", "şirket adı", "firma"],
       "weak": []
     },
     "addressLine1": {
-      "strong": [
-        "adres",
-        "açık adres",
-        "adres satırı 1",
-        "sokak",
-        "cadde",
-        "teslimat adresi",
-        "fatura adresi"
-      ],
+      "strong": ["adres", "sokak", "cadde", "teslimat adresi", "fatura adresi"],
       "weak": []
     },
     "addressLine2": {
-      "strong": ["adres satırı 2", "daire", "daire no", "apartman", "bina no"],
+      "strong": ["adres satırı 2", "daire", "apartman"],
       "weak": ["kat", "blok", "mahalle"]
     },
     "city": {
@@ -196,20 +153,11 @@
       "weak": []
     },
     "nationalId": {
-      "strong": [
-        "tc kimlik no",
-        "tc kimlik numarası",
-        "kimlik no",
-        "kimlik numarası",
-        "vergi no",
-        "vergi numarası",
-        "pasaport no",
-        "pasaport numarası"
-      ],
+      "strong": ["kimlik no", "kimlik numarası", "vergi no"],
       "weak": ["kimlik", "pasaport"]
     },
     "apiKey": {
-      "strong": ["api anahtarı", "api belirteci", "erişim belirteci", "erişim anahtarı"],
+      "strong": ["api anahtarı", "api belirteci", "erişim belirteci"],
       "weak": []
     },
     "apiSecret": {
@@ -218,16 +166,9 @@
     }
   },
   "actions": {
-    "signIn": ["giriş yap", "giriş yapın", "giriş", "oturum aç", "oturum açın"],
-    "signUp": ["kaydol", "kayıt ol", "üye ol", "hesap oluştur", "hesap aç"],
-    "changePassword": [
-      "şifre değiştir",
-      "şifreyi değiştir",
-      "şifremi değiştir",
-      "şifre sıfırla",
-      "parola değiştir",
-      "parolayı sıfırla"
-    ],
-    "next": ["ileri", "devam", "devam et", "sonraki"]
+    "signIn": ["giriş", "oturum aç", "oturum açın"],
+    "signUp": ["kaydol", "kayıt ol", "üye ol", "hesap oluştur"],
+    "changePassword": ["şifre değiştir", "şifreyi değiştir", "şifremi değiştir"],
+    "next": ["ileri", "devam", "sonraki"]
   }
 }

@@ -593,6 +593,26 @@
         "score": 0,
         "veto": "comment"
       }
+    },
+    {
+      "id": "pt-032",
+      "description": "Contains \"senha\" but asks for a code",
+      "input": {
+        "tag": "input",
+        "label": "Senha de uso único",
+        "type": "password",
+        "form": {
+          "passwordFieldCount": 1
+        }
+      },
+      "expected": {
+        "tokens": {
+          "label": ["senha", "de", "uso", "unico"]
+        },
+        "kind": "totp",
+        "score": 105,
+        "veto": null
+      }
     }
   ]
 }

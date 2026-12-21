@@ -16,11 +16,8 @@
         "sign in name",
         "email or username",
         "username or email",
-        "email or phone",
         "phone or email",
-        "email or mobile number",
-        "mobile number or email",
-        "email phone or username"
+        "email or mobile number"
       ],
       "weak": ["id", "account", "member", "nickname", "customer number"]
     },
@@ -114,11 +111,9 @@
         "mfa",
         "mfa code",
         "login code",
-        "sign in code",
         "auth code",
         "sms code",
-        "6 digit code",
-        "six digit code"
+        "6 digit code"
       ],
       "weak": ["code", "passcode", "security code"]
     },
@@ -182,8 +177,7 @@
         "cc exp",
         "mm yy",
         "mm yyyy",
-        "valid thru",
-        "good thru"
+        "valid thru"
       ],
       "weak": ["exp"]
     },
@@ -229,9 +223,7 @@
         "organization",
         "organisation",
         "organization name",
-        "organisation name",
-        "business name",
-        "employer"
+        "organisation name"
       ],
       "weak": ["business"]
     },
@@ -245,9 +237,7 @@
         "home address",
         "billing address",
         "shipping address",
-        "delivery address",
-        "mailing address",
-        "street name"
+        "delivery address"
       ],
       "weak": []
     },
@@ -258,9 +248,7 @@
         "apartment",
         "apt",
         "suite",
-        "apartment suite unit",
-        "apartment number",
-        "unit number"
+        "apartment suite unit"
       ],
       "weak": ["unit", "floor", "building"]
     },
@@ -294,11 +282,8 @@
         "national id number",
         "national insurance number",
         "national identification number",
-        "tax id",
         "passport number",
-        "driver license number",
         "drivers license number",
-        "id number",
         "id card number",
         "identity card number"
       ],
@@ -311,12 +296,7 @@
         "access token",
         "access key",
         "access key id",
-        "personal access token",
-        "bearer token",
-        "auth token",
-        "app key",
-        "application key",
-        "developer key"
+        "personal access token"
       ],
       "weak": ["token", "client id"]
     },
@@ -327,11 +307,7 @@
         "client secret",
         "secret access key",
         "app secret",
-        "consumer secret",
-        "shared secret",
-        "signing secret",
-        "webhook secret",
-        "private key"
+        "consumer secret"
       ],
       "weak": ["secret"]
     }
@@ -345,8 +321,7 @@
       "create an account",
       "create your account",
       "join",
-      "join now",
-      "get started"
+      "join now"
     ],
     "changePassword": [
       "change password",
@@ -354,8 +329,7 @@
       "update password",
       "reset password",
       "reset your password",
-      "set new password",
-      "save password"
+      "set new password"
     ],
     "next": ["next", "continue", "proceed"]
   }

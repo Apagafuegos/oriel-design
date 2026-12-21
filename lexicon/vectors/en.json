@@ -1108,6 +1108,68 @@
         "score": 0,
         "veto": "decoy"
       }
+    },
+    {
+      "id": "en-059",
+      "description": "Contains \"new password\"",
+      "input": {
+        "tag": "input",
+        "label": "Confirm new password",
+        "type": "password",
+        "name": "f1",
+        "form": {
+          "passwordFieldCount": 3,
+          "passwordIndex": 2,
+          "submit": "Change password"
+        }
+      },
+      "expected": {
+        "tokens": {
+          "label": ["confirm", "new", "password"],
+          "name": ["f", "1"]
+        },
+        "kind": "confirmPassword",
+        "score": 120,
+        "veto": null
+      }
+    },
+    {
+      "id": "en-060",
+      "description": "Contains \"card number\"",
+      "input": {
+        "tag": "input",
+        "label": "ID card number",
+        "type": "text",
+        "ariaLabel": "Identity card number"
+      },
+      "expected": {
+        "tokens": {
+          "label": ["id", "card", "number"],
+          "ariaLabel": ["identity", "card", "number"]
+        },
+        "kind": "nationalId",
+        "score": 80,
+        "veto": null
+      }
+    },
+    {
+      "id": "en-061",
+      "description": "Not a payment card",
+      "input": {
+        "tag": "input",
+        "label": "Gift card number",
+        "type": "text",
+        "name": "cardNumber"
+      },
+      "expected": {
+        "tokens": {
+          "label": ["gift", "card", "number"],
+          "name": ["card", "number"]
+        },
+        "kind": null,
+        "score": 0,
+        "veto": "coupon"
+      }
     }
   ]
 }

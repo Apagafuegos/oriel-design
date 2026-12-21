@@ -670,6 +670,26 @@
         "score": 0,
         "veto": "comment"
       }
+    },
+    {
+      "id": "zh-036",
+      "description": "Contains \"密碼\" but asks for a code",
+      "input": {
+        "tag": "input",
+        "label": "一次性密碼",
+        "type": "password",
+        "form": {
+          "passwordFieldCount": 1
+        }
+      },
+      "expected": {
+        "tokens": {
+          "label": ["一次性密碼"]
+        },
+        "kind": "totp",
+        "score": 105,
+        "veto": null
+      }
     }
   ]
 }

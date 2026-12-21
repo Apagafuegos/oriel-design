@@ -575,6 +575,26 @@
         "score": 0,
         "veto": "comment"
       }
+    },
+    {
+      "id": "es-031",
+      "description": "Contains \"contraseña\" but asks for a code",
+      "input": {
+        "tag": "input",
+        "label": "Contraseña de un solo uso",
+        "type": "password",
+        "form": {
+          "passwordFieldCount": 1
+        }
+      },
+      "expected": {
+        "tokens": {
+          "label": ["contrasena", "de", "un", "solo", "uso"]
+        },
+        "kind": "totp",
+        "score": 105,
+        "veto": null
+      }
     }
   ]
 }

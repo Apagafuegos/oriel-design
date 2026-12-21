@@ -11,10 +11,7 @@
         "nutzername",
         "benutzer",
         "anmeldekennung",
-        "benutzername oder email",
-        "email oder benutzername",
-        "email adresse oder benutzername",
-        "email oder telefonnummer"
+        "email oder benutzername"
       ],
       "weak": ["konto", "kennung", "kundennummer"]
     },
@@ -23,16 +20,7 @@
       "weak": []
     },
     "phone": {
-      "strong": [
-        "telefon",
-        "telefonnummer",
-        "handy",
-        "handynummer",
-        "mobilnummer",
-        "mobiltelefon",
-        "mobilfunknummer",
-        "rufnummer"
-      ],
+      "strong": ["telefon", "telefonnummer", "handy", "handynummer", "mobilnummer", "mobiltelefon"],
       "weak": []
     },
     "currentPassword": {
@@ -42,8 +30,7 @@
         "aktuelles passwort",
         "altes passwort",
         "bisheriges passwort",
-        "aktuelles kennwort",
-        "altes kennwort"
+        "aktuelles kennwort"
       ],
       "weak": ["geheimzahl"]
     },
@@ -80,7 +67,6 @@
         "einmalpasswort",
         "einmalkennwort",
         "authentifizierungscode",
-        "anmeldecode",
         "sms code"
       ],
       "weak": ["sicherheitscode", "tan"]
@@ -130,30 +116,20 @@
         "vor und nachname",
         "vorname nachname",
         "vorname und nachname",
-        "name vorname",
-        "ihr name"
+        "name vorname"
       ],
       "weak": ["name"]
     },
     "company": {
-      "strong": ["firma", "firmenname", "unternehmen", "unternehmensname"],
+      "strong": ["firma", "firmenname", "unternehmen"],
       "weak": []
     },
     "addressLine1": {
-      "strong": [
-        "straße",
-        "straße und hausnummer",
-        "straße hausnummer",
-        "straße nr",
-        "anschrift",
-        "adresse",
-        "lieferadresse",
-        "rechnungsadresse"
-      ],
+      "strong": ["straße", "straße und hausnummer", "straße hausnummer", "anschrift", "adresse"],
       "weak": []
     },
     "addressLine2": {
-      "strong": ["adresszusatz", "adresszeile 2", "wohnung", "stockwerk"],
+      "strong": ["adresszusatz", "adresszeile 2", "wohnung"],
       "weak": ["hausnummer", "zusatz"]
     },
     "city": {
@@ -173,20 +149,11 @@
       "weak": []
     },
     "nationalId": {
-      "strong": [
-        "ausweisnummer",
-        "personalausweis",
-        "personalausweisnummer",
-        "steuernummer",
-        "steuer id",
-        "steueridentifikationsnummer",
-        "sozialversicherungsnummer",
-        "reisepassnummer"
-      ],
+      "strong": ["ausweisnummer", "personalausweis", "personalausweisnummer"],
       "weak": ["reisepass"]
     },
     "apiKey": {
-      "strong": ["api schlüssel", "api schluessel", "zugriffstoken", "zugriffsschlüssel"],
+      "strong": ["api schlüssel", "api schluessel", "zugriffstoken"],
       "weak": []
     },
     "apiSecret": {
@@ -197,13 +164,7 @@
   "actions": {
     "signIn": ["anmelden", "anmeldung", "einloggen"],
     "signUp": ["registrieren", "registrierung", "konto erstellen", "konto anlegen"],
-    "changePassword": [
-      "passwort ändern",
-      "passwort aktualisieren",
-      "passwort zurücksetzen",
-      "kennwort ändern",
-      "kennwort zurücksetzen"
-    ],
+    "changePassword": ["passwort ändern", "passwort aktualisieren", "passwort zurücksetzen"],
     "next": ["weiter", "fortfahren"]
   }
 }

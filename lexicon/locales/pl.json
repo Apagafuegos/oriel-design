@@ -10,10 +10,7 @@
         "login",
         "identyfikator",
         "nazwa konta",
-        "login lub email",
-        "email lub login",
-        "adres email lub nazwa użytkownika",
-        "email lub telefon"
+        "login lub email"
       ],
       "weak": ["konto", "numer klienta"]
     },
@@ -22,14 +19,7 @@
       "weak": []
     },
     "phone": {
-      "strong": [
-        "telefon",
-        "numer telefonu",
-        "nr telefonu",
-        "telefon komórkowy",
-        "komórka",
-        "numer komórki"
-      ],
+      "strong": ["telefon", "numer telefonu", "nr telefonu", "komórka", "numer komórki"],
       "weak": []
     },
     "currentPassword": {
@@ -67,7 +57,6 @@
         "kod autoryzacyjny",
         "kod uwierzytelniający",
         "kod potwierdzający",
-        "kod dostępu",
         "hasło jednorazowe"
       ],
       "weak": ["kod", "kod bezpieczeństwa"]
@@ -83,13 +72,7 @@
       "weak": []
     },
     "cardNumber": {
-      "strong": [
-        "numer karty",
-        "nr karty",
-        "numer karty kredytowej",
-        "karta kredytowa",
-        "karta płatnicza"
-      ],
+      "strong": ["numer karty", "nr karty", "karta kredytowa", "karta płatnicza"],
       "weak": ["karta"]
     },
     "cardExpMonth": {
@@ -109,7 +92,7 @@
       "weak": []
     },
     "givenName": {
-      "strong": ["imię", "pierwsze imię"],
+      "strong": ["imię"],
       "weak": []
     },
     "familyName": {
@@ -117,33 +100,19 @@
       "weak": []
     },
     "fullName": {
-      "strong": ["imię i nazwisko", "nazwisko i imię", "pełne imię i nazwisko"],
+      "strong": ["imię i nazwisko", "nazwisko i imię"],
       "weak": []
     },
     "company": {
-      "strong": ["firma", "nazwa firmy", "przedsiębiorstwo", "organizacja"],
+      "strong": ["firma", "nazwa firmy", "przedsiębiorstwo"],
       "weak": []
     },
     "addressLine1": {
-      "strong": [
-        "ulica",
-        "adres",
-        "ulica i numer",
-        "ulica i numer domu",
-        "adres zamieszkania",
-        "adres dostawy"
-      ],
+      "strong": ["ulica", "adres", "ulica i numer domu"],
       "weak": []
     },
     "addressLine2": {
-      "strong": [
-        "numer mieszkania",
-        "nr mieszkania",
-        "mieszkanie",
-        "numer lokalu",
-        "nr lokalu",
-        "piętro"
-      ],
+      "strong": ["numer mieszkania", "nr mieszkania", "mieszkanie"],
       "weak": ["lokal", "numer domu"]
     },
     "city": {
@@ -163,14 +132,7 @@
       "weak": []
     },
     "nationalId": {
-      "strong": [
-        "pesel",
-        "nip",
-        "numer dowodu",
-        "numer dowodu osobistego",
-        "dowód osobisty",
-        "numer paszportu"
-      ],
+      "strong": ["pesel", "nip", "numer dowodu"],
       "weak": ["paszport"]
     },
     "apiKey": {
@@ -183,15 +145,9 @@
     }
   },
   "actions": {
-    "signIn": ["zaloguj", "zaloguj się", "logowanie"],
-    "signUp": ["zarejestruj", "zarejestruj się", "rejestracja", "utwórz konto", "załóż konto"],
-    "changePassword": [
-      "zmień hasło",
-      "zmiana hasła",
-      "zresetuj hasło",
-      "resetuj hasło",
-      "ustaw nowe hasło"
-    ],
+    "signIn": ["zaloguj", "logowanie"],
+    "signUp": ["zarejestruj", "rejestracja", "utwórz konto", "załóż konto"],
+    "changePassword": ["zmień hasło", "zmiana hasła", "zresetuj hasło"],
     "next": ["dalej", "kontynuuj", "następny"]
   }
 }

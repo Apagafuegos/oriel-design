@@ -5,6 +5,7 @@ import { BuildError } from "./errors.ts";
 import { FORMATS } from "./formats/index.ts";
 import { I18N_OWNS, renderI18n } from "./i18n/index.ts";
 import { APPLE_ICONS, DRAWABLES, ICON_LICENSES, RUST_ICONS, renderIcons } from "./icons/index.ts";
+import { LEXICON_OWNS, renderLexicon } from "./lexicon/compile.ts";
 import { isMain, REPO_ROOT } from "./paths.ts";
 import { loadTokenFiles } from "./token-source.ts";
 
@@ -31,6 +32,7 @@ export const GENERATORS: readonly Generator[] = [
     render: renderIcons,
   },
   { name: "i18n", owns: I18N_OWNS, render: renderI18n },
+  { name: "lexicon", owns: LEXICON_OWNS, render: renderLexicon },
 ];
 
 export const REGENERATE_COMMAND = "pnpm build";

@@ -11,34 +11,16 @@
         "nombre de cuenta",
         "correo o usuario",
         "usuario o correo electrónico",
-        "correo electrónico o nombre de usuario",
-        "nombre de usuario o correo electrónico",
-        "correo electrónico o teléfono",
-        "teléfono o correo electrónico"
+        "correo electrónico o teléfono"
       ],
       "weak": ["cuenta", "alias", "número de cliente"]
     },
     "email": {
-      "strong": [
-        "correo electrónico",
-        "correo",
-        "dirección de correo electrónico",
-        "dirección de correo",
-        "dirección de email"
-      ],
+      "strong": ["correo", "dirección de correo", "dirección de email"],
       "weak": []
     },
     "phone": {
-      "strong": [
-        "teléfono",
-        "número de teléfono",
-        "móvil",
-        "número de móvil",
-        "teléfono móvil",
-        "celular",
-        "número de celular",
-        "teléfono celular"
-      ],
+      "strong": ["teléfono", "móvil", "celular"],
       "weak": []
     },
     "currentPassword": {
@@ -96,13 +78,7 @@
       "weak": ["código", "código de seguridad"]
     },
     "cardholder": {
-      "strong": [
-        "titular de la tarjeta",
-        "titular",
-        "nombre del titular",
-        "nombre en la tarjeta",
-        "nombre del titular de la tarjeta"
-      ],
+      "strong": ["titular de la tarjeta", "titular", "nombre del titular", "nombre en la tarjeta"],
       "weak": []
     },
     "cardNumber": {
@@ -111,9 +87,7 @@
         "número tarjeta",
         "número de la tarjeta",
         "tarjeta de crédito",
-        "tarjeta de débito",
-        "número de tarjeta de crédito",
-        "número de la tarjeta de crédito"
+        "tarjeta de débito"
       ],
       "weak": ["tarjeta"]
     },
@@ -126,15 +100,7 @@
       "weak": ["año"]
     },
     "cardExpCombined": {
-      "strong": [
-        "fecha de caducidad",
-        "fecha de vencimiento",
-        "fecha de expiración",
-        "caducidad",
-        "vencimiento",
-        "válida hasta",
-        "mm aa"
-      ],
+      "strong": ["fecha de expiración", "caducidad", "vencimiento", "válida hasta", "mm aa"],
       "weak": []
     },
     "cardCvv": {
@@ -147,11 +113,11 @@
       "weak": []
     },
     "givenName": {
-      "strong": ["nombre", "primer nombre", "nombre de pila", "nombres"],
+      "strong": ["nombre", "nombres"],
       "weak": []
     },
     "familyName": {
-      "strong": ["apellido", "apellidos", "primer apellido"],
+      "strong": ["apellido", "apellidos"],
       "weak": []
     },
     "fullName": {
@@ -159,31 +125,15 @@
       "weak": []
     },
     "company": {
-      "strong": ["empresa", "nombre de la empresa", "razón social", "compañía", "organización"],
+      "strong": ["empresa", "nombre de la empresa", "razón social"],
       "weak": []
     },
     "addressLine1": {
-      "strong": [
-        "dirección",
-        "calle",
-        "domicilio",
-        "calle y número",
-        "dirección postal",
-        "dirección de envío",
-        "dirección de facturación"
-      ],
+      "strong": ["dirección", "calle", "domicilio", "dirección postal"],
       "weak": []
     },
     "addressLine2": {
-      "strong": [
-        "piso",
-        "departamento",
-        "apartamento",
-        "piso puerta",
-        "número interior",
-        "dirección 2",
-        "línea de dirección 2"
-      ],
+      "strong": ["piso", "departamento", "apartamento", "dirección 2", "línea de dirección 2"],
       "weak": ["puerta", "escalera"]
     },
     "city": {
@@ -199,25 +149,15 @@
       "weak": ["cp"]
     },
     "country": {
-      "strong": ["país", "país de residencia"],
+      "strong": ["país"],
       "weak": []
     },
     "nationalId": {
-      "strong": [
-        "dni",
-        "nif",
-        "curp",
-        "cédula",
-        "número de documento",
-        "documento de identidad",
-        "número de identificación",
-        "número de pasaporte",
-        "número de seguridad social"
-      ],
+      "strong": ["dni", "nif", "curp"],
       "weak": ["documento", "pasaporte"]
     },
     "apiKey": {
-      "strong": ["clave de api", "clave api", "token de acceso", "token de api"],
+      "strong": ["clave de api", "clave api", "token de acceso"],
       "weak": []
     },
     "apiSecret": {
@@ -234,24 +174,8 @@
       "entrar",
       "ingresar"
     ],
-    "signUp": [
-      "registrarse",
-      "regístrate",
-      "registrar",
-      "registro",
-      "crear cuenta",
-      "crear una cuenta",
-      "crea tu cuenta"
-    ],
-    "changePassword": [
-      "cambiar contraseña",
-      "cambiar la contraseña",
-      "cambia tu contraseña",
-      "actualizar contraseña",
-      "restablecer contraseña",
-      "restablecer la contraseña",
-      "cambiar clave"
-    ],
+    "signUp": ["registrarse", "regístrate", "registrar", "registro", "crear cuenta"],
+    "changePassword": ["cambiar contraseña", "cambiar la contraseña", "cambia tu contraseña"],
     "next": ["siguiente", "continuar", "seguir"]
   }
 }

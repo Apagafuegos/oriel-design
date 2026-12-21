@@ -10,9 +10,7 @@
         "id utente",
         "codice utente",
         "codice cliente",
-        "email o nome utente",
-        "nome utente o email",
-        "email o telefono"
+        "email o nome utente"
       ],
       "weak": []
     },
@@ -26,24 +24,11 @@
       "weak": []
     },
     "phone": {
-      "strong": [
-        "telefono",
-        "numero di telefono",
-        "cellulare",
-        "numero di cellulare",
-        "telefono cellulare",
-        "recapito telefonico"
-      ],
+      "strong": ["telefono", "cellulare", "recapito telefonico"],
       "weak": []
     },
     "currentPassword": {
-      "strong": [
-        "password",
-        "parola d’ordine",
-        "password attuale",
-        "password corrente",
-        "vecchia password"
-      ],
+      "strong": ["password", "password attuale", "password corrente", "vecchia password"],
       "weak": []
     },
     "newPassword": {
@@ -76,9 +61,7 @@
         "codice otp",
         "codice di autenticazione",
         "codice di accesso",
-        "codice di conferma",
-        "codice temporaneo",
-        "codice sms"
+        "codice di conferma"
       ],
       "weak": ["codice"]
     },
@@ -88,20 +71,12 @@
         "titolare",
         "nome sulla carta",
         "nome del titolare",
-        "intestatario",
-        "intestatario della carta"
+        "intestatario"
       ],
       "weak": []
     },
     "cardNumber": {
-      "strong": [
-        "numero della carta",
-        "numero di carta",
-        "numero carta",
-        "carta di credito",
-        "numero carta di credito",
-        "numero della carta di credito"
-      ],
+      "strong": ["numero della carta", "numero di carta", "numero carta", "carta di credito"],
       "weak": ["carta"]
     },
     "cardExpMonth": {
@@ -113,7 +88,7 @@
       "weak": ["anno"]
     },
     "cardExpCombined": {
-      "strong": ["data di scadenza", "data scadenza", "scadenza", "mm aa"],
+      "strong": ["scadenza", "mm aa"],
       "weak": []
     },
     "cardCvv": {
@@ -138,24 +113,11 @@
       "weak": []
     },
     "company": {
-      "strong": [
-        "azienda",
-        "nome azienda",
-        "società",
-        "nome della società",
-        "ragione sociale",
-        "ditta"
-      ],
+      "strong": ["azienda", "nome azienda", "società", "nome della società", "ragione sociale"],
       "weak": []
     },
     "addressLine1": {
-      "strong": [
-        "indirizzo",
-        "indirizzo di residenza",
-        "indirizzo di spedizione",
-        "indirizzo di fatturazione",
-        "via e numero civico"
-      ],
+      "strong": ["indirizzo", "via e numero civico"],
       "weak": ["via"]
     },
     "addressLine2": {
@@ -175,19 +137,11 @@
       "weak": []
     },
     "country": {
-      "strong": ["paese", "nazione", "stato", "paese di residenza"],
+      "strong": ["paese", "nazione", "stato"],
       "weak": []
     },
     "nationalId": {
-      "strong": [
-        "codice fiscale",
-        "partita iva",
-        "numero documento",
-        "numero di documento",
-        "carta d’identità",
-        "numero carta d’identità",
-        "numero passaporto"
-      ],
+      "strong": ["codice fiscale", "partita iva", "numero documento", "numero carta d’identità"],
       "weak": ["documento", "passaporto"]
     },
     "apiKey": {
@@ -200,15 +154,9 @@
     }
   },
   "actions": {
-    "signIn": ["accedi", "accesso", "effettua l’accesso", "esegui l’accesso", "entra"],
-    "signUp": ["registrati", "registrazione", "iscriviti", "crea account", "crea un account"],
-    "changePassword": [
-      "cambia password",
-      "modifica password",
-      "aggiorna password",
-      "reimposta password",
-      "reimposta la password"
-    ],
-    "next": ["avanti", "continua", "prosegui", "procedi"]
+    "signIn": ["accedi", "accesso", "entra"],
+    "signUp": ["registrati", "registrazione", "iscriviti", "crea account"],
+    "changePassword": ["cambia password", "modifica password", "aggiorna password"],
+    "next": ["avanti", "continua", "prosegui"]
   }
 }

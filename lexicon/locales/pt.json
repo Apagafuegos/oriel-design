@@ -11,10 +11,7 @@
         "utilizador",
         "nome de utilizador",
         "usuário ou email",
-        "email ou usuário",
-        "email ou nome de usuário",
-        "email ou telefone",
-        "cpf ou email"
+        "email ou telefone"
       ],
       "weak": ["conta", "matrícula"]
     },
@@ -28,16 +25,7 @@
       "weak": []
     },
     "phone": {
-      "strong": [
-        "telefone",
-        "número de telefone",
-        "celular",
-        "número de celular",
-        "número do celular",
-        "telefone celular",
-        "telemóvel",
-        "número de telemóvel"
-      ],
+      "strong": ["telefone", "celular", "telemóvel"],
       "weak": []
     },
     "currentPassword": {
@@ -94,13 +82,7 @@
       "weak": []
     },
     "cardNumber": {
-      "strong": [
-        "número do cartão",
-        "número cartão",
-        "número do cartão de crédito",
-        "cartão de crédito",
-        "cartão de débito"
-      ],
+      "strong": ["número do cartão", "número cartão", "cartão de crédito", "cartão de débito"],
       "weak": ["cartão"]
     },
     "cardExpMonth": {
@@ -112,7 +94,7 @@
       "weak": ["ano"]
     },
     "cardExpCombined": {
-      "strong": ["data de validade", "validade", "data de vencimento", "data de expiração"],
+      "strong": ["validade", "data de vencimento", "data de expiração"],
       "weak": ["vencimento"]
     },
     "cardCvv": {
@@ -141,15 +123,7 @@
       "weak": []
     },
     "addressLine1": {
-      "strong": [
-        "endereço",
-        "rua",
-        "logradouro",
-        "morada",
-        "endereço de entrega",
-        "endereço de cobrança",
-        "endereço residencial"
-      ],
+      "strong": ["endereço", "rua", "logradouro", "morada"],
       "weak": []
     },
     "addressLine2": {
@@ -169,23 +143,15 @@
       "weak": []
     },
     "country": {
-      "strong": ["país", "país de residência"],
+      "strong": ["país"],
       "weak": []
     },
     "nationalId": {
-      "strong": [
-        "cpf",
-        "cnpj",
-        "nif",
-        "número do documento",
-        "documento de identidade",
-        "cartão de cidadão",
-        "número de contribuinte"
-      ],
+      "strong": ["cpf", "cnpj", "nif"],
       "weak": ["documento", "rg"]
     },
     "apiKey": {
-      "strong": ["chave de api", "chave da api", "chave api", "token de acesso"],
+      "strong": ["chave de api", "chave da api", "chave api"],
       "weak": []
     },
     "apiSecret": {
@@ -194,28 +160,9 @@
     }
   },
   "actions": {
-    "signIn": ["entrar", "fazer login", "iniciar sessão", "acessar", "aceder"],
-    "signUp": [
-      "cadastrar",
-      "cadastre se",
-      "cadastro",
-      "criar conta",
-      "criar uma conta",
-      "crie sua conta",
-      "registrar",
-      "registar",
-      "inscrever se",
-      "inscreva se"
-    ],
-    "changePassword": [
-      "alterar senha",
-      "alterar a senha",
-      "mudar senha",
-      "trocar senha",
-      "redefinir senha",
-      "redefinir a senha",
-      "alterar palavra passe"
-    ],
-    "next": ["próximo", "avançar", "continuar", "seguinte"]
+    "signIn": ["entrar", "fazer login", "iniciar sessão", "acessar"],
+    "signUp": ["cadastrar", "cadastre se", "cadastro", "criar conta", "registar"],
+    "changePassword": ["alterar senha", "alterar a senha", "mudar senha"],
+    "next": ["próximo", "avançar", "continuar"]
   }
 }

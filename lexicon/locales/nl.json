@@ -11,8 +11,6 @@
         "loginnaam",
         "accountnaam",
         "gebruikersnaam of email",
-        "email of gebruikersnaam",
-        "emailadres of gebruikersnaam",
         "email of telefoonnummer"
       ],
       "weak": ["klantnummer"]
@@ -22,16 +20,7 @@
       "weak": []
     },
     "phone": {
-      "strong": [
-        "telefoonnummer",
-        "telefoon",
-        "mobiel",
-        "mobiel nummer",
-        "mobiele nummer",
-        "mobiele telefoon",
-        "gsm",
-        "gsm nummer"
-      ],
+      "strong": ["telefoonnummer", "telefoon", "mobiel", "mobiele nummer", "gsm"],
       "weak": []
     },
     "currentPassword": {
@@ -69,7 +58,6 @@
         "inlogcode",
         "authenticatiecode",
         "controlecode",
-        "sms code",
         "eenmalig wachtwoord"
       ],
       "weak": ["beveiligingscode"]
@@ -123,23 +111,15 @@
       "weak": ["naam"]
     },
     "company": {
-      "strong": ["bedrijf", "bedrijfsnaam", "naam bedrijf", "organisatie", "onderneming"],
+      "strong": ["bedrijf", "bedrijfsnaam", "naam bedrijf"],
       "weak": []
     },
     "addressLine1": {
-      "strong": [
-        "adres",
-        "straat",
-        "straatnaam",
-        "straat en huisnummer",
-        "adresregel 1",
-        "bezorgadres",
-        "factuuradres"
-      ],
+      "strong": ["adres", "straat", "straatnaam", "straat en huisnummer", "adresregel 1"],
       "weak": []
     },
     "addressLine2": {
-      "strong": ["toevoeging", "huisnummer toevoeging", "adresregel 2", "verdieping"],
+      "strong": ["toevoeging", "huisnummer toevoeging", "adresregel 2"],
       "weak": ["huisnummer"]
     },
     "city": {
@@ -159,13 +139,7 @@
       "weak": []
     },
     "nationalId": {
-      "strong": [
-        "bsn",
-        "burgerservicenummer",
-        "rijksregisternummer",
-        "identiteitsnummer",
-        "paspoortnummer"
-      ],
+      "strong": ["bsn", "burgerservicenummer", "rijksregisternummer"],
       "weak": ["paspoort"]
     },
     "apiKey": {
@@ -180,13 +154,7 @@
   "actions": {
     "signIn": ["inloggen", "aanmelden"],
     "signUp": ["registreren", "account aanmaken", "account maken", "inschrijven"],
-    "changePassword": [
-      "wachtwoord wijzigen",
-      "wijzig wachtwoord",
-      "wachtwoord veranderen",
-      "wachtwoord herstellen",
-      "wachtwoord resetten"
-    ],
+    "changePassword": ["wachtwoord wijzigen", "wijzig wachtwoord", "wachtwoord veranderen"],
     "next": ["volgende", "doorgaan", "verder"]
   }
 }
