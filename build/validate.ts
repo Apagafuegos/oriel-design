@@ -2,6 +2,8 @@ import { existsSync, globSync, readFileSync } from "node:fs";
 import { basename, join } from "node:path";
 import { Ajv2020, type ErrorObject, type ValidateFunction } from "ajv/dist/2020.js";
 import type { LocaleVocabulary, VetoVocabulary } from "../lexicon/reference/types.ts";
+import { checkFrames, type FrameFile } from "./lexicon/frames.ts";
+import { checkQuirks, type QuirkFile } from "./lexicon/quirks.ts";
 import { checkVocabulary } from "./lexicon/vocabulary.ts";
 import { LOCALES } from "./locales.ts";
 import { isMain, REPO_ROOT } from "./paths.ts";
@@ -59,11 +61,21 @@ function requiredFiles(): string[] {
   ];
 }
 
+export interface ValidateOptions {
+  /** Also require every file and a review of each frame within the last year. */
+  readonly release?: boolean;
+  /** Date that frame reviews are compared with. */
+  readonly today?: Date;
+}
+
 /**
  * Validates every JSON file under `lexicon/`. A file without a schema is an error, so new data
  * cannot ship unvalidated. With `release`, every required file must also exist.
  */
-export function validateLexicon(root = REPO_ROOT, { release = false } = {}): ValidationResult {
+export function validateLexicon(
+  root = REPO_ROOT,
+  { release = false, today = new Date() }: ValidateOptions = {},
+): ValidationResult {
   const validators = loadValidators(root);
   const lexicon = join(root, "lexicon");
   const checked: string[] = [];
@@ -101,6 +113,13 @@ export function validateLexicon(root = REPO_ROOT, { release = false } = {}): Val
     // The schema has just confirmed these shapes.
     if (name === "locale") vocabularies.push(data as LocaleVocabulary);
     if (name === "vetoes") vetoes = data as VetoVocabulary;
+    const semantic =
+      name === "frames"
+        ? checkFrames(data as FrameFile, today, { release })
+        : name === "quirks"
+          ? checkQuirks(data as QuirkFile)
+          : [];
+    errors.push(...semantic.map((error) => `${label}: ${error}`));
   }
 
   errors.push(...checkVocabulary(vocabularies, vetoes));
