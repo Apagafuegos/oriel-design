@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.jar binary
+generated/** linguist-generated
+packages/pk-theme/src/tokens.rs linguist-generated
+packages/apple/Sources/PkDesign/PkTokens.swift linguist-generated

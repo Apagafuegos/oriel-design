@@ -1,0 +1,4 @@
+# Both postinstall hooks run `patch-package`, but neither package ships a patches directory.
+allowBuilds:
+  "@bundled-es-modules/glob": false
+  style-dictionary: false

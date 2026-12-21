@@ -15,3 +15,7 @@ Thumbs.db
 *~
 .idea/
 .vscode/
+
+# Tracked here even when a user's global gitignore excludes them
+!/build/
+!Cargo.lock
