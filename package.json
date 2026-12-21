@@ -12,7 +12,9 @@
     "lint": "biome check .",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "validate": "node build/validate.ts"
+    "validate": "node build/validate.ts",
+    "tokens:lint": "node build/lint-tokens.ts",
+    "tokens:contrast": "node build/contrast.ts"
   },
   "devDependencies": {
     "@biomejs/biome": "2.6.11",

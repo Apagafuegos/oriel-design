@@ -23,4 +23,6 @@ jobs:
       - run: pnpm lint
       - run: pnpm typecheck
       - run: pnpm validate
+      - run: pnpm tokens:lint
+      - run: pnpm tokens:contrast
       - run: pnpm test
