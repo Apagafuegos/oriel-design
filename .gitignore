@@ -1,0 +1,17 @@
+# Dependencies and local build outputs
+node_modules/
+/coverage/
+/packages/pk-theme/target/
+.gradle/
+/packages/android/build/
+/packages/apple/.build/
+.swiftpm/
+local.properties
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/
