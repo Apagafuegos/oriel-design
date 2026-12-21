@@ -11,7 +11,7 @@ const git = (...args: string[]) => execFileSync("git", args, { cwd: root, stdio:
 
 beforeEach(() => {
   root = mkdtempSync(join(tmpdir(), "pk-design-drift-"));
-  for (const path of ["tokens", "icons", ...GENERATED_PATHS]) {
+  for (const path of ["tokens", "icons", "i18n", ...GENERATED_PATHS]) {
     cpSync(join(REPO_ROOT, path), join(root, path), { recursive: true });
   }
   git("init", "--quiet");

@@ -4,6 +4,8 @@
 //! [`CubicBezier`] at the edge of the UI crate that consumes them.
 #![no_std]
 
+extern crate alloc;
+
 // Generated literals are written as plain digits, one entry per line.
 #[allow(clippy::unreadable_literal)]
 #[rustfmt::skip]
@@ -11,6 +13,8 @@ mod tokens;
 
 #[rustfmt::skip]
 mod icons;
+
+pub mod i18n;
 
 pub use tokens::*;
 
