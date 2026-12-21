@@ -5,6 +5,11 @@ node_modules/
 .gradle/
 /packages/android/build/
 /packages/apple/.build/
+/consumers/release/
+/consumers/rust/target/
+/consumers/android/build/
+/consumers/apple/.build/
+/consumers/typescript/package-lock.json
 .swiftpm/
 local.properties
 

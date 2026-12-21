@@ -1,0 +1,65 @@
+name: Consumers
+
+# Builds one sample consumer per language against a published release, not against this tree.
+on:
+  pull_request:
+    paths: ["consumers/**", ".github/workflows/consumers.yml"]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Release to consume
+        required: true
+
+permissions:
+  contents: read
+
+env:
+  TAG: ${{ inputs.tag || 'v0.1.0' }}
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  typescript:
+    name: TypeScript
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with:
+          node-version: 24
+      - run: consumers/fetch.sh "$TAG"
+      - run: npm install --no-save ../release/pk-*.tgz typescript@5.9.3 @types/node@24.19.5
+        working-directory: consumers/typescript
+      - run: npx tsc && node main.ts
+        working-directory: consumers/typescript
+
+  rust:
+    name: Rust
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: dtolnay/rust-toolchain@d915a31d3cb64096b97269d1c7dd6373c82e7d31 # v1
+        with:
+          toolchain: "1.99.1"
+      - run: consumers/fetch.sh "$TAG"
+      - run: cargo run --locked --manifest-path consumers/rust/Cargo.toml
+
+  android:
+    name: Kotlin (Android)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
+        with:
+          distribution: temurin
+          java-version: 21
+      - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
+      - run: consumers/fetch.sh "$TAG"
+      - run: ./gradlew -p consumers/android testDebugUnitTest assembleDebug -PpkDesignVersion="${TAG#v}"
+
+  apple:
+    name: Swift
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - run: consumers/fetch.sh "$TAG"
+      - run: swift run --package-path consumers/apple
