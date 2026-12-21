@@ -26,6 +26,9 @@
     "i18n:build": "node build/generate.ts i18n",
     "lexicon:build": "node build/generate.ts lexicon",
     "size": "node build/size.ts",
+    "release:check": "node build/release/semver-check.ts",
+    "release:build": "node build/release/release.ts",
+    "release:dry-run": "node build/release/release.ts --dry-run",
     "drift": "node build/drift.ts"
   },
   "devDependencies": {

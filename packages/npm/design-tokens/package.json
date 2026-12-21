@@ -1,0 +1,22 @@
+{
+  "name": "@pk/design-tokens",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Password Keeper design tokens as CSS custom properties and TypeScript constants",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Apagafuegos/pk-design.git",
+    "directory": "packages/npm/design-tokens"
+  },
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "exports": {
+    ".": {
+      "types": "./tokens.d.ts",
+      "default": "./tokens.js"
+    },
+    "./tokens.css": "./tokens.css"
+  }
+}
