@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": 1,
+  "categories": {
+    "decoy": {
+      "scope": "field",
+      "absolute": true,
+      "keywords": {
+        "en": [
+          "honeypot",
+          "leave this field blank",
+          "leave this field empty",
+          "leave blank",
+          "leave empty",
+          "do not fill",
+          "dont fill",
+          "bot field",
+          "if you are human"
+        ],
+        "es": [
+          "no rellenar",
+          "no rellenes este campo",
+          "dejar en blanco",
+          "deja este campo en blanco",
+          "dejar vacío"
+        ],
+        "de": [
+          "nicht ausfüllen",
+          "dieses feld nicht ausfüllen",
+          "leer lassen",
+          "bitte leer lassen"
+        ],
+        "fr": [
+          "ne pas remplir",
+          "ne remplissez pas ce champ",
+          "laisser vide",
+          "laissez ce champ vide"
+        ],
+        "pt": [
+          "não preencher",
+          "não preencha",
+          "deixar em branco",
+          "deixe em branco",
+          "deixe este campo em branco"
+        ],
+        "it": [
+          "non compilare",
+          "non compilare questo campo",
+          "lasciare vuoto",
+          "lascia vuoto questo campo",
+          "lasciare in bianco"
+        ],
+        "nl": ["niet invullen", "vul dit veld niet in", "leeg laten", "laat dit veld leeg"],
+        "pl": ["nie wypełniaj", "nie wypełniać", "pozostaw puste", "zostaw to pole puste"],
+        "ru": [
+          "не заполнять",
+          "не заполняйте это поле",
+          "оставьте пустым",
+          "оставьте это поле пустым"
+        ],
+        "ja": ["入力しないでください", "記入しないでください", "何も入力しない", "空欄のまま"],
+        "zh": ["请勿填写", "不要填写", "请留空", "請勿填寫", "請留空"],
+        "ko": ["입력하지 마세요", "작성하지 마세요", "비워 두세요"],
+        "tr": ["boş bırakın", "bu alanı boş bırakın", "doldurmayın"]
+      }
+    },
+    "search": {
+      "scope": "form",
+      "absolute": false,
+      "keywords": {
+        "en": ["search", "search term", "query", "keyword", "keywords", "q"],
+        "es": ["buscar", "búsqueda", "buscador", "palabra clave", "palabras clave"],
+        "de": ["suche", "suchen", "suchbegriff", "stichwort"],
+        "fr": ["rechercher", "recherche", "mot clé", "mots clés"],
+        "pt": ["pesquisar", "pesquisa", "buscar", "busca", "procurar", "palavra chave"],
+        "it": ["cerca", "ricerca", "parola chiave"],
+        "nl": ["zoeken", "zoek", "zoekterm", "trefwoord"],
+        "pl": ["szukaj", "wyszukaj", "wyszukiwanie", "szukana fraza", "słowo kluczowe"],
+        "ru": ["поиск", "найти", "искать", "ключевое слово", "поисковый запрос"],
+        "ja": ["検索", "キーワード"],
+        "zh": ["搜索", "查询", "关键字", "关键词", "搜尋", "查詢", "關鍵字"],
+        "ko": ["검색", "검색어", "키워드"],
+        "tr": ["ara", "arama", "anahtar kelime"]
+      }
+    },
+    "captcha": {
+      "scope": "field",
+      "absolute": false,
+      "keywords": {
+        "en": [
+          "captcha",
+          "recaptcha",
+          "hcaptcha",
+          "turnstile",
+          "type the characters",
+          "enter the characters",
+          "characters in the image"
+        ],
+        "es": [
+          "escribe los caracteres",
+          "introduce los caracteres",
+          "caracteres de la imagen",
+          "código de la imagen"
+        ],
+        "de": [
+          "sicherheitsabfrage",
+          "zeichen eingeben",
+          "zeichen im bild",
+          "geben sie die zeichen ein"
+        ],
+        "fr": ["recopiez les caractères", "saisissez les caractères", "code de l’image"],
+        "pt": ["digite os caracteres", "caracteres da imagem", "código da imagem"],
+        "it": ["inserisci i caratteri", "caratteri dell’immagine", "codice dell’immagine"],
+        "nl": ["typ de tekens", "voer de tekens in", "tekens in de afbeelding"],
+        "pl": ["przepisz kod", "przepisz znaki", "kod z obrazka", "wpisz znaki z obrazka"],
+        "ru": ["капча", "код с картинки", "символы с картинки", "введите символы"],
+        "ja": ["画像認証", "画像の文字", "画像に表示", "表示されている文字"],
+        "zh": [
+          "图形验证码",
+          "图片验证码",
+          "图中字符",
+          "图片中的字符",
+          "圖形驗證碼",
+          "圖片驗證碼",
+          "圖片中的文字"
+        ],
+        "ko": ["자동입력 방지", "자동입력 방지 문자", "보안문자", "그림 문자"],
+        "tr": ["güvenlik resmi", "resimdeki karakterler", "resimdeki kodu girin"]
+      }
+    },
+    "coupon": {
+      "scope": "field",
+      "absolute": false,
+      "keywords": {
+        "en": [
+          "coupon",
+          "coupon code",
+          "promo",
+          "promo code",
+          "promotion code",
+          "promotional code",
+          "discount code",
+          "voucher",
+          "voucher code",
+          "gift card",
+          "gift card number",
+          "gift card code",
+          "gift code",
+          "gift certificate",
+          "referral code"
+        ],
+        "es": [
+          "cupón",
+          "código de cupón",
+          "código promocional",
+          "código de descuento",
+          "vale de descuento",
+          "tarjeta regalo"
+        ],
+        "de": [
+          "gutschein",
+          "gutscheincode",
+          "gutscheinnummer",
+          "rabattcode",
+          "aktionscode",
+          "geschenkkarte"
+        ],
+        "fr": [
+          "code promo",
+          "code promotionnel",
+          "code de réduction",
+          "code avantage",
+          "bon de réduction",
+          "bon d’achat",
+          "carte cadeau"
+        ],
+        "pt": [
+          "cupom",
+          "cupão",
+          "cupom de desconto",
+          "código promocional",
+          "código de desconto",
+          "vale presente",
+          "cartão presente"
+        ],
+        "it": [
+          "codice sconto",
+          "codice promo",
+          "codice promozionale",
+          "buono sconto",
+          "buono regalo",
+          "carta regalo"
+        ],
+        "nl": [
+          "kortingscode",
+          "kortingsbon",
+          "actiecode",
+          "cadeaubon",
+          "cadeaukaart",
+          "waardebon",
+          "vouchercode"
+        ],
+        "pl": [
+          "kupon",
+          "kod kuponu",
+          "kod rabatowy",
+          "kod promocyjny",
+          "bon podarunkowy",
+          "karta podarunkowa"
+        ],
+        "ru": [
+          "промокод",
+          "купон",
+          "код купона",
+          "скидочный код",
+          "подарочная карта",
+          "номер подарочной карты",
+          "подарочный сертификат"
+        ],
+        "ja": [
+          "クーポン",
+          "クーポンコード",
+          "プロモーションコード",
+          "割引コード",
+          "優待コード",
+          "ギフトカード",
+          "ギフトカード番号",
+          "ギフト券"
+        ],
+        "zh": [
+          "优惠码",
+          "优惠券",
+          "优惠代码",
+          "折扣码",
+          "兑换码",
+          "促销代码",
+          "礼品卡",
+          "礼品卡号",
+          "優惠碼",
+          "優惠券",
+          "優惠代碼",
+          "折扣碼",
+          "兌換碼",
+          "禮品卡"
+        ],
+        "ko": [
+          "쿠폰",
+          "쿠폰 번호",
+          "할인 코드",
+          "프로모션 코드",
+          "상품권",
+          "상품권 번호",
+          "기프트 카드",
+          "기프트 카드 번호"
+        ],
+        "tr": [
+          "kupon",
+          "kupon kodu",
+          "indirim kodu",
+          "promosyon kodu",
+          "hediye kartı",
+          "hediye çeki"
+        ]
+      }
+    },
+    "newsletter": {
+      "scope": "form",
+      "absolute": false,
+      "keywords": {
+        "en": ["newsletter", "subscribe", "mailing list", "email updates"],
+        "es": ["boletín", "boletín de noticias", "suscribirse", "suscribirme", "suscríbete"],
+        "de": ["rundbrief", "abonnieren", "newsletter anmeldung"],
+        "fr": ["infolettre", "lettre d’information", "s’abonner", "abonnez vous"],
+        "pt": ["boletim", "receba novidades", "assinar", "subscrever"],
+        "it": ["notiziario", "iscrizione alla newsletter"],
+        "nl": ["nieuwsbrief", "abonneren"],
+        "pl": ["biuletyn", "subskrybuj", "zapisz się do newslettera"],
+        "ru": ["рассылка", "подписаться", "подписка", "подписаться на рассылку"],
+        "ja": ["メルマガ", "メールマガジン", "ニュースレター", "購読"],
+        "zh": ["订阅", "电子报", "新闻邮件", "訂閱", "電子報"],
+        "ko": ["뉴스레터", "구독", "소식 받기"],
+        "tr": ["bülten", "abone ol"]
+      }
+    },
+    "quantity": {
+      "scope": "field",
+      "absolute": false,
+      "keywords": {
+        "en": ["quantity", "qty", "number of items"],
+        "es": ["cantidad", "unidades"],
+        "de": ["menge", "anzahl", "stückzahl"],
+        "fr": ["quantité", "nombre d’articles"],
+        "pt": ["quantidade", "qtd", "qtde"],
+        "it": ["quantità", "numero di pezzi"],
+        "nl": ["aantal", "hoeveelheid"],
+        "pl": ["ilość", "liczba sztuk"],
+        "ru": ["количество", "кол во"],
+        "ja": ["数量", "個数"],
+        "zh": ["数量", "件数", "數量", "件數"],
+        "ko": ["수량", "개수"],
+        "tr": ["miktar", "adet"]
+      }
+    },
+    "amount": {
+      "scope": "field",
+      "absolute": false,
+      "keywords": {
+        "en": ["amount", "price", "total", "donation"],
+        "es": ["importe", "monto", "precio", "cantidad a pagar"],
+        "de": ["betrag", "preis", "summe", "spende"],
+        "fr": ["montant", "prix", "somme"],
+        "pt": ["valor", "preço", "montante", "quantia"],
+        "it": ["importo", "prezzo", "totale"],
+        "nl": ["bedrag", "prijs", "totaalbedrag"],
+        "pl": ["kwota", "cena", "suma"],
+        "ru": ["сумма", "цена", "стоимость"],
+        "ja": ["金額", "価格", "合計"],
+        "zh": ["金额", "价格", "总计", "金額", "價格", "總計"],
+        "ko": ["금액", "가격", "합계"],
+        "tr": ["tutar", "fiyat", "toplam"]
+      }
+    },
+    "comment": {
+      "scope": "field",
+      "absolute": false,
+      "keywords": {
+        "en": ["comment", "comments", "message", "feedback", "review", "notes", "remarks"],
+        "es": ["comentario", "comentarios", "mensaje", "observaciones", "opinión"],
+        "de": [
+          "kommentar",
+          "kommentare",
+          "nachricht",
+          "bemerkung",
+          "bemerkungen",
+          "anmerkung",
+          "anmerkungen",
+          "mitteilung"
+        ],
+        "fr": ["commentaire", "commentaires", "votre avis", "remarque", "remarques"],
+        "pt": ["comentário", "comentários", "mensagem", "observação", "observações"],
+        "it": ["commento", "commenti", "messaggio", "note", "osservazioni"],
+        "nl": ["opmerking", "opmerkingen", "bericht", "reactie", "toelichting"],
+        "pl": ["komentarz", "wiadomość", "uwagi", "opinia", "treść wiadomości"],
+        "ru": ["комментарий", "сообщение", "отзыв", "примечание"],
+        "ja": ["コメント", "メッセージ", "お問い合わせ", "備考", "ご意見", "感想"],
+        "zh": ["评论", "留言", "备注", "反馈", "意见", "評論", "備註", "意見"],
+        "ko": ["댓글", "메시지", "문의 내용", "의견", "후기", "메모", "리뷰"],
+        "tr": ["yorum", "yorumunuz", "mesaj", "mesajınız", "açıklama", "görüş"]
+      }
+    }
+  }
+}

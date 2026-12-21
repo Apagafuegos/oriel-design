@@ -20,5 +20,5 @@
     "resolveJsonModule": true,
     "skipLibCheck": true
   },
-  "include": ["build", "test", "generated/ts", "vitest.config.ts"]
+  "include": ["build", "lexicon/reference", "test", "generated/ts", "vitest.config.ts"]
 }

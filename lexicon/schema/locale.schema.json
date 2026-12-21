@@ -14,7 +14,7 @@
       "$ref": "common.schema.json#/$defs/locale"
     },
     "script": {
-      "description": "Selects token-boundary matching (latin, cyrillic) or substring matching (cjk).",
+      "description": "Writing system. Keywords with CJK characters match as substrings, all others at token boundaries.",
       "enum": ["latin", "cyrillic", "cjk"]
     },
     "fields": {

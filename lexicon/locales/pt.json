@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "locale": "pt",
+  "script": "latin",
+  "fields": {
+    "username": {
+      "strong": [
+        "usuário",
+        "nome de usuário",
+        "nome do usuário",
+        "utilizador",
+        "nome de utilizador",
+        "usuário ou email",
+        "email ou usuário",
+        "email ou nome de usuário",
+        "email ou telefone",
+        "cpf ou email"
+      ],
+      "weak": ["conta", "matrícula"]
+    },
+    "email": {
+      "strong": [
+        "endereço de email",
+        "endereço email",
+        "correio eletrônico",
+        "endereço eletrônico"
+      ],
+      "weak": []
+    },
+    "phone": {
+      "strong": [
+        "telefone",
+        "número de telefone",
+        "celular",
+        "número de celular",
+        "número do celular",
+        "telefone celular",
+        "telemóvel",
+        "número de telemóvel"
+      ],
+      "weak": []
+    },
+    "currentPassword": {
+      "strong": ["senha", "palavra passe", "senha atual", "senha antiga", "palavra passe atual"],
+      "weak": []
+    },
+    "newPassword": {
+      "strong": [
+        "nova senha",
+        "criar senha",
+        "crie uma senha",
+        "escolha uma senha",
+        "defina uma senha",
+        "nova palavra passe"
+      ],
+      "weak": []
+    },
+    "confirmPassword": {
+      "strong": [
+        "confirmar senha",
+        "confirmar a senha",
+        "confirme a senha",
+        "confirme sua senha",
+        "confirmação de senha",
+        "repetir senha",
+        "repita a senha",
+        "confirmar nova senha",
+        "confirme a nova senha",
+        "confirmar palavra passe",
+        "repita a palavra passe"
+      ],
+      "weak": []
+    },
+    "totp": {
+      "strong": [
+        "código de verificação",
+        "código de autenticação",
+        "código de uso único",
+        "código de acesso",
+        "código de confirmação",
+        "código sms",
+        "senha de uso único"
+      ],
+      "weak": ["código", "código de segurança"]
+    },
+    "cardholder": {
+      "strong": [
+        "titular do cartão",
+        "titular",
+        "nome do titular",
+        "nome no cartão",
+        "nome impresso no cartão"
+      ],
+      "weak": []
+    },
+    "cardNumber": {
+      "strong": [
+        "número do cartão",
+        "número cartão",
+        "número do cartão de crédito",
+        "cartão de crédito",
+        "cartão de débito"
+      ],
+      "weak": ["cartão"]
+    },
+    "cardExpMonth": {
+      "strong": ["mês de validade", "mês de vencimento", "mês de expiração"],
+      "weak": ["mês"]
+    },
+    "cardExpYear": {
+      "strong": ["ano de validade", "ano de vencimento", "ano de expiração"],
+      "weak": ["ano"]
+    },
+    "cardExpCombined": {
+      "strong": ["data de validade", "validade", "data de vencimento", "data de expiração"],
+      "weak": ["vencimento"]
+    },
+    "cardCvv": {
+      "strong": [
+        "código de segurança",
+        "código de segurança do cartão",
+        "código de verificação do cartão",
+        "código cvv"
+      ],
+      "weak": []
+    },
+    "givenName": {
+      "strong": ["primeiro nome", "nome próprio"],
+      "weak": []
+    },
+    "familyName": {
+      "strong": ["sobrenome", "último nome"],
+      "weak": ["apelido"]
+    },
+    "fullName": {
+      "strong": ["nome completo", "nome e sobrenome"],
+      "weak": ["nome"]
+    },
+    "company": {
+      "strong": ["empresa", "nome da empresa", "razão social"],
+      "weak": []
+    },
+    "addressLine1": {
+      "strong": [
+        "endereço",
+        "rua",
+        "logradouro",
+        "morada",
+        "endereço de entrega",
+        "endereço de cobrança",
+        "endereço residencial"
+      ],
+      "weak": []
+    },
+    "addressLine2": {
+      "strong": ["complemento", "apartamento", "andar"],
+      "weak": ["bairro"]
+    },
+    "city": {
+      "strong": ["cidade", "município", "localidade"],
+      "weak": []
+    },
+    "region": {
+      "strong": ["estado", "distrito", "província"],
+      "weak": ["uf"]
+    },
+    "postalCode": {
+      "strong": ["cep", "código postal"],
+      "weak": []
+    },
+    "country": {
+      "strong": ["país", "país de residência"],
+      "weak": []
+    },
+    "nationalId": {
+      "strong": [
+        "cpf",
+        "cnpj",
+        "nif",
+        "número do documento",
+        "documento de identidade",
+        "cartão de cidadão",
+        "número de contribuinte"
+      ],
+      "weak": ["documento", "rg"]
+    },
+    "apiKey": {
+      "strong": ["chave de api", "chave da api", "chave api", "token de acesso"],
+      "weak": []
+    },
+    "apiSecret": {
+      "strong": ["chave secreta", "segredo do cliente"],
+      "weak": ["segredo"]
+    }
+  },
+  "actions": {
+    "signIn": ["entrar", "fazer login", "iniciar sessão", "acessar", "aceder"],
+    "signUp": [
+      "cadastrar",
+      "cadastre se",
+      "cadastro",
+      "criar conta",
+      "criar uma conta",
+      "crie sua conta",
+      "registrar",
+      "registar",
+      "inscrever se",
+      "inscreva se"
+    ],
+    "changePassword": [
+      "alterar senha",
+      "alterar a senha",
+      "mudar senha",
+      "trocar senha",
+      "redefinir senha",
+      "redefinir a senha",
+      "alterar palavra passe"
+    ],
+    "next": ["próximo", "avançar", "continuar", "seguinte"]
+  }
+}

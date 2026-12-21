@@ -1,10 +1,12 @@
 import { existsSync, globSync, readFileSync } from "node:fs";
 import { basename, join } from "node:path";
 import { Ajv2020, type ErrorObject, type ValidateFunction } from "ajv/dist/2020.js";
+import type { LocaleVocabulary, VetoVocabulary } from "../lexicon/reference/types.ts";
+import { checkVocabulary } from "./lexicon/vocabulary.ts";
 import { LOCALES } from "./locales.ts";
 import { isMain, REPO_ROOT } from "./paths.ts";
 
-export const SCHEMA_NAMES = ["locale", "scoring", "frames", "quirks", "vectors"] as const;
+export const SCHEMA_NAMES = ["locale", "vetoes", "scoring", "frames", "quirks", "vectors"] as const;
 export type SchemaName = (typeof SCHEMA_NAMES)[number];
 
 export interface ValidationResult {
@@ -43,12 +45,13 @@ export function describeError(error: ErrorObject): string {
 function schemaFor(file: string): SchemaName | undefined {
   if (/^locales\/[^/]+\.json$/.test(file)) return "locale";
   if (/^vectors\/[^/]+\.json$/.test(file)) return "vectors";
-  const name = /^(scoring|frames|quirks)\.json$/.exec(file)?.[1];
+  const name = /^(vetoes|scoring|frames|quirks)\.json$/.exec(file)?.[1];
   return name as SchemaName | undefined;
 }
 
 function requiredFiles(): string[] {
   return [
+    "vetoes.json",
     "scoring.json",
     "frames.json",
     "quirks.json",
@@ -65,6 +68,8 @@ export function validateLexicon(root = REPO_ROOT, { release = false } = {}): Val
   const lexicon = join(root, "lexicon");
   const checked: string[] = [];
   const errors: string[] = [];
+  const vocabularies: LocaleVocabulary[] = [];
+  let vetoes: VetoVocabulary | undefined;
   const files = globSync("**/*.json", { cwd: lexicon })
     .filter((file) => !file.startsWith("schema/"))
     .sort();
@@ -93,7 +98,12 @@ export function validateLexicon(root = REPO_ROOT, { release = false } = {}): Val
     if (locale !== undefined && locale !== basename(file, ".json")) {
       errors.push(`${label}: locale "${locale}" does not match the file name`);
     }
+    // The schema has just confirmed these shapes.
+    if (name === "locale") vocabularies.push(data as LocaleVocabulary);
+    if (name === "vetoes") vetoes = data as VetoVocabulary;
   }
+
+  errors.push(...checkVocabulary(vocabularies, vetoes));
 
   if (release) {
     for (const file of requiredFiles()) {

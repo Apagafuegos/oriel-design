@@ -29,6 +29,7 @@ function errorsFor(name: SchemaName, data: unknown): string[] {
 
 const invalidReasons: Record<SchemaName, string> = {
   locale: "/fields/currentPassword: must have required property 'strong'",
+  vetoes: "/categories/search/absolute:",
   scoring: "/weights/labelStrong: must be integer",
   frames: "/frames/0/kinds/4: must be one of cardholder",
   quirks: '/quirks/0: unknown property "skipVisibilityCheck"',
@@ -150,8 +151,20 @@ describe("validate runner", () => {
     ]);
   });
 
+  it("rejects a strong keyword that decides between two field kinds", () => {
+    const locale = readJson("lexicon/locales/en.json") as {
+      fields: Record<string, { strong: string[] }>;
+    };
+    locale.fields.city?.strong.push("User-Name");
+    write("locales/en.json", locale);
+    const { errors } = validateLexicon(root);
+    expect(errors).toHaveLength(1);
+    expect(errors[0]).toMatch(/strong keyword "user ?name" \(en fields\.username\) is also/i);
+    expect(errors[0]).toContain('"User-Name" (en fields.city)');
+  });
+
   it("requires the complete data set only for a release", () => {
     expect(validateLexicon(root).errors).toEqual([]);
-    expect(validateLexicon(root, { release: true }).errors).toHaveLength(29);
+    expect(validateLexicon(root, { release: true }).errors).toHaveLength(30);
   });
 });

@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": 1,
+  "categories": {
+    "decoy": {
+      "scope": "field",
+      "absolute": true,
+      "keywords": {
+        "en": ["example"],
+        "es": ["example"],
+        "de": ["example"],
+        "fr": ["example"],
+        "pt": ["example"],
+        "it": ["example"],
+        "nl": ["example"],
+        "pl": ["example"],
+        "ru": ["example"],
+        "ja": ["example"],
+        "zh": ["example"],
+        "ko": ["example"],
+        "tr": ["example"]
+      }
+    },
+    "search": {
+      "scope": "form",
+      "absolute": false,
+      "keywords": {
+        "en": ["example"],
+        "es": ["example"],
+        "de": ["example"],
+        "fr": ["example"],
+        "pt": ["example"],
+        "it": ["example"],
+        "nl": ["example"],
+        "pl": ["example"],
+        "ru": ["example"],
+        "ja": ["example"],
+        "zh": ["example"],
+        "ko": ["example"],
+        "tr": ["example"]
+      }
+    },
+    "captcha": {
+      "scope": "field",
+      "absolute": false,
+      "keywords": {
+        "en": ["example"],
+        "es": ["example"],
+        "de": ["example"],
+        "fr": ["example"],
+        "pt": ["example"],
+        "it": ["example"],
+        "nl": ["example"],
+        "pl": ["example"],
+        "ru": ["example"],
+        "ja": ["example"],
+        "zh": ["example"],
+        "ko": ["example"],
+        "tr": ["example"]
+      }
+    },
+    "coupon": {
+      "scope": "field",
+      "absolute": false,
+      "keywords": {
+        "en": ["example"],
+        "es": ["example"],
+        "de": ["example"],
+        "fr": ["example"],
+        "pt": ["example"],
+        "it": ["example"],
+        "nl": ["example"],
+        "pl": ["example"],
+        "ru": ["example"],
+        "ja": ["example"],
+        "zh": ["example"],
+        "ko": ["example"],
+        "tr": ["example"]
+      }
+    },
+    "newsletter": {
+      "scope": "form",
+      "absolute": false,
+      "keywords": {
+        "en": ["example"],
+        "es": ["example"],
+        "de": ["example"],
+        "fr": ["example"],
+        "pt": ["example"],
+        "it": ["example"],
+        "nl": ["example"],
+        "pl": ["example"],
+        "ru": ["example"],
+        "ja": ["example"],
+        "zh": ["example"],
+        "ko": ["example"],
+        "tr": ["example"]
+      }
+    },
+    "quantity": {
+      "scope": "field",
+      "absolute": false,
+      "keywords": {
+        "en": ["example"],
+        "es": ["example"],
+        "de": ["example"],
+        "fr": ["example"],
+        "pt": ["example"],
+        "it": ["example"],
+        "nl": ["example"],
+        "pl": ["example"],
+        "ru": ["example"],
+        "ja": ["example"],
+        "zh": ["example"],
+        "ko": ["example"],
+        "tr": ["example"]
+      }
+    },
+    "amount": {
+      "scope": "field",
+      "absolute": false,
+      "keywords": {
+        "en": ["example"],
+        "es": ["example"],
+        "de": ["example"],
+        "fr": ["example"],
+        "pt": ["example"],
+        "it": ["example"],
+        "nl": ["example"],
+        "pl": ["example"],
+        "ru": ["example"],
+        "ja": ["example"],
+        "zh": ["example"],
+        "ko": ["example"],
+        "tr": ["example"]
+      }
+    },
+    "comment": {
+      "scope": "field",
+      "absolute": false,
+      "keywords": {
+        "en": ["example"],
+        "es": ["example"],
+        "de": ["example"],
+        "fr": ["example"],
+        "pt": ["example"],
+        "it": ["example"],
+        "nl": ["example"],
+        "pl": ["example"],
+        "ru": ["example"],
+        "ja": ["example"],
+        "zh": ["example"],
+        "ko": ["example"],
+        "tr": ["example"]
+      }
+    }
+  }
+}

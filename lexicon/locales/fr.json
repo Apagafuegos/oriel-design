@@ -1,0 +1,262 @@
+{
+  "schemaVersion": 1,
+  "locale": "fr",
+  "script": "latin",
+  "fields": {
+    "username": {
+      "strong": [
+        "identifiant",
+        "nom d’utilisateur",
+        "nom utilisateur",
+        "pseudo",
+        "pseudonyme",
+        "nom de compte",
+        "identifiant ou email",
+        "email ou identifiant",
+        "email ou nom d’utilisateur",
+        "adresse email ou nom d’utilisateur",
+        "email ou numéro de téléphone",
+        "email ou téléphone"
+      ],
+      "weak": ["compte", "numéro client"]
+    },
+    "email": {
+      "strong": [
+        "courriel",
+        "adresse email",
+        "adresse mail",
+        "adresse courriel",
+        "adresse électronique",
+        "adresse de messagerie",
+        "messagerie"
+      ],
+      "weak": []
+    },
+    "phone": {
+      "strong": [
+        "téléphone",
+        "numéro de téléphone",
+        "téléphone portable",
+        "téléphone mobile",
+        "numéro de mobile",
+        "portable"
+      ],
+      "weak": []
+    },
+    "currentPassword": {
+      "strong": [
+        "mot de passe",
+        "mot de passe actuel",
+        "ancien mot de passe",
+        "mot de passe existant",
+        "mdp",
+        "code secret",
+        "code confidentiel"
+      ],
+      "weak": []
+    },
+    "newPassword": {
+      "strong": [
+        "nouveau mot de passe",
+        "nouveau mdp",
+        "créer un mot de passe",
+        "créez un mot de passe",
+        "choisir un mot de passe",
+        "choisissez un mot de passe"
+      ],
+      "weak": []
+    },
+    "confirmPassword": {
+      "strong": [
+        "confirmer mot de passe",
+        "confirmer le mot de passe",
+        "confirmez le mot de passe",
+        "confirmez votre mot de passe",
+        "confirmation du mot de passe",
+        "confirmation mot de passe",
+        "répéter le mot de passe",
+        "répétez le mot de passe",
+        "retapez le mot de passe",
+        "ressaisissez le mot de passe",
+        "confirmer le nouveau mot de passe",
+        "confirmez le nouveau mot de passe"
+      ],
+      "weak": []
+    },
+    "totp": {
+      "strong": [
+        "code de vérification",
+        "code à usage unique",
+        "code de confirmation",
+        "code de validation",
+        "code d’authentification",
+        "code de connexion",
+        "code sms",
+        "code reçu par sms",
+        "mot de passe à usage unique"
+      ],
+      "weak": ["code de sécurité"]
+    },
+    "cardholder": {
+      "strong": [
+        "titulaire de la carte",
+        "titulaire",
+        "nom sur la carte",
+        "nom du titulaire",
+        "nom du titulaire de la carte",
+        "nom du porteur"
+      ],
+      "weak": []
+    },
+    "cardNumber": {
+      "strong": [
+        "numéro de carte",
+        "numéro carte",
+        "numéro de la carte",
+        "numéro de carte bancaire",
+        "numéro de carte de crédit",
+        "carte bancaire",
+        "carte de crédit"
+      ],
+      "weak": ["carte"]
+    },
+    "cardExpMonth": {
+      "strong": ["mois d’expiration", "mois expiration"],
+      "weak": ["mois"]
+    },
+    "cardExpYear": {
+      "strong": ["année d’expiration", "année expiration"],
+      "weak": ["année"]
+    },
+    "cardExpCombined": {
+      "strong": [
+        "date d’expiration",
+        "date expiration",
+        "date de validité",
+        "fin de validité",
+        "expire fin",
+        "mm aa"
+      ],
+      "weak": []
+    },
+    "cardCvv": {
+      "strong": [
+        "cryptogramme",
+        "cryptogramme visuel",
+        "code de sécurité",
+        "code de sécurité de la carte",
+        "code cvv"
+      ],
+      "weak": []
+    },
+    "givenName": {
+      "strong": ["prénom", "prénoms"],
+      "weak": []
+    },
+    "familyName": {
+      "strong": ["nom", "nom de famille"],
+      "weak": []
+    },
+    "fullName": {
+      "strong": ["nom complet", "nom et prénom", "nom et prénoms", "prénom et nom", "nom prénom"],
+      "weak": []
+    },
+    "company": {
+      "strong": [
+        "entreprise",
+        "société",
+        "nom de l’entreprise",
+        "nom de la société",
+        "raison sociale",
+        "organisme"
+      ],
+      "weak": []
+    },
+    "addressLine1": {
+      "strong": [
+        "adresse",
+        "rue",
+        "adresse postale",
+        "adresse de livraison",
+        "adresse de facturation",
+        "numéro et rue",
+        "numéro et nom de rue",
+        "adresse ligne 1"
+      ],
+      "weak": []
+    },
+    "addressLine2": {
+      "strong": [
+        "complément d’adresse",
+        "complément adresse",
+        "appartement",
+        "étage",
+        "adresse ligne 2"
+      ],
+      "weak": ["bâtiment"]
+    },
+    "city": {
+      "strong": ["ville", "commune", "localité"],
+      "weak": []
+    },
+    "region": {
+      "strong": ["région", "département"],
+      "weak": ["état"]
+    },
+    "postalCode": {
+      "strong": ["code postal"],
+      "weak": ["cp"]
+    },
+    "country": {
+      "strong": ["pays", "pays de résidence"],
+      "weak": []
+    },
+    "nationalId": {
+      "strong": [
+        "numéro de sécurité sociale",
+        "numéro fiscal",
+        "carte d’identité",
+        "numéro de carte d’identité",
+        "numéro carte identité",
+        "pièce d’identité",
+        "numéro de passeport"
+      ],
+      "weak": ["passeport"]
+    },
+    "apiKey": {
+      "strong": ["clé api", "clé d’api", "jeton d’accès", "jeton api"],
+      "weak": []
+    },
+    "apiSecret": {
+      "strong": ["clé secrète", "secret client"],
+      "weak": []
+    }
+  },
+  "actions": {
+    "signIn": [
+      "se connecter",
+      "me connecter",
+      "connectez vous",
+      "connexion",
+      "s’identifier",
+      "identifiez vous"
+    ],
+    "signUp": [
+      "s’inscrire",
+      "m’inscrire",
+      "inscrivez vous",
+      "inscription",
+      "créer un compte",
+      "créer mon compte",
+      "créez votre compte"
+    ],
+    "changePassword": [
+      "changer le mot de passe",
+      "changer de mot de passe",
+      "modifier le mot de passe",
+      "modifier mon mot de passe",
+      "réinitialiser le mot de passe"
+    ],
+    "next": ["suivant", "continuer", "poursuivre"]
+  }
+}

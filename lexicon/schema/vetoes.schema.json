@@ -1,0 +1,169 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://pk-design.invalid/lexicon/schema/vetoes.schema.json",
+  "title": "Veto vocabulary",
+  "description": "Words that exclude a field, whatever its positive score. A visibility veto has no words: the client reports it.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "dataVersion", "categories"],
+  "properties": {
+    "schemaVersion": {
+      "$ref": "common.schema.json#/$defs/schemaVersion"
+    },
+    "dataVersion": {
+      "description": "Incremented whenever a rule or keyword changes.",
+      "type": "integer",
+      "minimum": 1
+    },
+    "categories": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "decoy",
+        "search",
+        "captcha",
+        "coupon",
+        "newsletter",
+        "quantity",
+        "amount",
+        "comment"
+      ],
+      "properties": {
+        "decoy": {
+          "$ref": "#/$defs/absoluteCategory"
+        },
+        "search": {
+          "$ref": "#/$defs/lexicalCategory"
+        },
+        "captcha": {
+          "$ref": "#/$defs/lexicalCategory"
+        },
+        "coupon": {
+          "$ref": "#/$defs/lexicalCategory"
+        },
+        "newsletter": {
+          "$ref": "#/$defs/lexicalCategory"
+        },
+        "quantity": {
+          "$ref": "#/$defs/lexicalCategory"
+        },
+        "amount": {
+          "$ref": "#/$defs/lexicalCategory"
+        },
+        "comment": {
+          "$ref": "#/$defs/lexicalCategory"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "absoluteCategory": {
+      "description": "No positive signal overrides this veto, not even an autocomplete token.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["scope", "absolute", "keywords"],
+      "properties": {
+        "scope": {
+          "description": "`field` reads the field's own texts. `form` also reads the text around it, unless the form signs somebody in.",
+          "enum": ["field", "form"]
+        },
+        "absolute": {
+          "const": true
+        },
+        "keywords": {
+          "$ref": "#/$defs/keywords"
+        }
+      }
+    },
+    "lexicalCategory": {
+      "description": "A credential autocomplete token overrides this veto.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["scope", "absolute", "keywords"],
+      "properties": {
+        "scope": {
+          "description": "`field` reads the field's own texts. `form` also reads the text around it, unless the form signs somebody in.",
+          "enum": ["field", "form"]
+        },
+        "absolute": {
+          "const": false
+        },
+        "keywords": {
+          "$ref": "#/$defs/keywords"
+        }
+      }
+    },
+    "keywords": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["en", "es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"],
+      "properties": {
+        "en": {
+          "type": "array",
+          "$ref": "common.schema.json#/$defs/keywordList",
+          "minItems": 1
+        },
+        "es": {
+          "type": "array",
+          "$ref": "common.schema.json#/$defs/keywordList",
+          "minItems": 1
+        },
+        "de": {
+          "type": "array",
+          "$ref": "common.schema.json#/$defs/keywordList",
+          "minItems": 1
+        },
+        "fr": {
+          "type": "array",
+          "$ref": "common.schema.json#/$defs/keywordList",
+          "minItems": 1
+        },
+        "pt": {
+          "type": "array",
+          "$ref": "common.schema.json#/$defs/keywordList",
+          "minItems": 1
+        },
+        "it": {
+          "type": "array",
+          "$ref": "common.schema.json#/$defs/keywordList",
+          "minItems": 1
+        },
+        "nl": {
+          "type": "array",
+          "$ref": "common.schema.json#/$defs/keywordList",
+          "minItems": 1
+        },
+        "pl": {
+          "type": "array",
+          "$ref": "common.schema.json#/$defs/keywordList",
+          "minItems": 1
+        },
+        "ru": {
+          "type": "array",
+          "$ref": "common.schema.json#/$defs/keywordList",
+          "minItems": 1
+        },
+        "ja": {
+          "type": "array",
+          "$ref": "common.schema.json#/$defs/keywordList",
+          "minItems": 1
+        },
+        "zh": {
+          "type": "array",
+          "$ref": "common.schema.json#/$defs/keywordList",
+          "minItems": 1
+        },
+        "ko": {
+          "type": "array",
+          "$ref": "common.schema.json#/$defs/keywordList",
+          "minItems": 1
+        },
+        "tr": {
+          "type": "array",
+          "$ref": "common.schema.json#/$defs/keywordList",
+          "minItems": 1
+        }
+      }
+    }
+  }
+}

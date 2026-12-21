@@ -121,6 +121,10 @@
           "description": "False marks a decoy: the client found the field not visible to the user.",
           "type": "boolean"
         },
+        "quirkKind": {
+          "description": "Kind that a site quirk assigns to the field.",
+          "$ref": "common.schema.json#/$defs/fieldKind"
+        },
         "form": {
           "type": "object",
           "additionalProperties": false,

@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 1,
+  "locale": "it",
+  "script": "latin",
+  "fields": {
+    "username": {
+      "strong": [
+        "nome utente",
+        "utente",
+        "id utente",
+        "codice utente",
+        "codice cliente",
+        "email o nome utente",
+        "nome utente o email",
+        "email o telefono"
+      ],
+      "weak": []
+    },
+    "email": {
+      "strong": [
+        "indirizzo email",
+        "posta elettronica",
+        "indirizzo di posta elettronica",
+        "casella di posta"
+      ],
+      "weak": []
+    },
+    "phone": {
+      "strong": [
+        "telefono",
+        "numero di telefono",
+        "cellulare",
+        "numero di cellulare",
+        "telefono cellulare",
+        "recapito telefonico"
+      ],
+      "weak": []
+    },
+    "currentPassword": {
+      "strong": [
+        "password",
+        "parola d’ordine",
+        "password attuale",
+        "password corrente",
+        "vecchia password"
+      ],
+      "weak": []
+    },
+    "newPassword": {
+      "strong": [
+        "nuova password",
+        "crea password",
+        "crea una password",
+        "scegli una password",
+        "imposta password"
+      ],
+      "weak": []
+    },
+    "confirmPassword": {
+      "strong": [
+        "conferma password",
+        "conferma la password",
+        "ripeti password",
+        "ripeti la password",
+        "reinserisci password",
+        "conferma nuova password",
+        "conferma la nuova password",
+        "ripeti nuova password"
+      ],
+      "weak": []
+    },
+    "totp": {
+      "strong": [
+        "codice di verifica",
+        "codice monouso",
+        "codice otp",
+        "codice di autenticazione",
+        "codice di accesso",
+        "codice di conferma",
+        "codice temporaneo",
+        "codice sms"
+      ],
+      "weak": ["codice"]
+    },
+    "cardholder": {
+      "strong": [
+        "titolare della carta",
+        "titolare",
+        "nome sulla carta",
+        "nome del titolare",
+        "intestatario",
+        "intestatario della carta"
+      ],
+      "weak": []
+    },
+    "cardNumber": {
+      "strong": [
+        "numero della carta",
+        "numero di carta",
+        "numero carta",
+        "carta di credito",
+        "numero carta di credito",
+        "numero della carta di credito"
+      ],
+      "weak": ["carta"]
+    },
+    "cardExpMonth": {
+      "strong": ["mese di scadenza", "mese scadenza"],
+      "weak": ["mese"]
+    },
+    "cardExpYear": {
+      "strong": ["anno di scadenza", "anno scadenza"],
+      "weak": ["anno"]
+    },
+    "cardExpCombined": {
+      "strong": ["data di scadenza", "data scadenza", "scadenza", "mm aa"],
+      "weak": []
+    },
+    "cardCvv": {
+      "strong": [
+        "codice di sicurezza",
+        "codice di sicurezza della carta",
+        "codice di verifica della carta",
+        "codice cvv"
+      ],
+      "weak": []
+    },
+    "givenName": {
+      "strong": ["nome", "nome di battesimo"],
+      "weak": []
+    },
+    "familyName": {
+      "strong": ["cognome"],
+      "weak": []
+    },
+    "fullName": {
+      "strong": ["nome e cognome", "nome cognome", "cognome e nome", "nome completo", "nominativo"],
+      "weak": []
+    },
+    "company": {
+      "strong": [
+        "azienda",
+        "nome azienda",
+        "società",
+        "nome della società",
+        "ragione sociale",
+        "ditta"
+      ],
+      "weak": []
+    },
+    "addressLine1": {
+      "strong": [
+        "indirizzo",
+        "indirizzo di residenza",
+        "indirizzo di spedizione",
+        "indirizzo di fatturazione",
+        "via e numero civico"
+      ],
+      "weak": ["via"]
+    },
+    "addressLine2": {
+      "strong": ["indirizzo 2", "indirizzo riga 2", "appartamento"],
+      "weak": ["interno", "scala", "piano"]
+    },
+    "city": {
+      "strong": ["città", "comune", "località"],
+      "weak": []
+    },
+    "region": {
+      "strong": ["provincia", "regione"],
+      "weak": []
+    },
+    "postalCode": {
+      "strong": ["cap", "codice postale", "codice di avviamento postale"],
+      "weak": []
+    },
+    "country": {
+      "strong": ["paese", "nazione", "stato", "paese di residenza"],
+      "weak": []
+    },
+    "nationalId": {
+      "strong": [
+        "codice fiscale",
+        "partita iva",
+        "numero documento",
+        "numero di documento",
+        "carta d’identità",
+        "numero carta d’identità",
+        "numero passaporto"
+      ],
+      "weak": ["documento", "passaporto"]
+    },
+    "apiKey": {
+      "strong": ["chiave api", "token di accesso", "token api"],
+      "weak": []
+    },
+    "apiSecret": {
+      "strong": ["chiave segreta", "segreto client"],
+      "weak": ["segreto"]
+    }
+  },
+  "actions": {
+    "signIn": ["accedi", "accesso", "effettua l’accesso", "esegui l’accesso", "entra"],
+    "signUp": ["registrati", "registrazione", "iscriviti", "crea account", "crea un account"],
+    "changePassword": [
+      "cambia password",
+      "modifica password",
+      "aggiorna password",
+      "reimposta password",
+      "reimposta la password"
+    ],
+    "next": ["avanti", "continua", "prosegui", "procedi"]
+  }
+}

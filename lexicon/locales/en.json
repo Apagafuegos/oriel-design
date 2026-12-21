@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 1,
+  "locale": "en",
+  "script": "latin",
+  "fields": {
+    "username": {
+      "strong": [
+        "user name",
+        "user id",
+        "user",
+        "login",
+        "login id",
+        "account name",
+        "screen name",
+        "member id",
+        "sign in name",
+        "email or username",
+        "username or email",
+        "email or phone",
+        "phone or email",
+        "email or mobile number",
+        "mobile number or email",
+        "email phone or username"
+      ],
+      "weak": ["id", "account", "member", "nickname", "customer number"]
+    },
+    "email": {
+      "strong": ["email", "email address", "mail address"],
+      "weak": ["mail"]
+    },
+    "phone": {
+      "strong": [
+        "phone",
+        "phone number",
+        "telephone",
+        "telephone number",
+        "mobile",
+        "mobile number",
+        "mobile phone",
+        "cell phone",
+        "contact number",
+        "tel"
+      ],
+      "weak": ["cell"]
+    },
+    "currentPassword": {
+      "strong": [
+        "password",
+        "passwd",
+        "pwd",
+        "passphrase",
+        "current password",
+        "old password",
+        "existing password",
+        "previous password",
+        "current passwd",
+        "old passwd",
+        "old pwd"
+      ],
+      "weak": ["pass", "pin", "passcode", "psw", "pw"]
+    },
+    "newPassword": {
+      "strong": [
+        "new password",
+        "create password",
+        "create a password",
+        "choose password",
+        "choose a password",
+        "set password",
+        "set a password",
+        "new passwd",
+        "new pwd"
+      ],
+      "weak": []
+    },
+    "confirmPassword": {
+      "strong": [
+        "confirm password",
+        "confirm your password",
+        "password confirmation",
+        "password confirm",
+        "repeat password",
+        "password repeat",
+        "password again",
+        "retype password",
+        "reenter password",
+        "reenter your password",
+        "verify password",
+        "confirm new password",
+        "repeat new password",
+        "retype new password",
+        "verify new password",
+        "password 2",
+        "confirm pwd",
+        "confirm passwd"
+      ],
+      "weak": []
+    },
+    "totp": {
+      "strong": [
+        "one time code",
+        "one time password",
+        "one time passcode",
+        "otp",
+        "otp code",
+        "totp",
+        "verification code",
+        "authentication code",
+        "authenticator code",
+        "two factor code",
+        "two factor authentication code",
+        "2fa",
+        "2fa code",
+        "mfa",
+        "mfa code",
+        "login code",
+        "sign in code",
+        "auth code",
+        "sms code",
+        "6 digit code",
+        "six digit code"
+      ],
+      "weak": ["code", "passcode", "security code"]
+    },
+    "cardholder": {
+      "strong": [
+        "cardholder",
+        "cardholder name",
+        "name on card",
+        "card name",
+        "name of cardholder",
+        "card owner",
+        "cc name",
+        "name as it appears on card"
+      ],
+      "weak": []
+    },
+    "cardNumber": {
+      "strong": [
+        "card number",
+        "credit card number",
+        "debit card number",
+        "credit card",
+        "cc number",
+        "cc num",
+        "card no",
+        "card num"
+      ],
+      "weak": ["card", "cc", "pan"]
+    },
+    "cardExpMonth": {
+      "strong": [
+        "expiration month",
+        "expiry month",
+        "exp month",
+        "card month",
+        "cc exp month",
+        "cc month"
+      ],
+      "weak": ["month"]
+    },
+    "cardExpYear": {
+      "strong": [
+        "expiration year",
+        "expiry year",
+        "exp year",
+        "card year",
+        "cc exp year",
+        "cc year"
+      ],
+      "weak": ["year"]
+    },
+    "cardExpCombined": {
+      "strong": [
+        "expiration date",
+        "expiry date",
+        "expiry",
+        "expiration",
+        "exp date",
+        "card expiry",
+        "card expiration",
+        "cc exp",
+        "mm yy",
+        "mm yyyy",
+        "valid thru",
+        "good thru"
+      ],
+      "weak": ["exp"]
+    },
+    "cardCvv": {
+      "strong": [
+        "cvv",
+        "cvc",
+        "cvv2",
+        "cvc2",
+        "cvv code",
+        "cvc code",
+        "security code",
+        "card security code",
+        "card verification code",
+        "card verification number",
+        "card verification value"
+      ],
+      "weak": ["cid", "csc"]
+    },
+    "givenName": {
+      "strong": ["first name", "given name", "forename", "fname"],
+      "weak": []
+    },
+    "familyName": {
+      "strong": ["last name", "family name", "surname", "lname"],
+      "weak": []
+    },
+    "fullName": {
+      "strong": [
+        "full name",
+        "your name",
+        "first and last name",
+        "contact name",
+        "recipient name",
+        "legal name"
+      ],
+      "weak": ["name"]
+    },
+    "company": {
+      "strong": [
+        "company",
+        "company name",
+        "organization",
+        "organisation",
+        "organization name",
+        "organisation name",
+        "business name",
+        "employer"
+      ],
+      "weak": ["business"]
+    },
+    "addressLine1": {
+      "strong": [
+        "address",
+        "address line 1",
+        "address 1",
+        "street address",
+        "street",
+        "home address",
+        "billing address",
+        "shipping address",
+        "delivery address",
+        "mailing address",
+        "street name"
+      ],
+      "weak": []
+    },
+    "addressLine2": {
+      "strong": [
+        "address line 2",
+        "address 2",
+        "apartment",
+        "apt",
+        "suite",
+        "apartment suite unit",
+        "apartment number",
+        "unit number"
+      ],
+      "weak": ["unit", "floor", "building"]
+    },
+    "city": {
+      "strong": ["city", "town", "city town", "town city", "suburb", "locality"],
+      "weak": []
+    },
+    "region": {
+      "strong": ["state", "province", "region", "county", "state province", "state region"],
+      "weak": ["territory"]
+    },
+    "postalCode": {
+      "strong": ["zip", "zip code", "postal code", "postcode", "zip postal code"],
+      "weak": ["postal"]
+    },
+    "country": {
+      "strong": [
+        "country",
+        "country region",
+        "country or region",
+        "country of residence",
+        "nation"
+      ],
+      "weak": []
+    },
+    "nationalId": {
+      "strong": [
+        "social security number",
+        "ssn",
+        "national id",
+        "national id number",
+        "national insurance number",
+        "national identification number",
+        "tax id",
+        "passport number",
+        "driver license number",
+        "drivers license number",
+        "id number",
+        "id card number",
+        "identity card number"
+      ],
+      "weak": ["passport"]
+    },
+    "apiKey": {
+      "strong": [
+        "api key",
+        "api token",
+        "access token",
+        "access key",
+        "access key id",
+        "personal access token",
+        "bearer token",
+        "auth token",
+        "app key",
+        "application key",
+        "developer key"
+      ],
+      "weak": ["token", "client id"]
+    },
+    "apiSecret": {
+      "strong": [
+        "api secret",
+        "secret key",
+        "client secret",
+        "secret access key",
+        "app secret",
+        "consumer secret",
+        "shared secret",
+        "signing secret",
+        "webhook secret",
+        "private key"
+      ],
+      "weak": ["secret"]
+    }
+  },
+  "actions": {
+    "signIn": ["sign in", "log in", "sign on"],
+    "signUp": [
+      "sign up",
+      "register",
+      "create account",
+      "create an account",
+      "create your account",
+      "join",
+      "join now",
+      "get started"
+    ],
+    "changePassword": [
+      "change password",
+      "change your password",
+      "update password",
+      "reset password",
+      "reset your password",
+      "set new password",
+      "save password"
+    ],
+    "next": ["next", "continue", "proceed"]
+  }
+}
