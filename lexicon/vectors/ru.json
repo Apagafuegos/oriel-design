@@ -590,6 +590,334 @@
         "score": 0,
         "veto": "captcha"
       }
+    },
+    {
+      "id": "ru-032",
+      "input": {
+        "tag": "input",
+        "label": "Почтовый ящик",
+        "type": "text",
+        "name": "f1",
+        "nearbyText": "Почтовый ящик"
+      },
+      "expected": {
+        "tokens": {
+          "label": ["почтовыи", "ящик"],
+          "name": ["f", "1"],
+          "nearbyText": ["почтовыи", "ящик"]
+        },
+        "kind": "email",
+        "score": 60,
+        "veto": null
+      }
+    },
+    {
+      "id": "ru-033",
+      "input": {
+        "tag": "input",
+        "label": "Номер мобильного",
+        "type": "text",
+        "name": "f1",
+        "nearbyText": "Номер мобильного"
+      },
+      "expected": {
+        "tokens": {
+          "label": ["номер", "мобильного"],
+          "name": ["f", "1"],
+          "nearbyText": ["номер", "мобильного"]
+        },
+        "kind": "phone",
+        "score": 60,
+        "veto": null
+      }
+    },
+    {
+      "id": "ru-034",
+      "input": {
+        "tag": "input",
+        "label": "Введите пароль повторно",
+        "type": "password",
+        "name": "f1",
+        "nearbyText": "Введите пароль повторно",
+        "form": {
+          "passwordIndex": 1,
+          "passwordFieldCount": 2
+        }
+      },
+      "expected": {
+        "tokens": {
+          "label": ["введите", "пароль", "повторно"],
+          "name": ["f", "1"],
+          "nearbyText": ["введите", "пароль", "повторно"]
+        },
+        "kind": "confirmPassword",
+        "score": 120,
+        "veto": null
+      }
+    },
+    {
+      "id": "ru-035",
+      "input": {
+        "tag": "input",
+        "label": "Повторный ввод пароля",
+        "type": "password",
+        "name": "f1",
+        "nearbyText": "Повторный ввод пароля",
+        "form": {
+          "passwordIndex": 1,
+          "passwordFieldCount": 2
+        }
+      },
+      "expected": {
+        "tokens": {
+          "label": ["повторныи", "ввод", "пароля"],
+          "name": ["f", "1"],
+          "nearbyText": ["повторныи", "ввод", "пароля"]
+        },
+        "kind": "confirmPassword",
+        "score": 120,
+        "veto": null
+      }
+    },
+    {
+      "id": "ru-036",
+      "input": {
+        "tag": "input",
+        "label": "Код из письма",
+        "type": "text",
+        "name": "f1",
+        "nearbyText": "Код из письма"
+      },
+      "expected": {
+        "tokens": {
+          "label": ["код", "из", "письма"],
+          "name": ["f", "1"],
+          "nearbyText": ["код", "из", "письма"]
+        },
+        "kind": "totp",
+        "score": 60,
+        "veto": null
+      }
+    },
+    {
+      "id": "ru-037",
+      "input": {
+        "tag": "input",
+        "label": "СМС-код",
+        "type": "text",
+        "name": "f1",
+        "nearbyText": "СМС-код"
+      },
+      "expected": {
+        "tokens": {
+          "label": ["смс", "код"],
+          "name": ["f", "1"],
+          "nearbyText": ["смс", "код"]
+        },
+        "kind": "totp",
+        "score": 60,
+        "veto": null
+      }
+    },
+    {
+      "id": "ru-038",
+      "input": {
+        "tag": "input",
+        "label": "Код из приложения",
+        "type": "text",
+        "name": "f1",
+        "nearbyText": "Код из приложения"
+      },
+      "expected": {
+        "tokens": {
+          "label": ["код", "из", "приложения"],
+          "name": ["f", "1"],
+          "nearbyText": ["код", "из", "приложения"]
+        },
+        "kind": "totp",
+        "score": 60,
+        "veto": null
+      }
+    },
+    {
+      "id": "ru-039",
+      "input": {
+        "tag": "input",
+        "label": "Номер кредитной карты",
+        "type": "text",
+        "name": "f1",
+        "nearbyText": "Номер кредитной карты"
+      },
+      "expected": {
+        "tokens": {
+          "label": ["номер", "кредитнои", "карты"],
+          "name": ["f", "1"],
+          "nearbyText": ["номер", "кредитнои", "карты"]
+        },
+        "kind": "cardNumber",
+        "score": 60,
+        "veto": null
+      }
+    },
+    {
+      "id": "ru-040",
+      "input": {
+        "tag": "input",
+        "label": "Действует до",
+        "type": "text",
+        "name": "f1",
+        "nearbyText": "Действует до"
+      },
+      "expected": {
+        "tokens": {
+          "label": ["деиствует", "до"],
+          "name": ["f", "1"],
+          "nearbyText": ["деиствует", "до"]
+        },
+        "kind": "cardExpCombined",
+        "score": 60,
+        "veto": null
+      }
+    },
+    {
+      "id": "ru-041",
+      "input": {
+        "tag": "input",
+        "label": "Код на обратной стороне карты",
+        "type": "text",
+        "name": "f1",
+        "nearbyText": "Код на обратной стороне карты"
+      },
+      "expected": {
+        "tokens": {
+          "label": ["код", "на", "обратнои", "стороне", "карты"],
+          "name": ["f", "1"],
+          "nearbyText": ["код", "на", "обратнои", "стороне", "карты"]
+        },
+        "kind": "cardCvv",
+        "score": 60,
+        "veto": null
+      }
+    },
+    {
+      "id": "ru-042",
+      "input": {
+        "tag": "input",
+        "label": "Название организации",
+        "type": "text",
+        "name": "f1",
+        "nearbyText": "Название организации"
+      },
+      "expected": {
+        "tokens": {
+          "label": ["название", "организации"],
+          "name": ["f", "1"],
+          "nearbyText": ["название", "организации"]
+        },
+        "kind": "company",
+        "score": 60,
+        "veto": null
+      }
+    },
+    {
+      "id": "ru-043",
+      "input": {
+        "tag": "input",
+        "label": "СНИЛС",
+        "type": "text",
+        "name": "f1",
+        "nearbyText": "СНИЛС"
+      },
+      "expected": {
+        "tokens": {
+          "label": ["снилс"],
+          "name": ["f", "1"],
+          "nearbyText": ["снилс"]
+        },
+        "kind": "nationalId",
+        "score": 60,
+        "veto": null
+      }
+    },
+    {
+      "id": "ru-044",
+      "input": {
+        "tag": "input",
+        "label": "Идентификатор",
+        "type": "text",
+        "name": "f1",
+        "nearbyText": "Идентификатор"
+      },
+      "expected": {
+        "tokens": {
+          "label": ["идентификатор"],
+          "name": ["f", "1"],
+          "nearbyText": ["идентификатор"]
+        },
+        "kind": "username",
+        "score": 60,
+        "veto": null
+      }
+    },
+    {
+      "id": "ru-045",
+      "input": {
+        "tag": "input",
+        "label": "Телефон или электронная почта",
+        "type": "text",
+        "name": "f1",
+        "nearbyText": "Телефон или электронная почта"
+      },
+      "expected": {
+        "tokens": {
+          "label": ["телефон", "или", "электронная", "почта"],
+          "name": ["f", "1"],
+          "nearbyText": ["телефон", "или", "электронная", "почта"]
+        },
+        "kind": "username",
+        "score": 60,
+        "veto": null
+      }
+    },
+    {
+      "id": "ru-046",
+      "input": {
+        "tag": "input",
+        "label": "Шестизначный код",
+        "type": "text",
+        "name": "f1",
+        "nearbyText": "Шестизначный код"
+      },
+      "expected": {
+        "tokens": {
+          "label": ["шестизначныи", "код"],
+          "name": ["f", "1"],
+          "nearbyText": ["шестизначныи", "код"]
+        },
+        "kind": "totp",
+        "score": 60,
+        "veto": null
+      }
+    },
+    {
+      "id": "ru-047",
+      "input": {
+        "tag": "input",
+        "label": "Имя и фамилия, как на карте",
+        "type": "text",
+        "name": "f1",
+        "nearbyText": "Имя и фамилия, как на карте"
+      },
+      "expected": {
+        "tokens": {
+          "label": ["имя", "и", "фамилия", "как", "на", "карте"],
+          "name": ["f", "1"],
+          "nearbyText": ["имя", "и", "фамилия", "как", "на", "карте"]
+        },
+        "kind": "cardholder",
+        "score": 60,
+        "veto": null
+      }
     }
   ]
 }
