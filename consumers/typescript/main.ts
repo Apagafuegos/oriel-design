@@ -12,8 +12,8 @@ import { formatMessage } from "@oriel/i18n";
 import { en } from "@oriel/i18n/en";
 import { iconSymbols } from "@oriel/icons";
 
-assert.equal(color.light.action.primary.bg, "#1E4258");
-assert.equal(color.dark.action.primary.bg, "#A9D0E3");
+assert.equal(color.light.action.primary.bg, "#1e4258");
+assert.equal(color.dark.action.primary.bg, "#a9d0e3");
 assert.equal(formatMessage(en, "agent.fill.notice"), "Filled by agent via Oriel");
 assert.ok("item.login" in iconSymbols);
 
