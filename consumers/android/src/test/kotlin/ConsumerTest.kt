@@ -1,14 +1,14 @@
-package com.pk.consumer
+package com.oriel.consumer
 
 import androidx.compose.ui.graphics.Color
-import com.pk.design.PkTokens
+import com.oriel.design.OrielTokens
 import org.junit.Assert.assertEquals
 import org.junit.Test
 
 class ConsumerTest {
     @Test
     fun readsThePrimaryAction() {
-        assertEquals(Color(0xFF15803D), PkTokens.light.actionPrimaryBg)
-        assertEquals(Color(0xFF22C55E), PkTokens.dark.actionPrimaryBg)
+        assertEquals(Color(0xFF1E4258), OrielTokens.light.actionPrimaryBg)
+        assertEquals(Color(0xFFA9D0E3), OrielTokens.dark.actionPrimaryBg)
     }
 }

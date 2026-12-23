@@ -1,10 +1,10 @@
 [package]
-name = "pk-design-consumer"
+name = "oriel-design-consumer"
 version = "0.0.0"
 edition = "2024"
 publish = false
 
 [dependencies]
-pk-theme = { path = "../release/pk-theme" }
+oriel-theme = { path = "../release/oriel-theme" }
 
 [workspace]

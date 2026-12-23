@@ -2,6 +2,6 @@
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
     <!-- Fails to link when the library does not deliver its resources. -->
     <application
-        android:icon="@drawable/pk_ic_item_login"
-        android:label="@string/pk_agent_fill_notice" />
+        android:icon="@drawable/oriel_ic_item_login"
+        android:label="@string/oriel_agent_fill_notice" />
 </manifest>
