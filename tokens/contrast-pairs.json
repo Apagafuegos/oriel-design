@@ -2,15 +2,30 @@
   "pairs": {
     "color.text.default": {
       "role": "text",
-      "on": ["color.surface.base", "color.surface.raised", "color.surface.subtle"]
+      "on": [
+        "color.surface.base",
+        "color.surface.raised",
+        "color.surface.subtle",
+        "color.surface.selected"
+      ]
     },
     "color.text.muted": {
       "role": "text",
-      "on": ["color.surface.base", "color.surface.raised", "color.surface.subtle"]
+      "on": [
+        "color.surface.base",
+        "color.surface.raised",
+        "color.surface.subtle",
+        "color.surface.selected"
+      ]
     },
     "color.text.brand": {
       "role": "text",
-      "on": ["color.surface.base", "color.surface.raised", "color.surface.subtle"]
+      "on": [
+        "color.surface.base",
+        "color.surface.raised",
+        "color.surface.subtle",
+        "color.surface.selected"
+      ]
     },
     "color.action.primary.fg": {
       "role": "text",
@@ -22,24 +37,59 @@
     },
     "color.status.danger.fg": {
       "role": "text",
-      "on": ["color.surface.base", "color.surface.raised", "color.surface.subtle"]
+      "on": [
+        "color.surface.base",
+        "color.surface.raised",
+        "color.surface.subtle",
+        "color.surface.selected"
+      ]
     },
     "color.status.warning.fg": {
       "role": "text",
-      "on": ["color.surface.base", "color.surface.raised", "color.surface.subtle"]
+      "on": [
+        "color.surface.base",
+        "color.surface.raised",
+        "color.surface.subtle",
+        "color.surface.selected"
+      ]
     },
     "color.border.control": {
       "role": "ui",
-      "on": ["color.surface.base", "color.surface.raised", "color.surface.subtle"]
+      "on": [
+        "color.surface.base",
+        "color.surface.raised",
+        "color.surface.subtle",
+        "color.surface.selected"
+      ]
     },
     "color.focus.indicator": {
       "role": "ui",
-      "on": ["color.surface.base", "color.surface.raised", "color.surface.subtle"]
+      "on": [
+        "color.surface.base",
+        "color.surface.raised",
+        "color.surface.subtle",
+        "color.surface.selected"
+      ]
+    },
+    "color.rail.fg": {
+      "role": "text",
+      "on": ["color.rail.active", "color.rail.base"]
+    },
+    "color.rail.muted": {
+      "role": "text",
+      "on": ["color.rail.base"]
+    },
+    "color.brand.light": {
+      "role": "text",
+      "on": ["color.brand.anchor"]
+    },
+    "color.brand.pane": {
+      "role": "ui",
+      "on": ["color.brand.anchor"]
     }
   },
   "decorative": {
     "color.border.divider": "Separates regions that spacing and surface color already distinguish.",
-    "color.focus.glow": "Halo around color.focus.indicator, which carries the contrast requirement.",
-    "color.brand.anchor": "Logo and large decorative fills only. White body text on it reaches 3.30:1."
+    "color.focus.glow": "Halo around color.focus.indicator, which carries the contrast requirement."
   }
 }

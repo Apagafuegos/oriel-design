@@ -6,7 +6,7 @@ import {
   EXTENSION_KEY,
   isRecord,
   type Mode,
-  type PkExtension,
+  type OrielExtension,
   type Platform,
   type TokenFile,
   type TokenTree,
@@ -24,9 +24,9 @@ function merge(a: TokenTree, b: TokenTree): TokenTree {
   return result;
 }
 
-const extensionOf = (node: Readonly<Record<string, unknown>>): PkExtension => {
+const extensionOf = (node: Readonly<Record<string, unknown>>): OrielExtension => {
   const extensions = node.$extensions;
-  return ((isRecord(extensions) && extensions[EXTENSION_KEY]) || {}) as PkExtension;
+  return ((isRecord(extensions) && extensions[EXTENSION_KEY]) || {}) as OrielExtension;
 };
 
 /** Copies a tree with each token's platform-specific value in place of `$value`. */
@@ -62,17 +62,17 @@ export function createConfig(
     },
     hooks: {
       transforms: {
-        "pk/name": { type: "name", transform: (token) => token.path.join(".") },
+        "oriel/name": { type: "name", transform: (token) => token.path.join(".") },
       },
       preprocessors: Object.fromEntries(
         formats.map(({ platform }) => [
-          `pk/values/${platform}`,
+          `oriel/values/${platform}`,
           (tree: PreprocessedTokens) => selectPlatformValues(tree, platform) as PreprocessedTokens,
         ]),
       ),
       formats: Object.fromEntries(
         formats.map((format) => [
-          `pk/${format.platform}`,
+          `oriel/${format.platform}`,
           ({ dictionary }) =>
             renderFormat(
               format,
@@ -97,10 +97,10 @@ export function createConfig(
       formats.map(({ platform, file }) => [
         platform,
         {
-          preprocessors: [`pk/values/${platform}`],
-          transforms: ["pk/name"],
+          preprocessors: [`oriel/values/${platform}`],
+          transforms: ["oriel/name"],
           buildPath: `generated/${platform}/`,
-          files: [{ destination: file, format: `pk/${platform}` }],
+          files: [{ destination: file, format: `oriel/${platform}` }],
         },
       ]),
     ),

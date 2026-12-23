@@ -25,7 +25,7 @@
   "action.conceal": "Ocultar",
   "action.lock": "Bloquear agora",
   "action.fill": "Preencher",
-  "unlock.title": "Desbloquear o Password Keeper",
+  "unlock.title": "Desbloquear o Oriel",
   "unlock.masterPassword": "Senha mestra",
   "unlock.action": "Desbloquear",
   "unlock.withBiometrics": "Desbloquear com biometria",
@@ -41,7 +41,7 @@
   "fill.confirm.action": "Preencher mesmo assim",
   "fill.partial": "Não foi possível preencher alguns campos.",
   "fill.noMatch": "Nenhum login salvo para este site",
-  "agent.fill.notice": "Preenchido por um agente via PK",
+  "agent.fill.notice": "Preenchido por um agente via Oriel",
   "agent.fill.stop": "Parar agente",
   "agent.fill.exposure": "Um agente que pode controlar esta página também pode ler o que foi preenchido.",
   "agent.fill.separateProfile": "Use um perfil de navegador separado para agentes.",
@@ -81,7 +81,7 @@
   "error.accountMismatch": "O aplicativo e a extensão estão conectados a contas diferentes.",
   "error.decryptionFailed": "Não foi possível descriptografar este item. Ele pode estar danificado ou ter sido alterado.",
   "error.rollbackDetected": "O servidor enviou dados mais antigos do que os que este dispositivo já tem. A sincronização foi interrompida.",
-  "error.unsupportedVersion": "Estes dados exigem uma versão mais recente do Password Keeper.",
+  "error.unsupportedVersion": "Estes dados exigem uma versão mais recente do Oriel.",
   "error.sessionExpired": "Sua sessão expirou. Entre novamente.",
   "error.offline": "Não foi possível acessar o servidor. Verifique sua conexão."
 }

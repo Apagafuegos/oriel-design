@@ -25,8 +25,8 @@ it.each<[string, string, string, Record<string, unknown> | undefined, string]>([
     "a broken alias",
     "dark",
     "color.text.brand",
-    { $value: "{color.green.750}" },
-    "tokens/semantic/dark.json: color.text.brand: alias {color.green.750} does not exist",
+    { $value: "{color.steel.750}" },
+    "tokens/semantic/dark.json: color.text.brand: alias {color.steel.750} does not exist",
   ],
   [
     "an alias to another semantic token",
@@ -125,7 +125,7 @@ it.each<[string, string, string, Record<string, unknown> | undefined, string]>([
     "secrets in the interface family on one platform",
     "typography",
     "font.family.secret",
-    { $extensions: { "com.pk.design": { platforms: { swift: ["SF Pro", "Menlo"] } } } },
+    { $extensions: { "com.oriel.design": { platforms: { swift: ["SF Pro", "Menlo"] } } } },
     'typography.secret: secrets must use JetBrains Mono, found ["SF Pro","Menlo"]',
   ],
 ])("rejects %s", (_, source, name, fields, message) => {

@@ -35,7 +35,7 @@ describe("a wrong unit on one platform", () => {
       kotlin: dumpWithLiterals(formatOf("kotlin"), brokenKotlin),
     };
     const errors = compareDumps(dumps, expected);
-    expect(errors).toContain('radius.md: kotlin emits "6.sp", expected "6px"');
+    expect(errors).toContain('radius.md: kotlin emits "8.sp", expected "8px"');
     expect(errors.every((error) => error.includes("kotlin"))).toBe(true);
   });
 

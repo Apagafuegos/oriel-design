@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://pk-design.invalid/lexicon/schema/scoring.schema.json",
+  "$id": "https://oriel-design.invalid/lexicon/schema/scoring.schema.json",
   "title": "Scoring weights",
   "description": "Integer signal weights, thresholds and tie-break order shared by every classifier.",
   "type": "object",

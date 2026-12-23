@@ -28,7 +28,7 @@ function main(): void {
     return;
   }
   if (!dryRun && values.out === undefined) throw new Error("--out is required");
-  const out = values.out ?? mkdtempSync(join(tmpdir(), "pk-design-dry-run-"));
+  const out = values.out ?? mkdtempSync(join(tmpdir(), "oriel-design-dry-run-"));
   const android = !dryRun || process.env.ANDROID_HOME !== undefined;
   try {
     packageRelease({ version: tag.slice(1), out, android });

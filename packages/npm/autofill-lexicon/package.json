@@ -1,11 +1,11 @@
 {
-  "name": "@pk/autofill-lexicon",
+  "name": "@oriel/autofill-lexicon",
   "version": "0.0.0",
   "private": true,
-  "description": "Autofill vocabulary, scoring, frame allowlist and conformance vectors for Password Keeper",
+  "description": "Autofill vocabulary, scoring, frame allowlist and conformance vectors for Oriel",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Apagafuegos/pk-design.git",
+    "url": "https://github.com/Apagafuegos/oriel-design.git",
     "directory": "packages/npm/autofill-lexicon"
   },
   "type": "module",

@@ -16,13 +16,13 @@ import { renderStandalone } from "./standalone.ts";
 import { renderVectorDrawable } from "./vector-drawable.ts";
 
 export const DRAWABLES = "generated/android/res/drawable";
-export const APPLE_ICONS = "packages/apple/Sources/PkDesign/Resources/Icons.xcassets";
-export const RUST_ICONS = "packages/pk-theme/src/icons.rs";
+export const APPLE_ICONS = "packages/apple/Sources/OrielDesign/Resources/Icons.xcassets";
+export const RUST_ICONS = "packages/oriel-theme/src/icons.rs";
 /** Lucide's license must travel with every copy of its glyphs. */
 export const ICON_LICENSES = [
   "generated/icons/LICENSE",
   "packages/apple/LICENSE-lucide",
-  "packages/pk-theme/LICENSE-lucide",
+  "packages/oriel-theme/LICENSE-lucide",
 ];
 
 const LUCIDE_LICENSE = join(dirname(masterPath({ lucide: "x" })), "../LICENSE");

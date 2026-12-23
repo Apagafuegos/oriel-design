@@ -28,7 +28,7 @@ it("fills arguments in one pass and without interpreting them", () => {
 });
 
 it("states the fixed agent-fill notice", () => {
-  expect(formatMessage(en, "agent.fill.notice")).toBe("Filled by agent via PK");
+  expect(formatMessage(en, "agent.fill.notice")).toBe("Filled by agent via Oriel");
 });
 
 describe("types", () => {

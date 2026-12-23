@@ -6,7 +6,7 @@ import { splitIcon } from "./standalone.ts";
 /** Upper limit of the gzipped sprite. */
 export const SPRITE_LIMIT_BYTES = 40 * 1024;
 
-/** One `<symbol>` per icon, used as `<svg><use href="#pk-item-login"/></svg>`. */
+/** One `<symbol>` per icon, used as `<svg><use href="#oriel-item-login"/></svg>`. */
 export function renderSprite(icons: ReadonlyMap<string, string>): string {
   const symbols = [...icons].map(([name, svg]) => {
     const { presentation, shapes } = splitIcon(svg);

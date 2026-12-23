@@ -7,7 +7,7 @@ export interface SfSymbol {
   readonly symbol: string;
   readonly minIos: string;
   readonly minMacos: string;
-  /** Asset in the PkDesign package that draws the same registry icon. */
+  /** Asset in the OrielDesign package that draws the same registry icon. */
   readonly fallback: string;
 }
 export interface SfSymbolMap {

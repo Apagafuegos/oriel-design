@@ -124,7 +124,7 @@ describe("validate runner", () => {
     writeFileSync(join(root, "lexicon", path), JSON.stringify(data));
 
   beforeEach(() => {
-    root = mkdtempSync(join(tmpdir(), "pk-design-"));
+    root = mkdtempSync(join(tmpdir(), "oriel-design-"));
     cpSync(join(REPO_ROOT, "lexicon/schema"), join(root, "lexicon/schema"), { recursive: true });
     mkdirSync(join(root, "lexicon/locales"));
   });

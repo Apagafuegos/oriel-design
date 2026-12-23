@@ -12,7 +12,7 @@ import type { QuirkFile } from "./quirks.ts";
 
 export const COMPACT_LEXICON = "generated/lexicon/compact.json";
 export const FULL_LEXICON = "generated/lexicon/lexicon.json";
-const ANDROID_LEXICON = "generated/android/res/raw/pk_lexicon.json";
+const ANDROID_LEXICON = "generated/android/res/raw/oriel_lexicon.json";
 export const LEXICON_OWNS = ["generated/lexicon", ANDROID_LEXICON];
 
 /** Keys of one alphabet compress better when they stand together. */

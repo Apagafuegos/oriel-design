@@ -1,11 +1,11 @@
 {
-  "name": "@pk/icons",
+  "name": "@oriel/icons",
   "version": "0.0.0",
   "private": true,
-  "description": "Password Keeper icons as an SVG sprite and as single files",
+  "description": "Oriel icons as an SVG sprite and as single files",
   "repository": {
     "type": "git",
-    "url": "https://github.com/Apagafuegos/pk-design.git",
+    "url": "https://github.com/Apagafuegos/oriel-design.git",
     "directory": "packages/npm/icons"
   },
   "type": "module",

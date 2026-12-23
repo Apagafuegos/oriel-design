@@ -9,9 +9,9 @@ export const MODES = ["light", "dark", "high-contrast"] as const;
 export type Mode = (typeof MODES)[number];
 
 /** `$extensions` key holding what DTCG cannot express. */
-export const EXTENSION_KEY = "com.pk.design";
+export const EXTENSION_KEY = "com.oriel.design";
 
-export interface PkExtension {
+export interface OrielExtension {
   /** OpenType features that a typography token fixes, such as `{ "liga": 0 }`. */
   readonly fontFeatures?: Readonly<Record<string, number>>;
   /** Values that replace `$value` on the named platforms. */
@@ -34,7 +34,7 @@ export interface Token {
   readonly type: string;
   readonly value: unknown;
   readonly description: string;
-  readonly extension: PkExtension;
+  readonly extension: OrielExtension;
 }
 
 export type TokenMap = ReadonlyMap<string, Token>;
@@ -66,7 +66,7 @@ export function flatten(tree: TokenTree, path: readonly string[] = []): Token[] 
         type: String(tree.$type),
         value: tree.$value,
         description: String(tree.$description),
-        extension: ((isRecord(extensions) && extensions[EXTENSION_KEY]) || {}) as PkExtension,
+        extension: ((isRecord(extensions) && extensions[EXTENSION_KEY]) || {}) as OrielExtension,
       },
     ];
   }

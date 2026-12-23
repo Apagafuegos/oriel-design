@@ -44,10 +44,10 @@ export function itFollowsTheReferencePattern(format: PlatformFormat): void {
   it("resolves the agreed primary action", async () => {
     const { dump } = await buildFormat(format);
     expect(dump).toMatchObject({
-      "light/color.action.primary.bg": "#15803dff",
+      "light/color.action.primary.bg": "#1e4258ff",
       "light/color.action.primary.fg": "#ffffffff",
-      "dark/color.action.primary.bg": "#22c55eff",
-      "dark/color.action.primary.fg": "#052e16ff",
+      "dark/color.action.primary.bg": "#a9d0e3ff",
+      "dark/color.action.primary.fg": "#0d2230ff",
     });
   });
 

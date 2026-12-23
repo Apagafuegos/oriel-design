@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://pk-design.invalid/lexicon/schema/locale.schema.json",
+  "$id": "https://oriel-design.invalid/lexicon/schema/locale.schema.json",
   "title": "Locale vocabulary",
   "description": "Keywords for every supported field kind and action in one language.",
   "type": "object",

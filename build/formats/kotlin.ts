@@ -18,8 +18,8 @@ const TYPES: Partial<Record<Leaf["type"], string>> = {
   dimension: "Dp",
   integer: "Int",
   duration: "Duration",
-  easing: "PkCubicBezier",
-  shadow: "PkShadow",
+  easing: "OrielCubicBezier",
+  shadow: "OrielShadow",
 };
 
 const VARIANTS: Record<NonNullable<Leaf["scope"]>, string> = {
@@ -54,7 +54,7 @@ const DP = `${NUMBER}\\.dp`;
 
 export const kotlinFormat: PlatformFormat = {
   platform: "kotlin",
-  file: "PkTokens.kt",
+  file: "OrielTokens.kt",
   literals: {
     color,
     dimension: dp,
@@ -62,7 +62,7 @@ export const kotlinFormat: PlatformFormat = {
     lineHeight: (value) => `${value}.em`,
     integer: String,
     duration: (value) => `${value}.milliseconds`,
-    easing: (points) => `PkCubicBezier(${points.map((point) => `${point}f`).join(", ")})`,
+    easing: (points) => `OrielCubicBezier(${points.map((point) => `${point}f`).join(", ")})`,
     fontFamily: (names) => `listOf(${names.map((name) => `"${name}"`).join(", ")})`,
     fontWeight: (value) => `FontWeight(${value})`,
     // Compose takes the CSS font-feature-settings syntax.
@@ -71,7 +71,7 @@ export const kotlinFormat: PlatformFormat = {
         .map(([tag, value]) => `'${tag}' ${value}`)
         .join(", ")}"`,
     shadow: (shadow) =>
-      `PkShadow(color = ${color(shadow.color)}, offsetX = ${dp(shadow.offsetX)}, ` +
+      `OrielShadow(color = ${color(shadow.color)}, offsetX = ${dp(shadow.offsetX)}, ` +
       `offsetY = ${dp(shadow.offsetY)}, blur = ${dp(shadow.blur)}, spread = ${dp(shadow.spread)})`,
   },
   parsers: {
@@ -82,7 +82,7 @@ export const kotlinFormat: PlatformFormat = {
     integer: parseWith(/^(-?\d+)$/, Number),
     duration: parseWith(/^(\d+)\.milliseconds$/, Number),
     easing: parseWith(
-      /^PkCubicBezier\(([\d.]+)f, ([\d.]+)f, ([\d.]+)f, ([\d.]+)f\)$/,
+      /^OrielCubicBezier\(([\d.]+)f, ([\d.]+)f, ([\d.]+)f, ([\d.]+)f\)$/,
       (...points) => points.map(Number) as unknown as LeafValues["easing"],
     ),
     fontFamily: parseWith(/^listOf\((.*)\)$/, (list = "") =>
@@ -96,7 +96,7 @@ export const kotlinFormat: PlatformFormat = {
     ),
     shadow: parseWith(
       new RegExp(
-        `^PkShadow\\(color = ${COLOR}, offsetX = ${DP}, offsetY = ${DP}, blur = ${DP}, spread = ${DP}\\)$`,
+        `^OrielShadow\\(color = ${COLOR}, offsetX = ${DP}, offsetY = ${DP}, blur = ${DP}, spread = ${DP}\\)$`,
       ),
       (alpha = "", rgb = "", x, y, blur, spread) => ({
         color: hexColor(rgb + alpha),
@@ -110,12 +110,12 @@ export const kotlinFormat: PlatformFormat = {
   blockName: /^public (?:val|object|data class) (\w+)/,
   entries: [/^public val (\w+): [^=]+ = (.+)$/, /^(\w+) = (.+),$/],
   locations: ({ group, scope, path }) => {
-    if (scope !== undefined) return [`PkTokens/${VARIANTS[scope]}/${camel(path)}`];
+    if (scope !== undefined) return [`OrielTokens/${VARIANTS[scope]}/${camel(path)}`];
     if (group === "typography") {
       const [style = "", ...property] = path;
-      return [`PkTokens/Typography/${style}/${camel(property)}`];
+      return [`OrielTokens/Typography/${style}/${camel(property)}`];
     }
-    return [`PkTokens/${pascal([group])}/${camel(path)}`];
+    return [`OrielTokens/${pascal([group])}/${camel(path)}`];
   },
 
   render(leaves, literal) {
@@ -140,7 +140,7 @@ export const kotlinFormat: PlatformFormat = {
         group === "typography"
           ? [...textStyles(leaves)].flatMap(([name, style]) => [
               `/** ${style[0]?.description} */`,
-              `public val ${name}: PkTextStyle = PkTextStyle(`,
+              `public val ${name}: OrielTextStyle = OrielTextStyle(`,
               ...style.map((leaf) => `    ${camel(leaf.path.slice(1))} = ${literal(leaf)},`),
               ")",
             ])
@@ -158,16 +158,16 @@ export const kotlinFormat: PlatformFormat = {
     });
 
     return [
-      `${LINE_COMMENT_HEADER}\npackage com.pk.design\n`,
+      `${LINE_COMMENT_HEADER}\npackage com.oriel.design\n`,
       IMPORTS.map((name) => `import ${name}\n`).join(""),
-      dataClass("PkColors", "Semantic colors of one mode.", inGroup(leaves, "color", "light")),
-      dataClass("PkMotion", "Durations and easings.", inGroup(leaves, "motion", "full")),
-      `/** Every design token. */\npublic object PkTokens {\n${indent([
-        ...instance("PkColors", "light", "Light mode."),
-        ...instance("PkColors", "dark", "Dark mode."),
-        ...instance("PkColors", "highContrast", "High-contrast mode, on black surfaces."),
-        ...instance("PkMotion", "full", "Default motion."),
-        ...instance("PkMotion", "reduced", "Motion when the system asks to reduce it."),
+      dataClass("OrielColors", "Semantic colors of one mode.", inGroup(leaves, "color", "light")),
+      dataClass("OrielMotion", "Durations and easings.", inGroup(leaves, "motion", "full")),
+      `/** Every design token. */\npublic object OrielTokens {\n${indent([
+        ...instance("OrielColors", "light", "Light mode."),
+        ...instance("OrielColors", "dark", "Dark mode."),
+        ...instance("OrielColors", "highContrast", "High-contrast mode, on black surfaces."),
+        ...instance("OrielMotion", "full", "Default motion."),
+        ...instance("OrielMotion", "reduced", "Motion when the system asks to reduce it."),
         ...objects,
       ])}}\n`,
     ].join("\n");

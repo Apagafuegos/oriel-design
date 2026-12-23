@@ -42,6 +42,6 @@ describe("sprite", () => {
 });
 
 it("derives platform names from the semantic name", () => {
-  expect(assetName("item.apiKey")).toBe("pk-item-api-key");
-  expect(drawableName("item.apiKey")).toBe("pk_ic_item_api_key");
+  expect(assetName("item.apiKey")).toBe("oriel-item-api-key");
+  expect(drawableName("item.apiKey")).toBe("oriel_ic_item_api_key");
 });

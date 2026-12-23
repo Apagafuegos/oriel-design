@@ -13,7 +13,7 @@ import {
 
 /** Fixed by the specification: every client shows exactly this text for an agent fill. */
 const FIXED_ENGLISH: Readonly<Record<string, string>> = {
-  "agent.fill.notice": "Filled by agent via PK",
+  "agent.fill.notice": "Filled by agent via Oriel",
 };
 const TAGS = ["security"];
 const META_KEYS = ["description", "tags", "machine"];

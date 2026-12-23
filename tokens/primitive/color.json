@@ -9,159 +9,196 @@
       "black": {
         "$type": "color",
         "$value": "#000000",
-        "$description": "Pure black. High-contrast surfaces and on-green text."
+        "$description": "Pure black. High-contrast surfaces."
       }
     },
-    "zinc": {
+    "slate": {
       "50": {
         "$type": "color",
-        "$value": "#fafafa",
-        "$description": "Zinc 50."
+        "$value": "#f4f7f9",
+        "$description": "Slate 50."
       },
       "100": {
         "$type": "color",
-        "$value": "#f4f4f5",
-        "$description": "Zinc 100."
+        "$value": "#e6edf1",
+        "$description": "Slate 100."
       },
       "200": {
         "$type": "color",
-        "$value": "#e4e4e7",
-        "$description": "Zinc 200."
+        "$value": "#d0dbe2",
+        "$description": "Slate 200."
       },
       "300": {
         "$type": "color",
-        "$value": "#d4d4d8",
-        "$description": "Zinc 300."
+        "$value": "#b9cad4",
+        "$description": "Slate 300."
       },
       "400": {
         "$type": "color",
-        "$value": "#a1a1aa",
-        "$description": "Zinc 400."
+        "$value": "#a6bbc7",
+        "$description": "Slate 400."
       },
       "500": {
         "$type": "color",
-        "$value": "#71717a",
-        "$description": "Zinc 500."
+        "$value": "#839ba9",
+        "$description": "Slate 500."
       },
       "600": {
         "$type": "color",
-        "$value": "#52525b",
-        "$description": "Zinc 600."
+        "$value": "#5f7685",
+        "$description": "Slate 600."
       },
       "700": {
         "$type": "color",
-        "$value": "#3f3f46",
-        "$description": "Zinc 700."
+        "$value": "#435865",
+        "$description": "Slate 700."
+      },
+      "750": {
+        "$type": "color",
+        "$value": "#35505f",
+        "$description": "Slate 750."
       },
       "800": {
         "$type": "color",
-        "$value": "#27272a",
-        "$description": "Zinc 800."
+        "$value": "#223642",
+        "$description": "Slate 800."
+      },
+      "850": {
+        "$type": "color",
+        "$value": "#1c2d38",
+        "$description": "Slate 850."
       },
       "900": {
         "$type": "color",
-        "$value": "#18181b",
-        "$description": "Zinc 900."
+        "$value": "#16232c",
+        "$description": "Slate 900."
       },
       "950": {
         "$type": "color",
-        "$value": "#09090b",
-        "$description": "Zinc 950."
+        "$value": "#0e1920",
+        "$description": "Slate 950."
+      },
+      "975": {
+        "$type": "color",
+        "$value": "#070d11",
+        "$description": "Slate 975."
       }
     },
-    "green": {
+    "steel": {
+      "50": {
+        "$type": "color",
+        "$value": "#eaf5fa",
+        "$description": "Steel 50."
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#d3e4ed",
+        "$description": "Steel 100."
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#c4dfec",
+        "$description": "Steel 200."
+      },
       "300": {
         "$type": "color",
-        "$value": "#86efac",
-        "$description": "Green 300."
+        "$value": "#a9d0e3",
+        "$description": "Steel 300."
       },
       "400": {
         "$type": "color",
-        "$value": "#4ade80",
-        "$description": "Green 400."
+        "$value": "#8fbdd3",
+        "$description": "Steel 400."
       },
       "500": {
         "$type": "color",
-        "$value": "#22c55e",
-        "$description": "Green 500. Dark-mode primary."
+        "$value": "#6fa3bd",
+        "$description": "Steel 500."
       },
       "600": {
         "$type": "color",
-        "$value": "#16a34a",
-        "$description": "Green 600, the brand anchor. Fails WCAG AA under white body text (3.30:1)."
+        "$value": "#356079",
+        "$description": "Steel 600."
       },
       "700": {
         "$type": "color",
-        "$value": "#15803d",
-        "$description": "Green 700. Light-mode primary."
+        "$value": "#1e4258",
+        "$description": "Steel 700."
       },
       "800": {
         "$type": "color",
-        "$value": "#166534",
-        "$description": "Green 800."
+        "$value": "#163446",
+        "$description": "Steel 800."
       },
       "900": {
         "$type": "color",
-        "$value": "#14532d",
-        "$description": "Green 900."
+        "$value": "#0f2634",
+        "$description": "Steel 900."
       },
       "950": {
         "$type": "color",
-        "$value": "#052e16",
-        "$description": "Green 950. Text on dark-mode primary."
+        "$value": "#0d2230",
+        "$description": "Steel 950."
       }
     },
-    "greenAlpha": {
+    "deep": {
+      "selected": {
+        "$type": "color",
+        "$value": "#2b4757",
+        "$description": "Selection in dark mode."
+      }
+    },
+    "steelAlpha": {
       "40": {
         "$type": "color",
-        "$value": "#16a34a66",
-        "$description": "Brand anchor at 40 percent opacity."
+        "$value": "#6fa3bd66",
+        "$description": "Steel 500 at 40 percent opacity."
       }
     },
     "red": {
       "300": {
         "$type": "color",
-        "$value": "#fca5a5",
+        "$value": "#ffb8b1",
         "$description": "Red 300."
       },
       "400": {
         "$type": "color",
-        "$value": "#f87171",
+        "$value": "#ff9f96",
         "$description": "Red 400."
       },
       "700": {
         "$type": "color",
-        "$value": "#b91c1c",
+        "$value": "#a8261c",
         "$description": "Red 700."
       }
     },
     "amber": {
       "300": {
         "$type": "color",
-        "$value": "#fcd34d",
+        "$value": "#ffcf8a",
         "$description": "Amber 300."
       },
       "400": {
         "$type": "color",
-        "$value": "#fbbf24",
+        "$value": "#f2b661",
         "$description": "Amber 400."
       },
       "700": {
         "$type": "color",
-        "$value": "#b45309",
+        "$value": "#844400",
         "$description": "Amber 700."
       }
     },
     "blackAlpha": {
       "20": {
         "$type": "color",
-        "$value": "#00000033",
-        "$description": "Black at 20 percent opacity."
+        "$value": "#07151d33",
+        "$description": "Shadow color at 20 percent opacity."
       },
       "30": {
         "$type": "color",
-        "$value": "#0000004d",
-        "$description": "Black at 30 percent opacity."
+        "$value": "#07151d4d",
+        "$description": "Shadow color at 30 percent opacity."
       }
     }
   }

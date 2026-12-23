@@ -5,462 +5,462 @@
       "symbol": "key",
       "minIos": "14.0",
       "minMacos": "11.0",
-      "fallback": "pk-item-login",
+      "fallback": "oriel-item-login",
       "available": true
     },
     "item.passkey": {
       "symbol": "person.badge.key",
       "minIos": "15.4",
       "minMacos": "12.3",
-      "fallback": "pk-item-passkey",
+      "fallback": "oriel-item-passkey",
       "available": true
     },
     "item.apiKey": {
       "symbol": "curlybraces",
       "minIos": "14.0",
       "minMacos": "11.0",
-      "fallback": "pk-item-api-key",
+      "fallback": "oriel-item-api-key",
       "available": true
     },
     "item.paymentCard": {
       "symbol": "creditcard",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-item-payment-card",
+      "fallback": "oriel-item-payment-card",
       "available": true
     },
     "item.identity": {
       "symbol": "person.text.rectangle",
       "minIos": "15.0",
       "minMacos": "12.0",
-      "fallback": "pk-item-identity",
+      "fallback": "oriel-item-identity",
       "available": true
     },
     "item.secureNote": {
       "symbol": "note.text",
       "minIos": "14.0",
       "minMacos": "11.0",
-      "fallback": "pk-item-secure-note",
+      "fallback": "oriel-item-secure-note",
       "available": true
     },
     "item.sshKey": {
       "symbol": "terminal",
       "minIos": "14.0",
       "minMacos": "11.0",
-      "fallback": "pk-item-ssh-key",
+      "fallback": "oriel-item-ssh-key",
       "available": true
     },
     "item.customField": {
       "symbol": "character.cursor.ibeam",
       "minIos": "14.5",
       "minMacos": "11.3",
-      "fallback": "pk-item-custom-field",
+      "fallback": "oriel-item-custom-field",
       "available": true
     },
     "item.attachment": {
       "symbol": "paperclip",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-item-attachment",
+      "fallback": "oriel-item-attachment",
       "available": true
     },
     "item.folder": {
       "symbol": "folder",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-item-folder",
+      "fallback": "oriel-item-folder",
       "available": true
     },
     "item.collection": {
       "symbol": "books.vertical",
       "minIos": "14.0",
       "minMacos": "11.0",
-      "fallback": "pk-item-collection",
+      "fallback": "oriel-item-collection",
       "available": true
     },
     "item.send": {
       "symbol": "paperplane",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-item-send",
+      "fallback": "oriel-item-send",
       "available": true
     },
     "vault.allItems": {
       "symbol": "square.stack",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-vault-all-items",
+      "fallback": "oriel-vault-all-items",
       "available": true
     },
     "vault.favorites": {
       "symbol": "star",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-vault-favorites",
+      "fallback": "oriel-vault-favorites",
       "available": true
     },
     "vault.tags": {
       "symbol": "tag",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-vault-tags",
+      "fallback": "oriel-vault-tags",
       "available": true
     },
     "vault.trash": {
       "symbol": "trash",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-vault-trash",
+      "fallback": "oriel-vault-trash",
       "available": true
     },
     "vault.health": {
       "symbol": "waveform.path.ecg",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-vault-health",
+      "fallback": "oriel-vault-health",
       "available": true
     },
     "vault.organization": {
       "symbol": "person.2",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-vault-organization",
+      "fallback": "oriel-vault-organization",
       "available": true
     },
     "state.locked": {
       "symbol": "lock",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-state-locked",
+      "fallback": "oriel-state-locked",
       "available": true
     },
     "state.unlocked": {
       "symbol": "lock.open",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-state-unlocked",
+      "fallback": "oriel-state-unlocked",
       "available": true
     },
     "state.syncing": {
       "symbol": "arrow.triangle.2.circlepath",
       "minIos": "14.0",
       "minMacos": "11.0",
-      "fallback": "pk-state-syncing",
+      "fallback": "oriel-state-syncing",
       "available": true
     },
     "state.synced": {
       "symbol": "checkmark.icloud",
       "minIos": "14.0",
       "minMacos": "11.0",
-      "fallback": "pk-state-synced",
+      "fallback": "oriel-state-synced",
       "available": true
     },
     "state.offline": {
       "symbol": "icloud.slash",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-state-offline",
+      "fallback": "oriel-state-offline",
       "available": true
     },
     "state.conflict": {
       "symbol": "doc.on.doc",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-state-conflict",
+      "fallback": "oriel-state-conflict",
       "available": true
     },
     "state.success": {
       "symbol": "checkmark.circle",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-state-success",
+      "fallback": "oriel-state-success",
       "available": true
     },
     "state.info": {
       "symbol": "info.circle",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-state-info",
+      "fallback": "oriel-state-info",
       "available": true
     },
     "state.warning": {
       "symbol": "exclamationmark.triangle",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-state-warning",
+      "fallback": "oriel-state-warning",
       "available": true
     },
     "state.error": {
       "symbol": "xmark.octagon",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-state-error",
+      "fallback": "oriel-state-error",
       "available": true
     },
     "state.secure": {
       "symbol": "checkmark.shield",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-state-secure",
+      "fallback": "oriel-state-secure",
       "available": true
     },
     "state.insecure": {
       "symbol": "exclamationmark.shield",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-state-insecure",
+      "fallback": "oriel-state-insecure",
       "available": true
     },
     "state.compromised": {
       "symbol": "xmark.shield",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-state-compromised",
+      "fallback": "oriel-state-compromised",
       "available": true
     },
     "state.agentActive": {
       "symbol": "cpu",
       "minIos": "14.0",
       "minMacos": "11.0",
-      "fallback": "pk-state-agent-active",
+      "fallback": "oriel-state-agent-active",
       "available": true
     },
     "action.add": {
       "symbol": "plus",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-add",
+      "fallback": "oriel-action-add",
       "available": true
     },
     "action.edit": {
       "symbol": "pencil",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-edit",
+      "fallback": "oriel-action-edit",
       "available": true
     },
     "action.duplicate": {
       "symbol": "plus.square.on.square",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-duplicate",
+      "fallback": "oriel-action-duplicate",
       "available": true
     },
     "action.restore": {
       "symbol": "arrow.uturn.backward",
       "minIos": "14.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-restore",
+      "fallback": "oriel-action-restore",
       "available": true
     },
     "action.archive": {
       "symbol": "archivebox",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-archive",
+      "fallback": "oriel-action-archive",
       "available": true
     },
     "action.save": {
       "symbol": "square.and.arrow.down",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-save",
+      "fallback": "oriel-action-save",
       "available": true
     },
     "action.copy": {
       "symbol": "square.on.square",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-copy",
+      "fallback": "oriel-action-copy",
       "available": true
     },
     "action.copied": {
       "symbol": "list.clipboard",
       "minIos": "16.0",
       "minMacos": "13.0",
-      "fallback": "pk-action-copied",
+      "fallback": "oriel-action-copied",
       "available": true
     },
     "action.reveal": {
       "symbol": "eye",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-reveal",
+      "fallback": "oriel-action-reveal",
       "available": true
     },
     "action.conceal": {
       "symbol": "eye.slash",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-conceal",
+      "fallback": "oriel-action-conceal",
       "available": true
     },
     "action.fill": {
       "symbol": "wand.and.stars",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-fill",
+      "fallback": "oriel-action-fill",
       "available": true
     },
     "action.generate": {
       "symbol": "dice",
       "minIos": "15.0",
       "minMacos": "12.0",
-      "fallback": "pk-action-generate",
+      "fallback": "oriel-action-generate",
       "available": true
     },
     "action.oneTimeCode": {
       "symbol": "timer",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-one-time-code",
+      "fallback": "oriel-action-one-time-code",
       "available": true
     },
     "action.scanQr": {
       "symbol": "qrcode",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-scan-qr",
+      "fallback": "oriel-action-scan-qr",
       "available": true
     },
     "action.history": {
       "symbol": "clock.arrow.circlepath",
       "minIos": "14.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-history",
+      "fallback": "oriel-action-history",
       "available": true
     },
     "action.lock": {
       "symbol": "lock.fill",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-lock",
+      "fallback": "oriel-action-lock",
       "available": true
     },
     "action.unlock": {
       "symbol": "lock.open.fill",
       "minIos": "14.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-unlock",
+      "fallback": "oriel-action-unlock",
       "available": true
     },
     "action.biometricFingerprint": {
       "symbol": "touchid",
       "minIos": "14.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-biometric-fingerprint",
+      "fallback": "oriel-action-biometric-fingerprint",
       "available": true
     },
     "action.biometricFace": {
       "symbol": "faceid",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-biometric-face",
+      "fallback": "oriel-action-biometric-face",
       "available": true
     },
     "action.stopAgent": {
       "symbol": "stop.circle",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-stop-agent",
+      "fallback": "oriel-action-stop-agent",
       "available": true
     },
     "action.search": {
       "symbol": "magnifyingglass",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-search",
+      "fallback": "oriel-action-search",
       "available": true
     },
     "action.filter": {
       "symbol": "line.3.horizontal.decrease",
       "minIos": "15.0",
       "minMacos": "12.0",
-      "fallback": "pk-action-filter",
+      "fallback": "oriel-action-filter",
       "available": true
     },
     "action.settings": {
       "symbol": "gearshape",
       "minIos": "14.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-settings",
+      "fallback": "oriel-action-settings",
       "available": true
     },
     "action.share": {
       "symbol": "square.and.arrow.up",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-share",
+      "fallback": "oriel-action-share",
       "available": true
     },
     "action.openExternal": {
       "symbol": "arrow.up.forward.square",
       "minIos": "14.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-open-external",
+      "fallback": "oriel-action-open-external",
       "available": true
     },
     "action.import": {
       "symbol": "arrow.down.doc",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-import",
+      "fallback": "oriel-action-import",
       "available": true
     },
     "action.export": {
       "symbol": "arrow.up.doc",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-export",
+      "fallback": "oriel-action-export",
       "available": true
     },
     "action.signOut": {
       "symbol": "rectangle.portrait.and.arrow.right",
       "minIos": "15.0",
       "minMacos": "12.0",
-      "fallback": "pk-action-sign-out",
+      "fallback": "oriel-action-sign-out",
       "available": true
     },
     "action.confirm": {
       "symbol": "checkmark",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-confirm",
+      "fallback": "oriel-action-confirm",
       "available": true
     },
     "action.close": {
       "symbol": "xmark",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-close",
+      "fallback": "oriel-action-close",
       "available": true
     },
     "action.back": {
       "symbol": "arrow.backward",
       "minIos": "14.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-back",
+      "fallback": "oriel-action-back",
       "available": true
     },
     "action.forward": {
       "symbol": "chevron.forward",
       "minIos": "14.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-forward",
+      "fallback": "oriel-action-forward",
       "available": true
     },
     "action.expand": {
       "symbol": "chevron.down",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-expand",
+      "fallback": "oriel-action-expand",
       "available": true
     },
     "action.more": {
       "symbol": "ellipsis",
       "minIos": "13.0",
       "minMacos": "11.0",
-      "fallback": "pk-action-more",
+      "fallback": "oriel-action-more",
       "available": true
     }
   }

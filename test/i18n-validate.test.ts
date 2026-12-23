@@ -28,13 +28,13 @@ function check(
     "action.save": entry(),
   };
   const en: Record<string, string> = {
-    "agent.fill.notice": "Filled by agent via PK",
+    "agent.fill.notice": "Filled by agent via Oriel",
     "fill.confirm.crossOrigin": "This belongs to {frameHost}, not {topHost}.",
     "import.itemsImported": "{count, plural, one {# item} other {# items}}",
     "action.save": "Save",
   };
   const pl: Record<string, string> = {
-    "agent.fill.notice": "Wypełnione przez agenta za pomocą PK",
+    "agent.fill.notice": "Wypełnione przez agenta za pomocą Oriel",
     "fill.confirm.crossOrigin": "To należy do {frameHost}, a nie do {topHost}.",
     "import.itemsImported":
       "{count, plural, one {# element} few {# elementy} many {# elementów} other {# elementu}}",
@@ -181,7 +181,7 @@ describe("metadata", () => {
     const errors = check(({ en }) => {
       en["agent.fill.notice"] = "Filled by AI";
     });
-    expect(errors).toEqual(['en: agent.fill.notice: must read "Filled by agent via PK"']);
+    expect(errors).toEqual(['en: agent.fill.notice: must read "Filled by agent via Oriel"']);
   });
 
   it("requires a name for every item type", () => {

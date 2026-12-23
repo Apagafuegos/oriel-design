@@ -7,7 +7,7 @@ export type RegistryEntry = IconSource & { readonly description: string };
 
 export interface Registry {
   readonly schemaVersion: 1;
-  /** Vault item types of the pk-domain schema. Each needs an `item.<type>` icon. */
+  /** Vault item types of the oriel-domain schema. Each needs an `item.<type>` icon. */
   readonly itemTypes: readonly string[];
   readonly icons: Readonly<Record<string, RegistryEntry>>;
 }
@@ -57,7 +57,7 @@ const words = (name: string, separator: string) =>
     .split(".")
     .join(separator);
 
-/** `item.apiKey` to `pk-item-api-key`: sprite symbol, SVG file and Apple asset name. */
-export const assetName = (name: string) => `pk-${words(name, "-")}`;
-/** `item.apiKey` to `pk_ic_item_api_key`: Android drawable name. */
-export const drawableName = (name: string) => `pk_ic_${words(name, "_")}`;
+/** `item.apiKey` to `oriel-item-api-key`: sprite symbol, SVG file and Apple asset name. */
+export const assetName = (name: string) => `oriel-${words(name, "-")}`;
+/** `item.apiKey` to `oriel_ic_item_api_key`: Android drawable name. */
+export const drawableName = (name: string) => `oriel_ic_${words(name, "_")}`;

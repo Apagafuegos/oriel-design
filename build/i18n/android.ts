@@ -2,9 +2,9 @@ import { LOCALES, type Locale } from "../locales.ts";
 import { type Entry, I18N_SOURCE, joinParts } from "./entries.ts";
 import { COUNT, type Part } from "./message.ts";
 
-/** `fill.confirm.crossOrigin` to `pk_fill_confirm_cross_origin`. */
+/** `fill.confirm.crossOrigin` to `oriel_fill_confirm_cross_origin`. */
 export const resourceName = (key: string) =>
-  `pk_${key.replaceAll(".", "_").replace(/[A-Z]/g, (letter) => `_${letter.toLowerCase()}`)}`;
+  `oriel_${key.replaceAll(".", "_").replace(/[A-Z]/g, (letter) => `_${letter.toLowerCase()}`)}`;
 
 /** Escapes for XML and for the Android resource compiler. */
 function escapeText(text: string, formatted: boolean): string {

@@ -10,7 +10,7 @@ let root: string;
 const git = (...args: string[]) => execFileSync("git", args, { cwd: root, stdio: "pipe" });
 
 beforeEach(() => {
-  root = mkdtempSync(join(tmpdir(), "pk-design-drift-"));
+  root = mkdtempSync(join(tmpdir(), "oriel-design-drift-"));
   for (const path of ["tokens", "icons", "i18n", "lexicon", ...GENERATED_PATHS]) {
     cpSync(join(REPO_ROOT, path), join(root, path), { recursive: true });
   }
@@ -24,7 +24,7 @@ it("accepts committed output that matches a clean regeneration", async () => {
 });
 
 it("names a generated file that was edited by hand and shows the difference", async () => {
-  const file = "generated/kotlin/PkTokens.kt";
+  const file = "generated/kotlin/OrielTokens.kt";
   const text = readFileSync(join(root, file), "utf8");
   writeFileSync(join(root, file), text.replace("6.dp", "7.dp"));
   git("add", file);

@@ -97,7 +97,7 @@ describe("validate", () => {
   };
 
   beforeEach(() => {
-    root = mkdtempSync(join(tmpdir(), "pk-design-"));
+    root = mkdtempSync(join(tmpdir(), "oriel-design-"));
     cpSync(join(REPO_ROOT, "lexicon/schema"), join(root, "lexicon/schema"), { recursive: true });
   });
   afterEach(() => rmSync(root, { recursive: true, force: true }));

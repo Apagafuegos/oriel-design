@@ -8,13 +8,18 @@
       },
       "raised": {
         "$type": "color",
-        "$value": "{color.zinc.950}",
-        "$description": "Cards, dialogs, popovers and sidebars."
+        "$value": "{color.slate.975}",
+        "$description": "Cards, dialogs, popovers and fields."
       },
       "subtle": {
         "$type": "color",
-        "$value": "{color.zinc.900}",
-        "$description": "Hovered or selected rows, input wells and badges."
+        "$value": "{color.slate.950}",
+        "$description": "Hovered rows, input wells and badges."
+      },
+      "selected": {
+        "$type": "color",
+        "$value": "{color.steel.900}",
+        "$description": "The current row or choice."
       }
     },
     "text": {
@@ -25,12 +30,12 @@
       },
       "muted": {
         "$type": "color",
-        "$value": "{color.zinc.300}",
+        "$value": "{color.slate.200}",
         "$description": "Secondary text, placeholders and hints."
       },
       "brand": {
         "$type": "color",
-        "$value": "{color.green.400}",
+        "$value": "{color.steel.200}",
         "$description": "Links and brand-colored text or icons."
       }
     },
@@ -38,7 +43,7 @@
       "primary": {
         "bg": {
           "$type": "color",
-          "$value": "{color.green.400}",
+          "$value": "{color.steel.200}",
           "$description": "Primary button background."
         },
         "fg": {
@@ -48,12 +53,12 @@
         },
         "hover": {
           "$type": "color",
-          "$value": "{color.green.300}",
+          "$value": "{color.steel.50}",
           "$description": "Primary button background while hovered."
         },
         "pressed": {
           "$type": "color",
-          "$value": "{color.green.500}",
+          "$value": "{color.steel.300}",
           "$description": "Primary button background while pressed."
         }
       }
@@ -61,12 +66,12 @@
     "border": {
       "control": {
         "$type": "color",
-        "$value": "{color.zinc.300}",
+        "$value": "{color.slate.300}",
         "$description": "Boundary of inputs, checkboxes and outlined buttons."
       },
       "divider": {
         "$type": "color",
-        "$value": "{color.zinc.500}",
+        "$value": "{color.slate.500}",
         "$description": "Decorative separator between already distinct regions."
       }
     },
@@ -89,20 +94,52 @@
     "focus": {
       "indicator": {
         "$type": "color",
-        "$value": "{color.green.300}",
+        "$value": "{color.steel.50}",
         "$description": "Solid focus ring. Carries the focus contrast requirement."
       },
       "glow": {
         "$type": "color",
-        "$value": "{color.greenAlpha.40}",
+        "$value": "{color.steelAlpha.40}",
         "$description": "Translucent halo outside the focus ring. Never the only focus cue."
       }
     },
     "brand": {
       "anchor": {
         "$type": "color",
-        "$value": "{color.green.600}",
-        "$description": "Logo and large decorative fills. Never a background for body text."
+        "$value": "{color.steel.700}",
+        "$description": "Ground of the app icon. The same in every mode."
+      },
+      "pane": {
+        "$type": "color",
+        "$value": "{color.steel.400}",
+        "$description": "The two side panes of the logo on its ground."
+      },
+      "light": {
+        "$type": "color",
+        "$value": "{color.base.white}",
+        "$description": "The middle pane of the logo on its ground."
+      }
+    },
+    "rail": {
+      "base": {
+        "$type": "color",
+        "$value": "{color.base.black}",
+        "$description": "The navigation rail."
+      },
+      "active": {
+        "$type": "color",
+        "$value": "{color.steel.700}",
+        "$description": "The current place in the rail."
+      },
+      "fg": {
+        "$type": "color",
+        "$value": "{color.base.white}",
+        "$description": "Icon of the current place in the rail."
+      },
+      "muted": {
+        "$type": "color",
+        "$value": "{color.slate.200}",
+        "$description": "Icons of the other places in the rail."
       }
     }
   }

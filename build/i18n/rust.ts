@@ -31,7 +31,7 @@ function renderSamples(): string[] {
   });
 }
 
-/** Lookup table of the `pk-theme` crate. The types it uses are written by hand in `i18n.rs`. */
+/** Lookup table of the `oriel-theme` crate. The types it uses are written by hand in `i18n.rs`. */
 export function renderRust(entries: readonly Entry[]): string {
   const table = (locale: Locale) =>
     [

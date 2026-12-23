@@ -16,7 +16,7 @@ import {
 const TYPES: Partial<Record<Leaf["type"], string>> = {
   color: "Color",
   duration: "Duration",
-  easing: "PkCubicBezier",
+  easing: "OrielCubicBezier",
 };
 
 const VARIANTS: Record<NonNullable<Leaf["scope"]>, string> = {
@@ -40,18 +40,18 @@ const WEIGHTS: ReadonlyMap<number, string> = new Map([
   [900, "black"],
 ]);
 
-const color = (hex: string) => `Color(pkRGBA: 0x${rgbaDigits(hex).toUpperCase()})`;
+const color = (hex: string) => `Color(orielRGBA: 0x${rgbaDigits(hex).toUpperCase()})`;
 const points = (value: number) => `CGFloat(${value})`;
 
-const COLOR = "Color\\(pkRGBA: 0x([0-9A-F]{8})\\)";
+const COLOR = "Color\\(orielRGBA: 0x([0-9A-F]{8})\\)";
 const NUMBER = "(-?\\d+(?:\\.\\d+)?)";
 const POINTS = `CGFloat\\(${NUMBER}\\)`;
 
 export const swiftFormat: PlatformFormat = {
   platform: "swift",
-  file: "PkTokens.swift",
+  file: "OrielTokens.swift",
   // SwiftPM rejects target paths outside the package root.
-  packageCopy: "packages/apple/Sources/PkDesign/PkTokens.swift",
+  packageCopy: "packages/apple/Sources/OrielDesign/OrielTokens.swift",
   literals: {
     color,
     dimension: points,
@@ -59,7 +59,7 @@ export const swiftFormat: PlatformFormat = {
     lineHeight: (value) => `CGFloat(${value})`,
     integer: String,
     duration: (value) => `Duration.milliseconds(${value})`,
-    easing: ([x1, y1, x2, y2]) => `PkCubicBezier(x1: ${x1}, y1: ${y1}, x2: ${x2}, y2: ${y2})`,
+    easing: ([x1, y1, x2, y2]) => `OrielCubicBezier(x1: ${x1}, y1: ${y1}, x2: ${x2}, y2: ${y2})`,
     fontFamily: (names) => `[${names.map((name) => `"${name}"`).join(", ")}]`,
     fontWeight: (value) => `Font.Weight.${WEIGHTS.get(value)}`,
     fontFeatures: (features) => {
@@ -67,7 +67,7 @@ export const swiftFormat: PlatformFormat = {
       return entries.length === 0 ? "[:]" : `[${entries.join(", ")}]`;
     },
     shadow: (shadow) =>
-      `PkShadow(color: ${color(shadow.color)}, offsetX: ${points(shadow.offsetX)}, ` +
+      `OrielShadow(color: ${color(shadow.color)}, offsetX: ${points(shadow.offsetX)}, ` +
       `offsetY: ${points(shadow.offsetY)}, blur: ${points(shadow.blur)}, spread: ${points(shadow.spread)})`,
   },
   parsers: {
@@ -78,7 +78,7 @@ export const swiftFormat: PlatformFormat = {
     integer: parseWith(/^(-?\d+)$/, Number),
     duration: parseWith(/^Duration\.milliseconds\((\d+)\)$/, Number),
     easing: parseWith(
-      /^PkCubicBezier\(x1: ([\d.]+), y1: ([\d.]+), x2: ([\d.]+), y2: ([\d.]+)\)$/,
+      /^OrielCubicBezier\(x1: ([\d.]+), y1: ([\d.]+), x2: ([\d.]+), y2: ([\d.]+)\)$/,
       (...values) => values.map(Number) as unknown as LeafValues["easing"],
     ),
     fontFamily: parseWith(/^\[(.*)\]$/, (list = "") =>
@@ -93,7 +93,7 @@ export const swiftFormat: PlatformFormat = {
     ),
     shadow: parseWith(
       new RegExp(
-        `^PkShadow\\(color: ${COLOR}, offsetX: ${POINTS}, offsetY: ${POINTS}, blur: ${POINTS}, spread: ${POINTS}\\)$`,
+        `^OrielShadow\\(color: ${COLOR}, offsetX: ${POINTS}, offsetY: ${POINTS}, blur: ${POINTS}, spread: ${POINTS}\\)$`,
       ),
       (rgba = "", x, y, blur, spread) => ({
         color: hexColor(rgba),
@@ -107,12 +107,12 @@ export const swiftFormat: PlatformFormat = {
   blockName: /^public (?:static let|enum|struct) (\w+)/,
   entries: [/^public static let (\w+) = (.+)$/, /^(\w+): (.+?),?$/],
   locations: ({ group, scope, path }) => {
-    if (scope !== undefined) return [`PkTokens/${VARIANTS[scope]}/${camel(path)}`];
+    if (scope !== undefined) return [`OrielTokens/${VARIANTS[scope]}/${camel(path)}`];
     if (group === "typography") {
       const [style = "", ...property] = path;
-      return [`PkTokens/Typography/${style}/${camel(property)}`];
+      return [`OrielTokens/Typography/${style}/${camel(property)}`];
     }
-    return [`PkTokens/${pascal([group])}/${camel(path)}`];
+    return [`OrielTokens/${pascal([group])}/${camel(path)}`];
   },
 
   render(leaves, literal) {
@@ -148,7 +148,7 @@ export const swiftFormat: PlatformFormat = {
               `/// ${style[0]?.description}`,
               ...call(
                 name,
-                "PkTextStyle",
+                "OrielTextStyle",
                 style.map((leaf) => `${camel(leaf.path.slice(1))}: ${literal(leaf)}`),
               ),
             ])
@@ -167,23 +167,23 @@ export const swiftFormat: PlatformFormat = {
 
     return [
       `${LINE_COMMENT_HEADER}\nimport SwiftUI\n`,
-      struct("PkColors", "Semantic colors of one mode.", colors),
-      `extension PkColors {\n${indent([
+      struct("OrielColors", "Semantic colors of one mode.", colors),
+      `extension OrielColors {\n${indent([
         "/// Colors that follow the light or dark appearance of the view they are used in.",
-        "public init(light: PkColors, dark: PkColors) {",
+        "public init(light: OrielColors, dark: OrielColors) {",
         ...colors.map(({ path }) => {
           const name = camel(path);
-          return `    self.${name} = Color(pkLight: light.${name}, dark: dark.${name})`;
+          return `    self.${name} = Color(orielLight: light.${name}, dark: dark.${name})`;
         }),
         "}",
       ])}}\n`,
-      struct("PkMotion", "Durations and easings.", inGroup(leaves, "motion", "full")),
-      `/// Every design token.\npublic enum PkTokens {\n${indent([
-        ...instance("PkColors", "light", "Light mode."),
-        ...instance("PkColors", "dark", "Dark mode."),
-        ...instance("PkColors", "highContrast", "High-contrast mode, on black surfaces."),
-        ...instance("PkMotion", "full", "Default motion."),
-        ...instance("PkMotion", "reduced", "Motion when the system asks to reduce it."),
+      struct("OrielMotion", "Durations and easings.", inGroup(leaves, "motion", "full")),
+      `/// Every design token.\npublic enum OrielTokens {\n${indent([
+        ...instance("OrielColors", "light", "Light mode."),
+        ...instance("OrielColors", "dark", "Dark mode."),
+        ...instance("OrielColors", "highContrast", "High-contrast mode, on black surfaces."),
+        ...instance("OrielMotion", "full", "Default motion."),
+        ...instance("OrielMotion", "reduced", "Motion when the system asks to reduce it."),
         ...enums,
       ])}}\n`,
     ].join("\n");

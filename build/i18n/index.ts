@@ -11,8 +11,8 @@ import { renderTs } from "./ts.ts";
 import { checkCatalogs, coverage } from "./validate.ts";
 
 const ANDROID_RES = "generated/android/res";
-const APPLE_CATALOG = "packages/apple/Sources/PkDesign/Resources/Localizable.xcstrings";
-const RUST_MESSAGES = "packages/pk-theme/src/i18n/messages.rs";
+const APPLE_CATALOG = "packages/apple/Sources/OrielDesign/Resources/Localizable.xcstrings";
+const RUST_MESSAGES = "packages/oriel-theme/src/i18n/messages.rs";
 
 /** Returns every catalog export by repository-relative path. */
 export function renderI18n(root = REPO_ROOT): Map<string, string> {

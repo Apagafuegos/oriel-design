@@ -4,10 +4,10 @@ plugins {
     `maven-publish`
 }
 
-group = "com.pk"
+group = "com.oriel"
 
 android {
-    namespace = "com.pk.design"
+    namespace = "com.oriel.design"
     compileSdk = 37
 
     defaultConfig {
@@ -37,7 +37,7 @@ dependencies {
 
 publishing {
     publications.register<MavenPublication>("release") {
-        artifactId = "pk-design-android"
+        artifactId = "oriel-design-android"
         afterEvaluate { from(components["release"]) }
     }
     // The release script passes the directory and the version.

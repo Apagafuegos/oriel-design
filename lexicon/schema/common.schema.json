@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://pk-design.invalid/lexicon/schema/common.schema.json",
+  "$id": "https://oriel-design.invalid/lexicon/schema/common.schema.json",
   "title": "Shared lexicon definitions",
   "$defs": {
     "schemaVersion": {
@@ -10,7 +10,7 @@
       "enum": ["en", "es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "fieldKind": {
-      "description": "Field kinds a classifier may return. Names stay aligned with the pk-domain item schema.",
+      "description": "Field kinds a classifier may return. Names stay aligned with the oriel-domain item schema.",
       "enum": [
         "username",
         "email",

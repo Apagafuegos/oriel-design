@@ -27,7 +27,12 @@ interface NpmPackage {
 export const NPM_PACKAGES: Readonly<Record<string, NpmPackage>> = {
   "design-tokens": {
     compile: { from: "generated/ts" },
-    copy: { "tokens.css": "generated/css/tokens.css" },
+    copy: {
+      "tokens.css": "generated/css/tokens.css",
+      "fonts.css": "fonts/fonts.css",
+      fonts: "fonts",
+      brand: "brand",
+    },
   },
   icons: {
     compile: { from: "generated/icons" },
@@ -98,7 +103,7 @@ function checkExports(stage: string): void {
   }
 }
 
-/** Packs `@pk/<name>` and returns the name of the tarball. */
+/** Packs `@oriel/<name>` and returns the name of the tarball. */
 function packNpm(name: string, version: string, work: string, out: string): string {
   const { compile, copy } = NPM_PACKAGES[name] as NpmPackage;
   const stage = join(work, "npm", name);
@@ -111,7 +116,7 @@ function packNpm(name: string, version: string, work: string, out: string): stri
   }
   checkExports(stage);
   run("npm", ["pack", "--silent", "--ignore-scripts", "--pack-destination", out], stage);
-  return `pk-${name}-${version}.tgz`;
+  return `oriel-${name}-${version}.tgz`;
 }
 
 /** Packs a directory so that the same content always gives the same bytes. */
@@ -139,8 +144,8 @@ function stageTracked(directory: string, stage: string): void {
 }
 
 function packCrate(version: string, work: string, out: string): string {
-  const stage = join(work, "pk-theme");
-  stageTracked("packages/pk-theme", stage);
+  const stage = join(work, "oriel-theme");
+  stageTracked("packages/oriel-theme", stage);
   for (const file of ["Cargo.toml", "Cargo.lock"]) {
     const path = join(stage, file);
     const text = readFileSync(path, "utf8");
@@ -159,7 +164,7 @@ function packCrate(version: string, work: string, out: string): string {
     REPO_ROOT,
     { CARGO_TARGET_DIR: target },
   );
-  const name = `pk-theme-${version}.crate`;
+  const name = `oriel-theme-${version}.crate`;
   copyFileSync(join(target, "package", name), join(out, name));
   return name;
 }
@@ -167,10 +172,10 @@ function packCrate(version: string, work: string, out: string): string {
 function packApple(version: string, work: string, out: string, epoch: string): string {
   const stage = join(work, "apple");
   stageTracked("packages/apple", stage);
-  return packTar(stage, `PkDesign-${version}`, out, epoch);
+  return packTar(stage, `OrielDesign-${version}`, out, epoch);
 }
 
-/** Packs a Maven repository that holds one version of `com.pk:pk-design-android`. */
+/** Packs a Maven repository that holds one version of `com.oriel:oriel-design-android`. */
 function packAndroid(version: string, work: string, out: string, epoch: string): string {
   const repository = join(work, "maven");
   run(
@@ -185,7 +190,7 @@ function packAndroid(version: string, work: string, out: string, epoch: string):
   for (const file of readdirSync(repository, { recursive: true, encoding: "utf8" })) {
     if (/maven-metadata\.xml/.test(file)) rmSync(join(repository, file));
   }
-  return packTar(repository, `pk-design-android-${version}`, out, epoch);
+  return packTar(repository, `oriel-design-android-${version}`, out, epoch);
 }
 
 export interface PackageOptions {
@@ -203,7 +208,7 @@ export function packageRelease({ version, out, android }: PackageOptions): strin
   }
   mkdirSync(directory, { recursive: true });
   const epoch = run("git", ["log", "-1", "--format=%ct"], REPO_ROOT).trim();
-  const work = mkdtempSync(join(tmpdir(), "pk-design-release-"));
+  const work = mkdtempSync(join(tmpdir(), "oriel-design-release-"));
   try {
     return [
       ...Object.keys(NPM_PACKAGES).map((name) => packNpm(name, version, work, directory)),

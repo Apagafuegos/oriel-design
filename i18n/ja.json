@@ -25,7 +25,7 @@
   "action.conceal": "非表示",
   "action.lock": "今すぐロック",
   "action.fill": "入力",
-  "unlock.title": "Password Keeper のロックを解除",
+  "unlock.title": "Oriel のロックを解除",
   "unlock.masterPassword": "マスターパスワード",
   "unlock.action": "ロックを解除",
   "unlock.withBiometrics": "生体認証でロックを解除",
@@ -41,7 +41,7 @@
   "fill.confirm.action": "それでも入力する",
   "fill.partial": "一部の項目を入力できませんでした。",
   "fill.noMatch": "このサイトの保存済みログインはありません",
-  "agent.fill.notice": "エージェントが PK 経由で入力しました",
+  "agent.fill.notice": "エージェントが Oriel 経由で入力しました",
   "agent.fill.stop": "エージェントを停止",
   "agent.fill.exposure": "このページを操作できるエージェントは、入力された内容を読み取ることもできます。",
   "agent.fill.separateProfile": "エージェントには別のブラウザープロファイルを使用してください。",
@@ -81,7 +81,7 @@
   "error.accountMismatch": "アプリと拡張機能が別のアカウントでログインしています。",
   "error.decryptionFailed": "このアイテムを復号できませんでした。破損しているか、改ざんされている可能性があります。",
   "error.rollbackDetected": "サーバーから、このデバイスにあるデータより古いデータが送信されました。同期を停止しました。",
-  "error.unsupportedVersion": "このデータには、新しいバージョンの Password Keeper が必要です。",
+  "error.unsupportedVersion": "このデータには、新しいバージョンの Oriel が必要です。",
   "error.sessionExpired": "セッションの有効期限が切れました。もう一度ログインしてください。",
   "error.offline": "サーバーに接続できません。接続を確認してください。"
 }

@@ -3,15 +3,15 @@
 import PackageDescription
 
 let package = Package(
-    name: "PkDesign",
+    name: "OrielDesign",
     defaultLocalization: "en",
     platforms: [.iOS(.v17), .macOS(.v14)],
     products: [
-        .library(name: "PkDesign", targets: ["PkDesign"])
+        .library(name: "OrielDesign", targets: ["OrielDesign"])
     ],
     targets: [
         .target(
-            name: "PkDesign",
+            name: "OrielDesign",
             resources: [.process("Resources")]
         )
     ]

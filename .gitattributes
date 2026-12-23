@@ -2,8 +2,8 @@
 *.bat text eol=crlf
 *.jar binary
 generated/** linguist-generated
-packages/pk-theme/src/tokens.rs linguist-generated
-packages/apple/Sources/PkDesign/PkTokens.swift linguist-generated
-packages/apple/Sources/PkDesign/Resources/** linguist-generated
-packages/pk-theme/src/icons.rs linguist-generated
-packages/pk-theme/src/i18n/messages.rs linguist-generated
+packages/oriel-theme/src/tokens.rs linguist-generated
+packages/apple/Sources/OrielDesign/OrielTokens.swift linguist-generated
+packages/apple/Sources/OrielDesign/Resources/** linguist-generated
+packages/oriel-theme/src/icons.rs linguist-generated
+packages/oriel-theme/src/i18n/messages.rs linguist-generated

@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://pk-design.invalid/lexicon/schema/quirks.schema.json",
+  "$id": "https://oriel-design.invalid/lexicon/schema/quirks.schema.json",
   "title": "Site quirks",
   "description": "Declarative per-site corrections. A quirk cannot express code or relax a security check: unknown properties are rejected.",
   "type": "object",
@@ -78,7 +78,7 @@
           "enum": ["identifier", "password", "totp"]
         },
         "fixture": {
-          "description": "Regression fixture in the pk-extension corpus.",
+          "description": "Regression fixture in the oriel-extension corpus.",
           "type": "string",
           "pattern": "^quirk-\\d{4}$"
         },

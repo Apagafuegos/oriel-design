@@ -25,7 +25,7 @@
   "action.conceal": "Скрыть",
   "action.lock": "Заблокировать сейчас",
   "action.fill": "Заполнить",
-  "unlock.title": "Разблокировать Password Keeper",
+  "unlock.title": "Разблокировать Oriel",
   "unlock.masterPassword": "Мастер-пароль",
   "unlock.action": "Разблокировать",
   "unlock.withBiometrics": "Разблокировать с помощью биометрии",
@@ -41,7 +41,7 @@
   "fill.confirm.action": "Всё равно заполнить",
   "fill.partial": "Не удалось заполнить некоторые поля.",
   "fill.noMatch": "Нет сохранённых логинов для этого сайта",
-  "agent.fill.notice": "Заполнено агентом через PK",
+  "agent.fill.notice": "Заполнено агентом через Oriel",
   "agent.fill.stop": "Остановить агента",
   "agent.fill.exposure": "Агент, который может управлять этой страницей, может и прочитать заполненные данные.",
   "agent.fill.separateProfile": "Используйте для агентов отдельный профиль браузера.",
@@ -81,7 +81,7 @@
   "error.accountMismatch": "В приложении и расширении выполнен вход в разные аккаунты.",
   "error.decryptionFailed": "Не удалось расшифровать эту запись. Возможно, она повреждена или изменена.",
   "error.rollbackDetected": "Сервер отправил более старые данные, чем уже есть на этом устройстве. Синхронизация остановлена.",
-  "error.unsupportedVersion": "Для этих данных нужна более новая версия Password Keeper.",
+  "error.unsupportedVersion": "Для этих данных нужна более новая версия Oriel.",
   "error.sessionExpired": "Сеанс истёк. Войдите снова.",
   "error.offline": "Сервер недоступен. Проверьте подключение."
 }

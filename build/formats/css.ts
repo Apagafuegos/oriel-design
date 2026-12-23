@@ -13,11 +13,11 @@ const BASE = ":root, :host";
 const DARK_QUERY = "@media (prefers-color-scheme: dark)";
 const REDUCED_QUERY = "@media (prefers-reduced-motion: reduce)";
 /** Follows the system scheme until the client selects a theme. */
-const UNSET_THEME = ":root:not([data-pk-theme]), :host(:not([data-pk-theme]))";
+const UNSET_THEME = ":root:not([data-oriel-theme]), :host(:not([data-oriel-theme]))";
 const selected = (attribute: string) => `:root[${attribute}], :host([${attribute}])`;
-const DARK = selected('data-pk-theme="dark"');
-const HIGH_CONTRAST = selected('data-pk-theme="high-contrast"');
-const REDUCED = selected('data-pk-motion="reduced"');
+const DARK = selected('data-oriel-theme="dark"');
+const HIGH_CONTRAST = selected('data-oriel-theme="high-contrast"');
+const REDUCED = selected('data-oriel-motion="reduced"');
 
 const SCOPE_BLOCKS: Record<NonNullable<Leaf["scope"]>, string[]> = {
   light: [BASE],
@@ -85,7 +85,7 @@ export const cssParsers: ParserTable = {
   ),
 };
 
-const property = (leaf: Leaf) => `--pk-${kebab([leaf.group, ...leaf.path])}`;
+const property = (leaf: Leaf) => `--oriel-${kebab([leaf.group, ...leaf.path])}`;
 
 export const cssFormat: PlatformFormat = {
   platform: "css",
@@ -93,7 +93,7 @@ export const cssFormat: PlatformFormat = {
   literals: cssLiterals,
   parsers: cssParsers,
   blockName: /^(.+) \{$/,
-  entries: [/^(--pk-[a-z0-9-]+): (.+);$/],
+  entries: [/^(--oriel-[a-z0-9-]+): (.+);$/],
   locations: (leaf) =>
     (leaf.scope === undefined ? [BASE] : SCOPE_BLOCKS[leaf.scope]).map(
       (block) => `${block}/${property(leaf)}`,

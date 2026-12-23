@@ -6,7 +6,7 @@
     "useIgnoreFile": true
   },
   "files": {
-    "includes": ["**", "!generated", "!packages/apple/Sources/PkDesign/Resources"]
+    "includes": ["**", "!generated", "!packages/apple/Sources/OrielDesign/Resources"]
   },
   "formatter": {
     "enabled": true,

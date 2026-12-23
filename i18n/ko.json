@@ -25,7 +25,7 @@
   "action.conceal": "숨기기",
   "action.lock": "지금 잠그기",
   "action.fill": "채우기",
-  "unlock.title": "Password Keeper 잠금 해제",
+  "unlock.title": "Oriel 잠금 해제",
   "unlock.masterPassword": "마스터 비밀번호",
   "unlock.action": "잠금 해제",
   "unlock.withBiometrics": "생체 인식으로 잠금 해제",
@@ -81,7 +81,7 @@
   "error.accountMismatch": "앱과 확장 프로그램이 서로 다른 계정으로 로그인되어 있습니다.",
   "error.decryptionFailed": "이 항목을 복호화하지 못했습니다. 손상되었거나 변경되었을 수 있습니다.",
   "error.rollbackDetected": "서버가 이 기기에 있는 데이터보다 오래된 데이터를 보냈습니다. 동기화가 중지되었습니다.",
-  "error.unsupportedVersion": "이 데이터를 사용하려면 최신 버전의 Password Keeper가 필요합니다.",
+  "error.unsupportedVersion": "이 데이터를 사용하려면 최신 버전의 Oriel가 필요합니다.",
   "error.sessionExpired": "세션이 만료되었습니다. 다시 로그인하세요.",
   "error.offline": "서버에 연결할 수 없습니다. 연결을 확인하세요."
 }

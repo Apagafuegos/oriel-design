@@ -7,8 +7,8 @@ itFollowsTheReferencePattern(rustFormat);
 it("emits one plain constant per mode and scale step", async () => {
   const { text } = await buildFormat(rustFormat);
   expect(text).toContain("pub const LIGHT: Theme = Theme {");
-  expect(text).toContain("    focus_glow: Rgba8::new(0x16, 0xa3, 0x4a, 0x66),");
-  expect(text).toContain("    pub const MD: Px = Px(6.0);");
+  expect(text).toContain("    focus_glow: Rgba8::new(0x6f, 0xa3, 0xbd, 0x66),");
+  expect(text).toContain("    pub const MD: Px = Px(8.0);");
   expect(text).toContain("    pub const PAGE_OVERLAY: i32 = 2147483647;");
 });
 

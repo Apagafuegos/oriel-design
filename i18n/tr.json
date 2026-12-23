@@ -25,7 +25,7 @@
   "action.conceal": "Gizle",
   "action.lock": "Şimdi kilitle",
   "action.fill": "Doldur",
-  "unlock.title": "Password Keeper kilidini aç",
+  "unlock.title": "Oriel kilidini aç",
   "unlock.masterPassword": "Ana parola",
   "unlock.action": "Kilidi aç",
   "unlock.withBiometrics": "Biyometriyle kilidi aç",
@@ -41,7 +41,7 @@
   "fill.confirm.action": "Yine de doldur",
   "fill.partial": "Bazı alanlar doldurulamadı.",
   "fill.noMatch": "Bu site için kayıtlı giriş bilgisi yok",
-  "agent.fill.notice": "PK üzerinden ajan tarafından dolduruldu",
+  "agent.fill.notice": "Oriel üzerinden ajan tarafından dolduruldu",
   "agent.fill.stop": "Ajanı durdur",
   "agent.fill.exposure": "Bu sayfayı denetleyebilen bir ajan, doldurulan bilgileri de okuyabilir.",
   "agent.fill.separateProfile": "Ajanlar için ayrı bir tarayıcı profili kullanın.",
@@ -81,7 +81,7 @@
   "error.accountMismatch": "Uygulama ve uzantı farklı hesaplarda oturum açmış.",
   "error.decryptionFailed": "Bu öğenin şifresi çözülemedi. Öğe bozulmuş veya değiştirilmiş olabilir.",
   "error.rollbackDetected": "Sunucu, bu cihazda zaten bulunandan daha eski veriler gönderdi. Eşitleme durduruldu.",
-  "error.unsupportedVersion": "Bu veriler için Password Keeper uygulamasının daha yeni bir sürümü gerekiyor.",
+  "error.unsupportedVersion": "Bu veriler için Oriel uygulamasının daha yeni bir sürümü gerekiyor.",
   "error.sessionExpired": "Oturumunuzun süresi doldu. Yeniden oturum açın.",
   "error.offline": "Sunucuya ulaşılamıyor. Bağlantınızı kontrol edin."
 }
