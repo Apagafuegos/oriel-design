@@ -3,10 +3,10 @@
     "family": {
       "interface": {
         "$type": "fontFamily",
-        "$value": ["Inter", "system-ui", "sans-serif"],
-        "$description": "Interface text. Inter on the extension and desktop, Roboto Flex on Android, SF Pro on Apple.",
+        "$value": ["Albert Sans", "system-ui", "sans-serif"],
+        "$description": "Interface text. Albert Sans on the extension and desktop, Roboto Flex on Android, SF Pro on Apple.",
         "$extensions": {
-          "com.pk.design": {
+          "com.oriel.design": {
             "platforms": {
               "kotlin": ["Roboto Flex", "sans-serif"],
               "swift": ["SF Pro", "Helvetica Neue"]
@@ -19,7 +19,7 @@
         "$value": ["JetBrains Mono", "ui-monospace", "monospace"],
         "$description": "Passwords, keys and codes. JetBrains Mono everywhere, then the platform monospace.",
         "$extensions": {
-          "com.pk.design": {
+          "com.oriel.design": {
             "platforms": {
               "kotlin": ["JetBrains Mono", "monospace"],
               "swift": ["JetBrains Mono", "Menlo"]
@@ -31,33 +31,33 @@
     "size": {
       "xs": {
         "$type": "dimension",
-        "$value": "12px",
-        "$description": "12 px text at the default scale."
-      },
-      "sm": {
-        "$type": "dimension",
         "$value": "13px",
         "$description": "13 px text at the default scale."
       },
-      "md": {
+      "sm": {
         "$type": "dimension",
         "$value": "14px",
         "$description": "14 px text at the default scale."
       },
+      "md": {
+        "$type": "dimension",
+        "$value": "15px",
+        "$description": "15 px text at the default scale."
+      },
       "lg": {
         "$type": "dimension",
-        "$value": "16px",
-        "$description": "16 px text at the default scale."
+        "$value": "18px",
+        "$description": "18 px text at the default scale."
       },
       "xl": {
         "$type": "dimension",
-        "$value": "20px",
-        "$description": "20 px text at the default scale."
+        "$value": "22px",
+        "$description": "22 px text at the default scale."
       },
       "xxl": {
         "$type": "dimension",
-        "$value": "28px",
-        "$description": "28 px text at the default scale."
+        "$value": "30px",
+        "$description": "30 px text at the default scale."
       }
     },
     "weight": {
@@ -189,7 +189,7 @@
       },
       "$description": "Secret values. Ligatures are off so every character stays distinct.",
       "$extensions": {
-        "com.pk.design": {
+        "com.oriel.design": {
           "fontFeatures": {
             "liga": 0,
             "clig": 0,
@@ -209,7 +209,7 @@
       },
       "$description": "One-time codes and secrets shown enlarged. Ligatures are off.",
       "$extensions": {
-        "com.pk.design": {
+        "com.oriel.design": {
           "fontFeatures": {
             "liga": 0,
             "clig": 0,

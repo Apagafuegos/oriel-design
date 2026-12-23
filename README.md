@@ -1,6 +1,6 @@
-# pk-design
+# oriel-design
 
-Single source of design tokens, icons, shared copy and autofill vocabulary for every Password Keeper (`pk`) client.
+Single source of design tokens, icons, shared copy and autofill vocabulary for every Oriel client.
 
 This repository publishes data and generated constants only. Components belong to each client.
 
@@ -8,7 +8,10 @@ This repository publishes data and generated constants only. Components belong t
 
 | Path         | Content                                                                                |
 | ------------ | -------------------------------------------------------------------------------------- |
+| `DESIGN.md`  | The look that all clients share                                                        |
 | `tokens/`    | W3C DTCG design tokens and the declared contrast pairs                                 |
+| `brand/`     | The logo                                                                               |
+| `fonts/`     | Albert Sans and JetBrains Mono for clients that ship their typefaces                   |
 | `icons/`     | Icon registry, first-party SVGs and SF Symbols names. Lucide comes from npm            |
 | `i18n/`      | Shared copy catalogs                                                                   |
 | `lexicon/`   | 13-language autofill vocabulary, scoring, frame allowlist, quirks, schemas and vectors |
@@ -47,15 +50,15 @@ reason it has none) in `tokens/contrast-pairs.json`, then run `pnpm tokens:build
 
 Clients get semantic colors and text styles. The raw `color` and `font` scales are not generated.
 
-| Output                     | Consumed as                                                                                                                                                      |
-| -------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `generated/css/tokens.css` | `--pk-*` properties. Follows the system until `data-pk-theme` (`light`, `dark`, `high-contrast`) or `data-pk-motion="reduced"` is set on the root or shadow host |
-| `generated/ts/tokens.ts`   | Typed constants holding CSS values                                                                                                                               |
-| `packages/pk-theme`        | Rust crate without dependencies                                                                                                                                  |
-| `packages/android`         | Gradle library with Compose units                                                                                                                                |
-| `packages/apple`           | SwiftPM package for iOS 17 and macOS 14                                                                                                                          |
+| Output                     | Consumed as                                                                                                                                                               |
+| -------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| `generated/css/tokens.css` | `--oriel-*` properties. Follows the system until `data-oriel-theme` (`light`, `dark`, `high-contrast`) or `data-oriel-motion="reduced"` is set on the root or shadow host |
+| `generated/ts/tokens.ts`   | Typed constants holding CSS values                                                                                                                                        |
+| `packages/oriel-theme`     | Rust crate without dependencies                                                                                                                                           |
+| `packages/android`         | Gradle library with Compose units                                                                                                                                         |
+| `packages/apple`           | SwiftPM package for iOS 17 and macOS 14                                                                                                                                   |
 
-Only `data-pk-theme="high-contrast"` selects the high-contrast mode. It uses black surfaces, so clients
+Only `data-oriel-theme="high-contrast"` selects the high-contrast mode. It uses black surfaces, so clients
 decide when the system's contrast preference should switch to it.
 
 ## Icons
@@ -67,7 +70,7 @@ decide when the system's contrast preference should switch to it.
 | Output                               | Consumed as                                     |
 | ------------------------------------ | ----------------------------------------------- |
 | `generated/icons/sprite.svg`, `svg/` | Sprite for web clients and single files         |
-| `packages/pk-theme/src/icons.rs`     | `pk_theme::icon("item.login")`                  |
+| `packages/oriel-theme/src/icons.rs`  | `oriel_theme::icon("item.login")`               |
 | `generated/android/res/drawable/`    | VectorDrawables in the Android library          |
 | `packages/apple/.../Icons.xcassets`  | Template images, next to the SF Symbols mapping |
 
@@ -98,7 +101,7 @@ kind, score and veto for every vector.
   "confirm new password" contains "new password".
 - **Frames:** an entry in `frames.json` lets a cross-origin frame receive vault data. Name the exact host,
   link a public page that names it too, and set `reviewed` to the day you read that page.
-- **Quirks:** an entry in `quirks.json` needs a fixture in `pk-extension` and an issue. Quirks cannot carry
+- **Quirks:** an entry in `quirks.json` needs a fixture in `oriel-extension` and an issue. Quirks cannot carry
   code or relax a security check.
 
 ## Releases
@@ -106,12 +109,12 @@ kind, score and veto for every vector.
 A tag such as `v1.2.3` on `main` runs CI, builds all packages with that version and attaches them to a
 GitHub release together with `SHA256SUMS`. Manifests in this repository stay at `0.0.0`.
 
-| File                                                           | Consumer                                         |
-| -------------------------------------------------------------- | ------------------------------------------------ |
-| `pk-{design-tokens,icons,i18n,autofill-lexicon}-<version>.tgz` | npm packages `@pk/*`                             |
-| `pk-theme-<version>.crate`                                     | Rust                                             |
-| `pk-design-android-<version>.tar.gz`                           | Maven repository with `com.pk:pk-design-android` |
-| `PkDesign-<version>.tar.gz`                                    | Swift package                                    |
+| File                                                              | Consumer                                               |
+| ----------------------------------------------------------------- | ------------------------------------------------------ |
+| `oriel-{design-tokens,icons,i18n,autofill-lexicon}-<version>.tgz` | npm packages `@oriel/*`                                |
+| `oriel-theme-<version>.crate`                                     | Rust                                                   |
+| `oriel-design-android-<version>.tar.gz`                           | Maven repository with `com.oriel:oriel-design-android` |
+| `OrielDesign-<version>.tar.gz`                                    | Swift package                                          |
 
 Nothing is uploaded to a public registry, and the npm manifests are `private` to prevent it by accident.
 

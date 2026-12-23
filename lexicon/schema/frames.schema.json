@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://pk-design.invalid/lexicon/schema/frames.schema.json",
+  "$id": "https://oriel-design.invalid/lexicon/schema/frames.schema.json",
   "title": "Cross-origin frame allowlist",
   "description": "Reviewed payment and single sign-on frames. An entry lets a cross-origin frame receive vault data.",
   "type": "object",

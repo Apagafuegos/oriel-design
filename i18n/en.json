@@ -25,7 +25,7 @@
   "action.conceal": "Hide",
   "action.lock": "Lock now",
   "action.fill": "Fill",
-  "unlock.title": "Unlock Password Keeper",
+  "unlock.title": "Unlock Oriel",
   "unlock.masterPassword": "Master password",
   "unlock.action": "Unlock",
   "unlock.withBiometrics": "Unlock with biometrics",
@@ -41,7 +41,7 @@
   "fill.confirm.action": "Fill anyway",
   "fill.partial": "Some fields could not be filled.",
   "fill.noMatch": "No saved login for this site",
-  "agent.fill.notice": "Filled by agent via PK",
+  "agent.fill.notice": "Filled by agent via Oriel",
   "agent.fill.stop": "Stop agent",
   "agent.fill.exposure": "An agent that can control this page can also read what was filled in.",
   "agent.fill.separateProfile": "Use a separate browser profile for agents.",
@@ -81,7 +81,7 @@
   "error.accountMismatch": "The app and the extension are signed in to different accounts.",
   "error.decryptionFailed": "This item could not be decrypted. It may be damaged or altered.",
   "error.rollbackDetected": "The server sent older data than this device already has. Sync has stopped.",
-  "error.unsupportedVersion": "This data needs a newer version of Password Keeper.",
+  "error.unsupportedVersion": "This data needs a newer version of Oriel.",
   "error.sessionExpired": "Your session has expired. Sign in again.",
   "error.offline": "The server cannot be reached. Check your connection."
 }

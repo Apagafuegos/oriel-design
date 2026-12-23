@@ -14,7 +14,8 @@ it("maps interface text to SF Pro and secrets to JetBrains Mono", async () => {
 it("lets every semantic color follow the system appearance", async () => {
   const { text } = await buildFormat(swiftFormat);
   const declared = text.match(/public let \w+: Color/g) ?? [];
-  const adaptive = text.match(/self\.(\w+) = Color\(pkLight: light\.\1, dark: dark\.\1\)/g) ?? [];
+  const adaptive =
+    text.match(/self\.(\w+) = Color\(orielLight: light\.\1, dark: dark\.\1\)/g) ?? [];
   expect(adaptive).toHaveLength(declared.length);
 });
 

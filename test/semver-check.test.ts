@@ -93,7 +93,7 @@ it("reads every token, icon and copy key of the repository", () => {
 describe("checksums", () => {
   let directory: string;
   beforeEach(() => {
-    directory = mkdtempSync(join(tmpdir(), "pk-design-"));
+    directory = mkdtempSync(join(tmpdir(), "oriel-design-"));
   });
   afterEach(() => rmSync(directory, { recursive: true, force: true }));
 

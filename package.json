@@ -1,8 +1,8 @@
 {
-  "name": "pk-design",
+  "name": "oriel-design",
   "version": "0.0.0",
   "private": true,
-  "description": "Design tokens, icons, shared copy and autofill lexicon for Password Keeper clients",
+  "description": "Design tokens, icons, shared copy and autofill lexicon for Oriel clients",
   "type": "module",
   "packageManager": "pnpm@12.16.1",
   "engines": {

@@ -56,14 +56,14 @@ it.each([
   ["ru", 2, "Импортированы 2 записи"],
   ["ru", 5, "Импортировано 5 записей"],
 ] as const)("selects the plural form in %s for %i", (locale, count, text) => {
-  expect(read(fileOf(locale), "pk_import_items_imported", [count], count)).toBe(text);
+  expect(read(fileOf(locale), "oriel_import_items_imported", [count], count)).toBe(text);
 });
 
 describe("escaping", () => {
   it("escapes for XML, the resource compiler and format strings", () => {
     const xml = renderAndroid([TRICKY]).get("values/strings.xml");
     expect(xml).toContain(
-      `<string name="pk_test_tricky">\\@ 100%% \\"a\\" \\'b\\' \\\\ &lt;c&gt; &amp; \\u00A0%1$s</string>`,
+      `<string name="oriel_test_tricky">\\@ 100%% \\"a\\" \\'b\\' \\\\ &lt;c&gt; &amp; \\u00A0%1$s</string>`,
     );
   });
 
@@ -84,5 +84,5 @@ it("numbers arguments by their position in English", () => {
 it("omits an untranslated key, so that Android falls back to English", () => {
   const { "action.save": _, ...ko } = catalogs.locales.ko ?? {};
   const partial = catalogEntries({ ...catalogs, locales: { ...catalogs.locales, ko } });
-  expect(renderAndroid(partial).get("values-ko/strings.xml")).not.toContain("pk_action_save");
+  expect(renderAndroid(partial).get("values-ko/strings.xml")).not.toContain("oriel_action_save");
 });

@@ -132,7 +132,7 @@
       "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "unlock.title": {
-      "description": "Title of the unlock screen. Password Keeper is the product name",
+      "description": "Title of the unlock screen. Oriel is the product name",
       "tags": ["security"],
       "machine": []
     },
@@ -212,7 +212,7 @@
       "machine": ["es", "de", "fr", "pt", "it", "nl", "pl", "ru", "ja", "zh", "ko", "tr"]
     },
     "agent.fill.notice": {
-      "description": "Notice shown whenever an AI agent filled a form. PK is the product abbreviation. The English text is fixed",
+      "description": "Notice shown whenever an AI agent filled a form. Oriel is the product abbreviation. The English text is fixed",
       "tags": ["security"],
       "machine": []
     },

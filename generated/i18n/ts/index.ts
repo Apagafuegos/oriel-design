@@ -56,7 +56,7 @@ export interface MessageArgs {
   readonly "action.lock": undefined;
   /** Button that fills the saved values into the form. */
   readonly "action.fill": undefined;
-  /** Title of the unlock screen. Password Keeper is the product name. */
+  /** Title of the unlock screen. Oriel is the product name. */
   readonly "unlock.title": undefined;
   /** Field label. The one password that decrypts the vault. */
   readonly "unlock.masterPassword": undefined;
@@ -88,7 +88,7 @@ export interface MessageArgs {
   readonly "fill.partial": undefined;
   /** Empty state of the suggestion menu. */
   readonly "fill.noMatch": undefined;
-  /** Notice shown whenever an AI agent filled a form. PK is the product abbreviation. The English text is fixed. */
+  /** Notice shown whenever an AI agent filled a form. Oriel is the product abbreviation. The English text is fixed. */
   readonly "agent.fill.notice": undefined;
   /** Button in the agent-fill notice. Revokes the agent immediately. */
   readonly "agent.fill.stop": undefined;

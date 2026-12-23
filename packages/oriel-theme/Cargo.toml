@@ -1,0 +1,17 @@
+[package]
+name = "oriel-theme"
+version = "0.0.0"
+edition = "2024"
+rust-version = "1.99.1"
+description = "Oriel design tokens as dependency-free Rust constants"
+repository = "https://github.com/Apagafuegos/oriel-design"
+publish = false
+
+[dependencies]
+
+[lints.rust]
+missing_docs = "deny"
+unsafe_code = "forbid"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }

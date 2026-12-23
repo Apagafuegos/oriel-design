@@ -6,13 +6,13 @@ itFollowsTheReferencePattern(kotlinFormat);
 
 it("puts the alpha channel first, as Compose reads it", async () => {
   const { text } = await buildFormat(kotlinFormat);
-  expect(text).toContain("focusGlow = Color(0x6616A34A),");
+  expect(text).toContain("focusGlow = Color(0x666FA3BD),");
 });
 
 it("uses Dp for lengths, scalable sp for text and em for line height", async () => {
   const { text } = await buildFormat(kotlinFormat);
-  expect(text).toContain("public val md: Dp = 6.dp\n");
-  expect(text).toContain("fontSize = 14.sp,");
+  expect(text).toContain("public val md: Dp = 8.dp\n");
+  expect(text).toContain("fontSize = 15.sp,");
   expect(text).toContain("lineHeight = 1.5.em,");
 });
 

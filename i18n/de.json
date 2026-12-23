@@ -25,7 +25,7 @@
   "action.conceal": "Verbergen",
   "action.lock": "Jetzt sperren",
   "action.fill": "Ausfüllen",
-  "unlock.title": "Password Keeper entsperren",
+  "unlock.title": "Oriel entsperren",
   "unlock.masterPassword": "Master-Passwort",
   "unlock.action": "Entsperren",
   "unlock.withBiometrics": "Biometrisch entsperren",
@@ -41,7 +41,7 @@
   "fill.confirm.action": "Trotzdem ausfüllen",
   "fill.partial": "Einige Felder konnten nicht ausgefüllt werden.",
   "fill.noMatch": "Keine Zugangsdaten für diese Website gespeichert",
-  "agent.fill.notice": "Von einem Agenten über PK ausgefüllt",
+  "agent.fill.notice": "Von einem Agenten über Oriel ausgefüllt",
   "agent.fill.stop": "Agent stoppen",
   "agent.fill.exposure": "Ein Agent, der diese Seite steuern kann, kann auch lesen, was ausgefüllt wurde.",
   "agent.fill.separateProfile": "Verwenden Sie für Agenten ein separates Browserprofil.",
@@ -81,7 +81,7 @@
   "error.accountMismatch": "App und Erweiterung sind bei unterschiedlichen Konten angemeldet.",
   "error.decryptionFailed": "Dieser Eintrag konnte nicht entschlüsselt werden. Er ist möglicherweise beschädigt oder verändert.",
   "error.rollbackDetected": "Der Server hat ältere Daten gesendet, als auf diesem Gerät bereits vorhanden sind. Die Synchronisierung wurde angehalten.",
-  "error.unsupportedVersion": "Diese Daten erfordern eine neuere Version von Password Keeper.",
+  "error.unsupportedVersion": "Diese Daten erfordern eine neuere Version von Oriel.",
   "error.sessionExpired": "Ihre Sitzung ist abgelaufen. Melden Sie sich erneut an.",
   "error.offline": "Der Server ist nicht erreichbar. Prüfen Sie Ihre Verbindung."
 }

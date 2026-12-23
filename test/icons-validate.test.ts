@@ -39,7 +39,7 @@ describe("SVG safety", () => {
     ["a fixed color", svg('<path d="M4 4" fill="#ff0000"/>'), "does not inherit the text color"],
     ["an entity declaration", `<!DOCTYPE svg [<!ENTITY a "b">]>${svg(PATH)}`, "document type"],
     ["a processing instruction", `<?xml-stylesheet href="a.css"?>${svg(PATH)}`, "processing"],
-    ["text", svg(`${PATH}<text>PK</text>`), "<text>"],
+    ["text", svg(`${PATH}<text>Oriel</text>`), "<text>"],
     ["another viewport", svg(PATH).replace("0 0 24 24", "0 0 512 512"), 'value for "viewBox"'],
     ["an empty drawing", svg(""), "draws nothing"],
     ["another namespace", svg(PATH).replace("2000/svg", "1999/xhtml"), "namespace"],
@@ -55,7 +55,7 @@ describe("registry", () => {
     expect(checkRegistry(registry)).toEqual([]);
   });
 
-  it("covers the pk-domain item types", () => {
+  it("covers the oriel-domain item types", () => {
     expect(registry.itemTypes).toEqual([
       ...["login", "passkey", "apiKey", "paymentCard", "identity", "secureNote", "sshKey"],
       ...["customField", "attachment", "folder", "collection", "send"],
@@ -115,7 +115,7 @@ describe("SF Symbols", () => {
   ])("marks availability on iOS 17 and macOS 14 for %o", (patch, available) => {
     expect(render(patch).symbols["item.login"]).toMatchObject({
       available,
-      fallback: "pk-item-login",
+      fallback: "oriel-item-login",
     });
   });
 });

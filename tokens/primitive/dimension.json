@@ -64,22 +64,22 @@
     },
     "sm": {
       "$type": "dimension",
-      "$value": "4px",
+      "$value": "5px",
       "$description": "Badges and checkboxes."
     },
     "md": {
       "$type": "dimension",
-      "$value": "6px",
+      "$value": "8px",
       "$description": "Buttons and inputs."
     },
     "lg": {
       "$type": "dimension",
-      "$value": "8px",
+      "$value": "10px",
       "$description": "Cards and menus."
     },
     "xl": {
       "$type": "dimension",
-      "$value": "12px",
+      "$value": "14px",
       "$description": "Dialogs and sheets."
     },
     "full": {

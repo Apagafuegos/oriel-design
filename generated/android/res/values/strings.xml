@@ -2,188 +2,188 @@
 <!-- Do not edit. Generated from i18n/ by `pnpm i18n:build`. -->
 <resources>
     <!-- Item type: user name and password for a site or app -->
-    <string name="pk_item_type_login">Login</string>
+    <string name="oriel_item_type_login">Login</string>
     <!-- Item type: FIDO2 passkey. Use the term your platform vendor uses -->
-    <string name="pk_item_type_passkey">Passkey</string>
+    <string name="oriel_item_type_passkey">Passkey</string>
     <!-- Item type: key and secret for a programming interface -->
-    <string name="pk_item_type_api_key">API key</string>
+    <string name="oriel_item_type_api_key">API key</string>
     <!-- Item type: credit or debit card -->
-    <string name="pk_item_type_payment_card">Payment card</string>
+    <string name="oriel_item_type_payment_card">Payment card</string>
     <!-- Item type: name, address and contact details of a person -->
-    <string name="pk_item_type_identity">Identity</string>
+    <string name="oriel_item_type_identity">Identity</string>
     <!-- Item type: encrypted free text -->
-    <string name="pk_item_type_secure_note">Secure note</string>
+    <string name="oriel_item_type_secure_note">Secure note</string>
     <!-- Item type: key pair for SSH -->
-    <string name="pk_item_type_ssh_key">SSH key</string>
+    <string name="oriel_item_type_ssh_key">SSH key</string>
     <!-- A field the user added to an item -->
-    <string name="pk_item_type_custom_field">Custom field</string>
+    <string name="oriel_item_type_custom_field">Custom field</string>
     <!-- Encrypted file attached to an item -->
-    <string name="pk_item_type_attachment">Attachment</string>
+    <string name="oriel_item_type_attachment">Attachment</string>
     <!-- Personal folder that groups items -->
-    <string name="pk_item_type_folder">Folder</string>
+    <string name="oriel_item_type_folder">Folder</string>
     <!-- Group of items shared in an organization -->
-    <string name="pk_item_type_collection">Collection</string>
+    <string name="oriel_item_type_collection">Collection</string>
     <!-- Product name for an ephemeral encrypted share. Keep it untranslated -->
-    <string name="pk_item_type_send">Send</string>
+    <string name="oriel_item_type_send">Send</string>
     <!-- State label and tooltip -->
-    <string name="pk_vault_locked">Vault locked</string>
+    <string name="oriel_vault_locked">Vault locked</string>
     <!-- State label and tooltip -->
-    <string name="pk_vault_unlocked">Vault unlocked</string>
+    <string name="oriel_vault_unlocked">Vault unlocked</string>
     <!-- Banner while the server cannot be reached -->
-    <string name="pk_vault_offline">Offline. Showing the last synced data.</string>
+    <string name="oriel_vault_offline">Offline. Showing the last synced data.</string>
     <!-- State label during a sync -->
-    <string name="pk_vault_syncing">Syncing…</string>
+    <string name="oriel_vault_syncing">Syncing…</string>
     <!-- Name of the copy kept when two devices changed the same item. {itemName} is the name of the item -->
-    <string name="pk_vault_conflict_copy">%1$s (conflict copy)</string>
+    <string name="oriel_vault_conflict_copy">%1$s (conflict copy)</string>
     <!-- Button -->
-    <string name="pk_action_save">Save</string>
+    <string name="oriel_action_save">Save</string>
     <!-- Button that replaces the stored value of an existing item -->
-    <string name="pk_action_update">Update</string>
+    <string name="oriel_action_update">Update</string>
     <!-- Button that closes a dialog without doing anything -->
-    <string name="pk_action_cancel">Cancel</string>
+    <string name="oriel_action_cancel">Cancel</string>
     <!-- Button that proceeds after a warning -->
-    <string name="pk_action_continue">Continue</string>
+    <string name="oriel_action_continue">Continue</string>
     <!-- Button that copies a value to the clipboard -->
-    <string name="pk_action_copy">Copy</string>
+    <string name="oriel_action_copy">Copy</string>
     <!-- Button that reveals a concealed password or secret -->
-    <string name="pk_action_reveal">Show</string>
+    <string name="oriel_action_reveal">Show</string>
     <!-- Button that conceals a revealed password or secret -->
-    <string name="pk_action_conceal">Hide</string>
+    <string name="oriel_action_conceal">Hide</string>
     <!-- Button that locks the vault immediately -->
-    <string name="pk_action_lock">Lock now</string>
+    <string name="oriel_action_lock">Lock now</string>
     <!-- Button that fills the saved values into the form -->
-    <string name="pk_action_fill">Fill</string>
-    <!-- Title of the unlock screen. Password Keeper is the product name -->
-    <string name="pk_unlock_title">Unlock Password Keeper</string>
+    <string name="oriel_action_fill">Fill</string>
+    <!-- Title of the unlock screen. Oriel is the product name -->
+    <string name="oriel_unlock_title">Unlock Oriel</string>
     <!-- Field label. The one password that decrypts the vault -->
-    <string name="pk_unlock_master_password">Master password</string>
+    <string name="oriel_unlock_master_password">Master password</string>
     <!-- Button that unlocks the vault -->
-    <string name="pk_unlock_action">Unlock</string>
+    <string name="oriel_unlock_action">Unlock</string>
     <!-- Button that starts the fingerprint or face prompt of the operating system -->
-    <string name="pk_unlock_with_biometrics">Unlock with biometrics</string>
+    <string name="oriel_unlock_with_biometrics">Unlock with biometrics</string>
     <!-- Error after a failed unlock -->
-    <string name="pk_unlock_wrong_password">Wrong master password. Try again.</string>
+    <string name="oriel_unlock_wrong_password">Wrong master password. Try again.</string>
     <!-- Shown after too many failed biometric attempts -->
-    <string name="pk_unlock_biometrics_failed">Biometric unlock failed. Enter your master password.</string>
+    <string name="oriel_unlock_biometrics_failed">Biometric unlock failed. Enter your master password.</string>
     <!-- Delay after repeated wrong master passwords -->
-    <plurals name="pk_unlock_retry_in">
+    <plurals name="oriel_unlock_retry_in">
         <item quantity="one">Too many attempts. Try again in %1$d second.</item>
         <item quantity="other">Too many attempts. Try again in %1$d seconds.</item>
     </plurals>
     <!-- Shown when the master password is created or changed -->
-    <string name="pk_unlock_no_recovery">Nobody can recover your master password. Keep it safe.</string>
+    <string name="oriel_unlock_no_recovery">Nobody can recover your master password. Keep it safe.</string>
     <!-- Title of the extra verification for a protected item -->
-    <string name="pk_reprompt_title">Confirm it’s you</string>
+    <string name="oriel_reprompt_title">Confirm it’s you</string>
     <!-- Text of the extra verification. {itemName} is the name of the item -->
-    <string name="pk_reprompt_message">%1$s is protected. Enter your master password or use biometrics to continue.</string>
+    <string name="oriel_reprompt_message">%1$s is protected. Enter your master password or use biometrics to continue.</string>
     <!-- Confirmation before filling a form embedded from another site. {frameHost} receives the data, {topHost} is in the address bar -->
-    <string name="pk_fill_confirm_cross_origin">This form belongs to %1$s, but you are on %2$s. Fill it only if you trust %1$s.</string>
+    <string name="oriel_fill_confirm_cross_origin">This form belongs to %1$s, but you are on %2$s. Fill it only if you trust %1$s.</string>
     <!-- Warning before filling on an HTTP page. {host} is the site -->
-    <string name="pk_fill_warn_insecure">The connection to %1$s is not secure. Others on the network can read what you send.</string>
+    <string name="oriel_fill_warn_insecure">The connection to %1$s is not secure. Others on the network can read what you send.</string>
     <!-- Warning when the site does not match the saved login -->
-    <string name="pk_fill_warn_origin_mismatch">This login was saved for %1$s, not for %2$s. This could be a phishing site.</string>
+    <string name="oriel_fill_warn_origin_mismatch">This login was saved for %1$s, not for %2$s. This could be a phishing site.</string>
     <!-- Button that fills despite a warning. Must read as the risky choice -->
-    <string name="pk_fill_confirm_action">Fill anyway</string>
+    <string name="oriel_fill_confirm_action">Fill anyway</string>
     <!-- Notice after an incomplete fill -->
-    <string name="pk_fill_partial">Some fields could not be filled.</string>
+    <string name="oriel_fill_partial">Some fields could not be filled.</string>
     <!-- Empty state of the suggestion menu -->
-    <string name="pk_fill_no_match">No saved login for this site</string>
-    <!-- Notice shown whenever an AI agent filled a form. PK is the product abbreviation. The English text is fixed -->
-    <string name="pk_agent_fill_notice">Filled by agent via PK</string>
+    <string name="oriel_fill_no_match">No saved login for this site</string>
+    <!-- Notice shown whenever an AI agent filled a form. Oriel is the product abbreviation. The English text is fixed -->
+    <string name="oriel_agent_fill_notice">Filled by agent via Oriel</string>
     <!-- Button in the agent-fill notice. Revokes the agent immediately -->
-    <string name="pk_agent_fill_stop">Stop agent</string>
+    <string name="oriel_agent_fill_stop">Stop agent</string>
     <!-- States the limit of blind fill: the value is visible to scripts in the page -->
-    <string name="pk_agent_fill_exposure">An agent that can control this page can also read what was filled in.</string>
+    <string name="oriel_agent_fill_exposure">An agent that can control this page can also read what was filled in.</string>
     <!-- Recommendation shown when agent fill is turned on -->
-    <string name="pk_agent_fill_separate_profile">Use a separate browser profile for agents.</string>
+    <string name="oriel_agent_fill_separate_profile">Use a separate browser profile for agents.</string>
     <!-- Title of the approval request. {agentName} is the name of the enrolled agent -->
-    <string name="pk_agent_request_title">%1$s wants to use a secret</string>
+    <string name="oriel_agent_request_title">%1$s wants to use a secret</string>
     <!-- Approval question. {itemName} is the vault item, {host} the target site -->
-    <string name="pk_agent_request_message">Allow %1$s to use %2$s on %3$s?</string>
+    <string name="oriel_agent_request_message">Allow %1$s to use %2$s on %3$s?</string>
     <!-- Button that approves exactly one use -->
-    <string name="pk_agent_request_allow_once">Allow once</string>
+    <string name="oriel_agent_request_allow_once">Allow once</string>
     <!-- Default button that refuses the request -->
-    <string name="pk_agent_request_deny">Deny</string>
+    <string name="oriel_agent_request_deny">Deny</string>
     <!-- Confirmation after an agent was revoked -->
-    <string name="pk_agent_stopped">Agent stopped. It can no longer use your secrets.</string>
+    <string name="oriel_agent_stopped">Agent stopped. It can no longer use your secrets.</string>
     <!-- Prompt when a site registers a passkey. {rpId} is the site the passkey belongs to -->
-    <string name="pk_passkey_create_title">Save a passkey for %1$s?</string>
+    <string name="oriel_passkey_create_title">Save a passkey for %1$s?</string>
     <!-- Prompt when a site asks for a passkey -->
-    <string name="pk_passkey_use_title">Sign in to %1$s with a passkey?</string>
+    <string name="oriel_passkey_use_title">Sign in to %1$s with a passkey?</string>
     <!-- Shown when the request comes from an embedded page of another site -->
-    <string name="pk_passkey_cross_origin">%1$s, embedded in %2$s, is asking for a passkey.</string>
+    <string name="oriel_passkey_cross_origin">%1$s, embedded in %2$s, is asking for a passkey.</string>
     <!-- Button that hands over to the passkey dialog of the browser or system -->
-    <string name="pk_passkey_other_device">Use another device or security key</string>
+    <string name="oriel_passkey_other_device">Use another device or security key</string>
     <!-- Shown when a site demands user verification -->
-    <string name="pk_passkey_verify">%1$s requires you to verify that it’s you.</string>
+    <string name="oriel_passkey_verify">%1$s requires you to verify that it’s you.</string>
     <!-- Warning before an unencrypted export -->
-    <string name="pk_export_warn_unencrypted">This file will not be encrypted. Anyone who gets it can read all your passwords.</string>
+    <string name="oriel_export_warn_unencrypted">This file will not be encrypted. Anyone who gets it can read all your passwords.</string>
     <!-- Warning before a password-protected export -->
-    <string name="pk_export_warn_password">Without the file password, this export cannot be opened again.</string>
+    <string name="oriel_export_warn_password">Without the file password, this export cannot be opened again.</string>
     <!-- Button that writes the unencrypted file. Must read as the risky choice -->
-    <string name="pk_export_confirm">Export without encryption</string>
+    <string name="oriel_export_confirm">Export without encryption</string>
     <!-- Shown after an import from an unencrypted file -->
-    <string name="pk_import_delete_file">The import file contains your passwords in readable form. Delete it now.</string>
+    <string name="oriel_import_delete_file">The import file contains your passwords in readable form. Delete it now.</string>
     <!-- Result of an import -->
-    <plurals name="pk_import_items_imported">
+    <plurals name="oriel_import_items_imported">
         <item quantity="one">%1$d item imported</item>
         <item quantity="other">%1$d items imported</item>
     </plurals>
     <!-- Result of an import: entries that could not be read -->
-    <plurals name="pk_import_items_skipped">
+    <plurals name="oriel_import_items_skipped">
         <item quantity="one">%1$d item skipped</item>
         <item quantity="other">%1$d items skipped</item>
     </plurals>
     <!-- Notice after copying. {label} is the translated name of the field, such as Password -->
-    <string name="pk_clipboard_copied">%1$s copied</string>
+    <string name="oriel_clipboard_copied">%1$s copied</string>
     <!-- Notice after copying a secret -->
-    <plurals name="pk_clipboard_clears_in">
+    <plurals name="oriel_clipboard_clears_in">
         <item quantity="one">The clipboard will be cleared in %1$d second.</item>
         <item quantity="other">The clipboard will be cleared in %1$d seconds.</item>
     </plurals>
     <!-- Notice after the secret was removed from the clipboard -->
-    <string name="pk_clipboard_cleared">Clipboard cleared</string>
+    <string name="oriel_clipboard_cleared">Clipboard cleared</string>
     <!-- Warning when the secret could not be removed -->
-    <string name="pk_clipboard_not_cleared">The clipboard could not be cleared. It may still contain a secret.</string>
+    <string name="oriel_clipboard_not_cleared">The clipboard could not be cleared. It may still contain a secret.</string>
     <!-- Explains automatic clearing without permission to read the clipboard -->
-    <string name="pk_clipboard_may_overwrite">Clearing the clipboard can also remove something you copied later.</string>
+    <string name="oriel_clipboard_may_overwrite">Clearing the clipboard can also remove something you copied later.</string>
     <!-- Prompt after signing in with a login that is not stored -->
-    <string name="pk_save_new">Save this login?</string>
+    <string name="oriel_save_new">Save this login?</string>
     <!-- Prompt after signing in with a changed password -->
-    <string name="pk_save_update">Update the saved password?</string>
+    <string name="oriel_save_update">Update the saved password?</string>
     <!-- Button that turns off save prompts for the current site -->
-    <string name="pk_save_never">Never for this site</string>
+    <string name="oriel_save_never">Never for this site</string>
     <!-- Label of a time-based one-time code -->
-    <string name="pk_totp_code">One-time code</string>
+    <string name="oriel_totp_code">One-time code</string>
     <!-- Remaining validity of a one-time code, also read by screen readers -->
-    <plurals name="pk_totp_expires_in">
+    <plurals name="oriel_totp_expires_in">
         <item quantity="one">Expires in %1$d second</item>
         <item quantity="other">Expires in %1$d seconds</item>
     </plurals>
     <!-- Error VaultLocked: the operation needs an unlocked vault -->
-    <string name="pk_error_vault_locked">Unlock your vault to continue.</string>
+    <string name="oriel_error_vault_locked">Unlock your vault to continue.</string>
     <!-- Error UserDenied: the user refused, or did not answer in time -->
-    <string name="pk_error_user_denied">The request was denied.</string>
+    <string name="oriel_error_user_denied">The request was denied.</string>
     <!-- Error InvalidRpId: the passkey belongs to another site -->
-    <string name="pk_error_invalid_rp_id">This site is not allowed to use this passkey.</string>
+    <string name="oriel_error_invalid_rp_id">This site is not allowed to use this passkey.</string>
     <!-- Error OriginMismatch -->
-    <string name="pk_error_origin_mismatch">The site does not match this item. Nothing was filled.</string>
+    <string name="oriel_error_origin_mismatch">The site does not match this item. Nothing was filled.</string>
     <!-- Error DomainNotAllowed: the target is outside the grant -->
-    <string name="pk_error_domain_not_allowed">The agent is not allowed to use this secret on this site.</string>
+    <string name="oriel_error_domain_not_allowed">The agent is not allowed to use this secret on this site.</string>
     <!-- Error GrantExpired -->
-    <string name="pk_error_grant_expired">The agent’s permission has expired.</string>
+    <string name="oriel_error_grant_expired">The agent’s permission has expired.</string>
     <!-- Error PrincipalRevoked -->
-    <string name="pk_error_principal_revoked">This agent’s access has been revoked.</string>
+    <string name="oriel_error_principal_revoked">This agent’s access has been revoked.</string>
     <!-- Error when desktop and extension use different accounts -->
-    <string name="pk_error_account_mismatch">The app and the extension are signed in to different accounts.</string>
+    <string name="oriel_error_account_mismatch">The app and the extension are signed in to different accounts.</string>
     <!-- Error when an encrypted item fails its integrity check -->
-    <string name="pk_error_decryption_failed">This item could not be decrypted. It may be damaged or altered.</string>
+    <string name="oriel_error_decryption_failed">This item could not be decrypted. It may be damaged or altered.</string>
     <!-- Error RollbackDetected: possible replay of old data by the server -->
-    <string name="pk_error_rollback_detected">The server sent older data than this device already has. Sync has stopped.</string>
+    <string name="oriel_error_rollback_detected">The server sent older data than this device already has. Sync has stopped.</string>
     <!-- Error UnsupportedEnvelopeVersion -->
-    <string name="pk_error_unsupported_version">This data needs a newer version of Password Keeper.</string>
+    <string name="oriel_error_unsupported_version">This data needs a newer version of Oriel.</string>
     <!-- Error when the server no longer accepts the session -->
-    <string name="pk_error_session_expired">Your session has expired. Sign in again.</string>
+    <string name="oriel_error_session_expired">Your session has expired. Sign in again.</string>
     <!-- Error for a failed network request -->
-    <string name="pk_error_offline">The server cannot be reached. Check your connection.</string>
+    <string name="oriel_error_offline">The server cannot be reached. Check your connection.</string>
 </resources>

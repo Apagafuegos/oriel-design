@@ -1,6 +1,6 @@
 import {
   type Mode,
-  type PkExtension,
+  type OrielExtension,
   type Platform,
   primitiveTokens,
   resolveValue,
@@ -62,7 +62,7 @@ export interface ResolvedToken {
   readonly type: string;
   readonly value: unknown;
   readonly description: string;
-  readonly extension: PkExtension;
+  readonly extension: OrielExtension;
 }
 
 export const SCOPE_OF_MODE: Record<Mode, ColorScope> = {

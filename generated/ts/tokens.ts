@@ -21,10 +21,12 @@ export interface SemanticColors {
   readonly surface: {
     /** Window and page background. */
     readonly base: HexColor;
-    /** Cards, dialogs, popovers and sidebars. */
+    /** Cards, dialogs, popovers and fields. */
     readonly raised: HexColor;
-    /** Hovered or selected rows, input wells and badges. */
+    /** Hovered rows, input wells and badges. */
     readonly subtle: HexColor;
+    /** The current row or choice. */
+    readonly selected: HexColor;
   };
   readonly text: {
     /** Primary text and icons. */
@@ -69,8 +71,22 @@ export interface SemanticColors {
     readonly glow: HexColor;
   };
   readonly brand: {
-    /** Logo and large decorative fills. Never a background for body text. */
+    /** Ground of the app icon. The same in every mode. */
     readonly anchor: HexColor;
+    /** The two side panes of the logo on its ground. */
+    readonly pane: HexColor;
+    /** The middle pane of the logo on its ground. */
+    readonly light: HexColor;
+  };
+  readonly rail: {
+    /** The navigation rail. */
+    readonly base: HexColor;
+    /** The current place in the rail. */
+    readonly active: HexColor;
+    /** Icon of the current place in the rail. */
+    readonly fg: HexColor;
+    /** Icons of the other places in the rail. */
+    readonly muted: HexColor;
   };
 }
 
@@ -83,119 +99,146 @@ export interface ColorModes {
 export const color: ColorModes = {
   light: {
     surface: {
-      base: "#ffffff",
-      raised: "#fafafa",
-      subtle: "#f4f4f5",
+      base: "#f4f7f9",
+      raised: "#ffffff",
+      subtle: "#e6edf1",
+      selected: "#d3e4ed",
     },
     text: {
-      default: "#09090b",
-      muted: "#52525b",
-      brand: "#15803d",
+      default: "#0d2230",
+      muted: "#435865",
+      brand: "#1e4258",
     },
     action: {
       primary: {
-        bg: "#15803d",
+        bg: "#1e4258",
         fg: "#ffffff",
-        hover: "#166534",
-        pressed: "#14532d",
+        hover: "#163446",
+        pressed: "#0f2634",
       },
     },
     border: {
-      control: "#71717a",
-      divider: "#e4e4e7",
+      control: "#5f7685",
+      divider: "#d0dbe2",
     },
     status: {
       danger: {
-        fg: "#b91c1c",
+        fg: "#a8261c",
       },
       warning: {
-        fg: "#b45309",
+        fg: "#844400",
       },
     },
     focus: {
-      indicator: "#15803d",
-      glow: "#16a34a66",
+      indicator: "#1e4258",
+      glow: "#6fa3bd66",
     },
     brand: {
-      anchor: "#16a34a",
+      anchor: "#1e4258",
+      pane: "#8fbdd3",
+      light: "#ffffff",
+    },
+    rail: {
+      base: "#1e4258",
+      active: "#356079",
+      fg: "#ffffff",
+      muted: "#c4dfec",
     },
   },
   dark: {
     surface: {
-      base: "#09090b",
-      raised: "#18181b",
-      subtle: "#27272a",
+      base: "#16232c",
+      raised: "#1c2d38",
+      subtle: "#223642",
+      selected: "#2b4757",
     },
     text: {
-      default: "#fafafa",
-      muted: "#a1a1aa",
-      brand: "#22c55e",
+      default: "#f4f7f9",
+      muted: "#a6bbc7",
+      brand: "#a9d0e3",
     },
     action: {
       primary: {
-        bg: "#22c55e",
-        fg: "#052e16",
-        hover: "#4ade80",
-        pressed: "#16a34a",
+        bg: "#a9d0e3",
+        fg: "#0d2230",
+        hover: "#c4dfec",
+        pressed: "#8fbdd3",
       },
     },
     border: {
-      control: "#71717a",
-      divider: "#3f3f46",
+      control: "#839ba9",
+      divider: "#35505f",
     },
     status: {
       danger: {
-        fg: "#f87171",
+        fg: "#ff9f96",
       },
       warning: {
-        fg: "#fbbf24",
+        fg: "#f2b661",
       },
     },
     focus: {
-      indicator: "#22c55e",
-      glow: "#16a34a66",
+      indicator: "#a9d0e3",
+      glow: "#6fa3bd66",
     },
     brand: {
-      anchor: "#16a34a",
+      anchor: "#1e4258",
+      pane: "#8fbdd3",
+      light: "#ffffff",
+    },
+    rail: {
+      base: "#0e1920",
+      active: "#1e4258",
+      fg: "#ffffff",
+      muted: "#b9cad4",
     },
   },
   highContrast: {
     surface: {
       base: "#000000",
-      raised: "#09090b",
-      subtle: "#18181b",
+      raised: "#070d11",
+      subtle: "#0e1920",
+      selected: "#0f2634",
     },
     text: {
       default: "#ffffff",
-      muted: "#d4d4d8",
-      brand: "#4ade80",
+      muted: "#d0dbe2",
+      brand: "#c4dfec",
     },
     action: {
       primary: {
-        bg: "#4ade80",
+        bg: "#c4dfec",
         fg: "#000000",
-        hover: "#86efac",
-        pressed: "#22c55e",
+        hover: "#eaf5fa",
+        pressed: "#a9d0e3",
       },
     },
     border: {
-      control: "#d4d4d8",
-      divider: "#71717a",
+      control: "#b9cad4",
+      divider: "#839ba9",
     },
     status: {
       danger: {
-        fg: "#fca5a5",
+        fg: "#ffb8b1",
       },
       warning: {
-        fg: "#fcd34d",
+        fg: "#ffcf8a",
       },
     },
     focus: {
-      indicator: "#86efac",
-      glow: "#16a34a66",
+      indicator: "#eaf5fa",
+      glow: "#6fa3bd66",
     },
     brand: {
-      anchor: "#16a34a",
+      anchor: "#1e4258",
+      pane: "#8fbdd3",
+      light: "#ffffff",
+    },
+    rail: {
+      base: "#000000",
+      active: "#1e4258",
+      fg: "#ffffff",
+      muted: "#d0dbe2",
     },
   },
 };
@@ -271,10 +314,10 @@ export const space = {
 
 export const radius = {
   none: "0px",
-  sm: "4px",
-  md: "6px",
-  lg: "8px",
-  xl: "12px",
+  sm: "5px",
+  md: "8px",
+  lg: "10px",
+  xl: "14px",
   full: "9999px",
 } as const;
 
@@ -291,10 +334,10 @@ export const target = {
 } as const;
 
 export const elevation = {
-  none: "0px 0px 0px 0px #00000033",
-  low: "0px 1px 2px 0px #00000033",
-  medium: "0px 4px 12px 0px #00000033",
-  high: "0px 12px 32px 0px #0000004d",
+  none: "0px 0px 0px 0px #07151d33",
+  low: "0px 1px 2px 0px #07151d33",
+  medium: "0px 4px 12px 0px #07151d33",
+  high: "0px 12px 32px 0px #07151d4d",
 } as const;
 
 export const layer = {
@@ -310,56 +353,56 @@ export const layer = {
 
 export const typography = {
   caption: {
-    fontFamily: "\"Inter\", system-ui, sans-serif",
-    fontSize: "12px",
+    fontFamily: "\"Albert Sans\", system-ui, sans-serif",
+    fontSize: "13px",
     fontWeight: 400,
     lineHeight: 1.35,
     letterSpacing: "0px",
     fontFeatureSettings: "normal",
   },
   label: {
-    fontFamily: "\"Inter\", system-ui, sans-serif",
-    fontSize: "13px",
+    fontFamily: "\"Albert Sans\", system-ui, sans-serif",
+    fontSize: "14px",
     fontWeight: 500,
     lineHeight: 1.35,
     letterSpacing: "0px",
     fontFeatureSettings: "normal",
   },
   body: {
-    fontFamily: "\"Inter\", system-ui, sans-serif",
-    fontSize: "14px",
+    fontFamily: "\"Albert Sans\", system-ui, sans-serif",
+    fontSize: "15px",
     fontWeight: 400,
     lineHeight: 1.5,
     letterSpacing: "0px",
     fontFeatureSettings: "normal",
   },
   bodyStrong: {
-    fontFamily: "\"Inter\", system-ui, sans-serif",
-    fontSize: "14px",
+    fontFamily: "\"Albert Sans\", system-ui, sans-serif",
+    fontSize: "15px",
     fontWeight: 600,
     lineHeight: 1.5,
     letterSpacing: "0px",
     fontFeatureSettings: "normal",
   },
   title: {
-    fontFamily: "\"Inter\", system-ui, sans-serif",
-    fontSize: "16px",
+    fontFamily: "\"Albert Sans\", system-ui, sans-serif",
+    fontSize: "18px",
     fontWeight: 600,
     lineHeight: 1.35,
     letterSpacing: "0px",
     fontFeatureSettings: "normal",
   },
   heading: {
-    fontFamily: "\"Inter\", system-ui, sans-serif",
-    fontSize: "20px",
+    fontFamily: "\"Albert Sans\", system-ui, sans-serif",
+    fontSize: "22px",
     fontWeight: 600,
     lineHeight: 1.35,
     letterSpacing: "0px",
     fontFeatureSettings: "normal",
   },
   display: {
-    fontFamily: "\"Inter\", system-ui, sans-serif",
-    fontSize: "28px",
+    fontFamily: "\"Albert Sans\", system-ui, sans-serif",
+    fontSize: "30px",
     fontWeight: 700,
     lineHeight: 1.2,
     letterSpacing: "0px",
@@ -367,7 +410,7 @@ export const typography = {
   },
   secret: {
     fontFamily: "\"JetBrains Mono\", ui-monospace, monospace",
-    fontSize: "14px",
+    fontSize: "15px",
     fontWeight: 400,
     lineHeight: 1.5,
     letterSpacing: "0px",
@@ -375,7 +418,7 @@ export const typography = {
   },
   secretLarge: {
     fontFamily: "\"JetBrains Mono\", ui-monospace, monospace",
-    fontSize: "20px",
+    fontSize: "22px",
     fontWeight: 500,
     lineHeight: 1.5,
     letterSpacing: "1px",

@@ -1,7 +1,7 @@
 # Dependencies and local build outputs
 node_modules/
 /coverage/
-/packages/pk-theme/target/
+/packages/oriel-theme/target/
 .gradle/
 /packages/android/build/
 /packages/apple/.build/

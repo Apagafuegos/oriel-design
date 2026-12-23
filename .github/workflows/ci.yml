@@ -44,9 +44,9 @@ jobs:
         with:
           toolchain: "1.99.1"
           components: rustfmt, clippy
-      - run: cargo fmt --manifest-path packages/pk-theme/Cargo.toml --check
-      - run: cargo clippy --manifest-path packages/pk-theme/Cargo.toml --all-targets --locked -- -D warnings
-      - run: cargo test --manifest-path packages/pk-theme/Cargo.toml --locked
+      - run: cargo fmt --manifest-path packages/oriel-theme/Cargo.toml --check
+      - run: cargo clippy --manifest-path packages/oriel-theme/Cargo.toml --all-targets --locked -- -D warnings
+      - run: cargo test --manifest-path packages/oriel-theme/Cargo.toml --locked
 
   package:
     name: Release dry run
@@ -86,5 +86,5 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - run: swift build --package-path packages/apple
-      - run: xcodebuild build -scheme PkDesign -destination "generic/platform=iOS"
+      - run: xcodebuild build -scheme OrielDesign -destination "generic/platform=iOS"
         working-directory: packages/apple

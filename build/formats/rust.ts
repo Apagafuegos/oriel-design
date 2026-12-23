@@ -43,8 +43,8 @@ const screaming = (path: readonly string[]) => snake(path).toUpperCase();
 
 export const rustFormat: PlatformFormat = {
   platform: "rust",
-  file: "pk_theme.rs",
-  packageCopy: "packages/pk-theme/src/tokens.rs",
+  file: "oriel_theme.rs",
+  packageCopy: "packages/oriel-theme/src/tokens.rs",
   literals: {
     color,
     dimension: px,

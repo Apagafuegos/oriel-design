@@ -20,36 +20,36 @@ it("accepts the committed palette in every mode", () => {
   expect(new Set(measurements.map(({ mode }) => mode)).size).toBe(3);
 });
 
-describe("ratios agreed in design.md", () => {
+describe("ratios agreed in DESIGN.md", () => {
   const { measurements } = checkContrast(loadTokenFiles(), pairs);
   const fg = "color.action.primary.fg";
 
   it.each([
-    ["light", "color.text.default", "color.surface.base", 19.9],
-    ["dark", "color.text.default", "color.surface.base", 19.06],
-    ["light", "color.text.muted", "color.surface.base", 7.73],
-    ["light", "color.text.muted", "color.surface.subtle", 7.03],
-    ["dark", "color.text.muted", "color.surface.base", 7.76],
-    ["dark", "color.text.muted", "color.surface.subtle", 5.81],
-    ["light", fg, "color.action.primary.bg", 5.02],
-    ["dark", fg, "color.action.primary.bg", 6.54],
-    ["light", fg, "color.action.primary.hover", 7.13],
-    ["dark", fg, "color.action.primary.hover", 8.55],
-    ["light", fg, "color.action.primary.pressed", 9.11],
-    ["dark", fg, "color.action.primary.pressed", 4.52],
-    ["light", "color.text.brand", "color.surface.base", 5.02],
-    ["light", "color.text.brand", "color.surface.raised", 4.81],
-    ["light", "color.text.brand", "color.surface.subtle", 4.56],
-    ["dark", "color.text.brand", "color.surface.base", 8.73],
-    ["dark", "color.text.brand", "color.surface.raised", 7.78],
-    ["light", "color.border.control", "color.surface.base", 4.83],
-    ["dark", "color.border.control", "color.surface.raised", 3.67],
-    ["dark", "color.border.control", "color.surface.base", 4.12],
-    ["light", "color.status.danger.fg", "color.surface.base", 6.47],
-    ["dark", "color.status.danger.fg", "color.surface.base", 7.19],
-    ["dark", "color.status.danger.fg", "color.surface.raised", 6.4],
-    ["light", "color.status.warning.fg", "color.surface.base", 5.02],
-    ["dark", "color.status.warning.fg", "color.surface.base", 11.92],
+    ["light", "color.text.default", "color.surface.base", 15.15],
+    ["dark", "color.text.default", "color.surface.base", 14.89],
+    ["light", "color.text.muted", "color.surface.base", 6.92],
+    ["light", "color.text.muted", "color.surface.subtle", 6.29],
+    ["dark", "color.text.muted", "color.surface.base", 8.05],
+    ["dark", "color.text.muted", "color.surface.subtle", 6.3],
+    ["light", fg, "color.action.primary.bg", 10.63],
+    ["dark", fg, "color.action.primary.bg", 9.95],
+    ["light", fg, "color.action.primary.hover", 13.01],
+    ["dark", fg, "color.action.primary.hover", 11.73],
+    ["light", fg, "color.action.primary.pressed", 15.59],
+    ["dark", fg, "color.action.primary.pressed", 8.06],
+    ["light", "color.text.brand", "color.surface.base", 9.88],
+    ["light", "color.text.brand", "color.surface.raised", 10.63],
+    ["light", "color.text.brand", "color.surface.subtle", 8.98],
+    ["dark", "color.text.brand", "color.surface.base", 9.78],
+    ["dark", "color.text.brand", "color.surface.raised", 8.65],
+    ["light", "color.border.control", "color.surface.base", 4.42],
+    ["dark", "color.border.control", "color.surface.raised", 4.88],
+    ["dark", "color.border.control", "color.surface.base", 5.51],
+    ["light", "color.status.danger.fg", "color.surface.base", 6.6],
+    ["dark", "color.status.danger.fg", "color.surface.base", 8.13],
+    ["dark", "color.status.danger.fg", "color.surface.raised", 7.19],
+    ["light", "color.status.warning.fg", "color.surface.base", 6.95],
+    ["dark", "color.status.warning.fg", "color.surface.base", 8.88],
   ])("%s %s on %s", (mode, foreground, background, expected) => {
     const found = measurements.find(
       (m) => m.mode === mode && m.foreground === foreground && m.background === background,
@@ -61,10 +61,10 @@ describe("ratios agreed in design.md", () => {
 it("rejects body text on the brand anchor with both ratios and the pair", () => {
   const { errors } = checkContrast(
     loadTokenFiles(),
-    withPairs({ "color.surface.base": { role: "text", on: ["color.brand.anchor"] } }),
+    withPairs({ "color.text.default": { role: "text", on: ["color.brand.anchor"] } }),
   );
   expect(errors).toContain(
-    'color.surface.base (#ffffff) on color.brand.anchor (#16a34a) in mode "light": measured 3.2957:1, required 4.5:1',
+    'color.text.default (#0d2230) on color.brand.anchor (#1e4258) in mode "light": measured 1.5330:1, required 4.5:1',
   );
 });
 
@@ -72,20 +72,20 @@ it("compares unrounded ratios", () => {
   // #777777 on white is 4.478:1, which one-decimal rounding would accept as 4.5.
   expect(contrastRatio("#777777", "#ffffff")).toBeCloseTo(4.478, 3);
   const files = copyTokenFiles();
-  patchToken(files, "color", "color.zinc.600", { $value: "#777777" });
+  patchToken(files, "color", "color.slate.700", { $value: "#777777" });
   expect(checkContrast(files, pairs).errors.join()).toContain("measured 4.4781:1, required 4.5:1");
 });
 
 it("holds high-contrast text to 7:1", () => {
   const files = copyTokenFiles();
-  patchToken(files, "high-contrast", "color.text.muted", { $value: "{color.zinc.500}" });
+  patchToken(files, "high-contrast", "color.text.muted", { $value: "{color.slate.500}" });
   expect(checkContrast(files, pairs).errors.join()).toMatch(/high-contrast.*required 7:1/);
 });
 
 it("rejects a foreground without a declared background", () => {
   const files = copyTokenFiles();
   for (const mode of ["light", "dark", "high-contrast"]) {
-    patchToken(files, mode, "color.status.info.fg", { $value: "{color.green.700}" });
+    patchToken(files, mode, "color.status.info.fg", { $value: "{color.steel.700}" });
   }
   expect(checkContrast(files, pairs).errors).toEqual([
     "color.status.info.fg: no declared background pair",
@@ -101,7 +101,7 @@ it("rejects a translucent color in a pair", () => {
     loadTokenFiles(),
     withPairs({ "color.focus.glow": { role: "ui", on: ["color.surface.base"] } }),
   );
-  expect(errors.join()).toContain("color.focus.glow: #16a34a66 is not opaque");
+  expect(errors.join()).toContain("color.focus.glow: #6fa3bd66 is not opaque");
 });
 
 it("rejects names that no longer exist", () => {

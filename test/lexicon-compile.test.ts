@@ -83,7 +83,7 @@ describe("size gate", () => {
   });
 
   it("measures the size after compression", () => {
-    const root = mkdtempSync(join(tmpdir(), "pk-design-"));
+    const root = mkdtempSync(join(tmpdir(), "oriel-design-"));
     try {
       const path = "generated/file.json";
       mkdirSync(dirname(join(root, path)));

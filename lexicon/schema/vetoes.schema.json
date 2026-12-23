@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://pk-design.invalid/lexicon/schema/vetoes.schema.json",
+  "$id": "https://oriel-design.invalid/lexicon/schema/vetoes.schema.json",
   "title": "Veto vocabulary",
   "description": "Words that exclude a field, whatever its positive score. A visibility veto has no words: the client reports it.",
   "type": "object",

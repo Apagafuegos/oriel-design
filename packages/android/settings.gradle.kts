@@ -14,4 +14,4 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "pk-design-android"
+rootProject.name = "oriel-design-android"
