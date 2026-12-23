@@ -14,7 +14,7 @@ permissions:
   contents: read
 
 env:
-  TAG: ${{ inputs.tag || 'v0.1.0' }}
+  TAG: ${{ inputs.tag || 'v0.2.0' }}
   GH_TOKEN: ${{ github.token }}
 
 jobs:
@@ -41,6 +41,8 @@ jobs:
         with:
           toolchain: "1.99.1"
       - run: consumers/fetch.sh "$TAG"
+      # The lock file names the version of the release, which changes with the tag.
+      - run: cargo update --manifest-path consumers/rust/Cargo.toml pk-theme
       - run: cargo run --locked --manifest-path consumers/rust/Cargo.toml
 
   android:
