@@ -122,3 +122,7 @@ before 1.0. `pnpm release:check v1.2.3` compares the tree with the previous tag,
 
 After a release, run the Consumers workflow with its tag. It checks the published files against
 `SHA256SUMS` and builds one sample per language from them.
+
+## License
+
+[MIT](LICENSE). Parts by others keep their own licenses.
