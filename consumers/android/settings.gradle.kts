@@ -10,12 +10,12 @@ dependencyResolutionManagement {
     repositoriesMode = RepositoriesMode.FAIL_ON_PROJECT_REPOS
     repositories {
         exclusiveContent {
-            forRepository { maven(uri("../release/pk-design-android")) }
-            filter { includeGroup("com.pk") }
+            forRepository { maven(uri("../release/oriel-design-android")) }
+            filter { includeGroup("com.oriel") }
         }
         google()
         mavenCentral()
     }
 }
 
-rootProject.name = "pk-design-consumer"
+rootProject.name = "oriel-design-consumer"

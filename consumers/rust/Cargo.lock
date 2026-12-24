@@ -3,12 +3,12 @@
 version = 4
 
 [[package]]
-name = "pk-design-consumer"
+name = "oriel-design-consumer"
 version = "0.0.0"
 dependencies = [
- "pk-theme",
+ "oriel-theme",
 ]
 
 [[package]]
-name = "pk-theme"
-version = "0.2.0"
+name = "oriel-theme"
+version = "1.0.0"

@@ -13,9 +13,9 @@ gh release download "$tag" --dir release
 cd release
 shasum -a 256 --check --strict SHA256SUMS
 
-tar xzf "pk-theme-$version.crate"
-tar xzf "pk-design-android-$version.tar.gz"
-tar xzf "PkDesign-$version.tar.gz"
-mv "pk-theme-$version" pk-theme
-mv "pk-design-android-$version" pk-design-android
-mv "PkDesign-$version" PkDesign
+tar xzf "oriel-theme-$version.crate"
+tar xzf "oriel-design-android-$version.tar.gz"
+tar xzf "OrielDesign-$version.tar.gz"
+mv "oriel-theme-$version" oriel-theme
+mv "oriel-design-android-$version" oriel-design-android
+mv "OrielDesign-$version" OrielDesign

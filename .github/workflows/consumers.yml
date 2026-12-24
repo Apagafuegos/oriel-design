@@ -14,7 +14,7 @@ permissions:
   contents: read
 
 env:
-  TAG: ${{ inputs.tag || 'v0.2.0' }}
+  TAG: ${{ inputs.tag || 'v1.0.0' }}
   GH_TOKEN: ${{ github.token }}
 
 jobs:
@@ -27,7 +27,7 @@ jobs:
         with:
           node-version: 24
       - run: consumers/fetch.sh "$TAG"
-      - run: npm install --no-save ../release/pk-*.tgz typescript@5.9.3 @types/node@24.19.5
+      - run: npm install --no-save ../release/oriel-*.tgz typescript@5.9.3 @types/node@24.19.5
         working-directory: consumers/typescript
       - run: npx tsc && node main.ts
         working-directory: consumers/typescript
@@ -42,7 +42,7 @@ jobs:
           toolchain: "1.99.1"
       - run: consumers/fetch.sh "$TAG"
       # The lock file names the version of the release, which changes with the tag.
-      - run: cargo update --manifest-path consumers/rust/Cargo.toml pk-theme
+      - run: cargo update --manifest-path consumers/rust/Cargo.toml oriel-theme
       - run: cargo run --locked --manifest-path consumers/rust/Cargo.toml
 
   android:
@@ -56,7 +56,7 @@ jobs:
           java-version: 21
       - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
       - run: consumers/fetch.sh "$TAG"
-      - run: ./gradlew -p consumers/android testDebugUnitTest assembleDebug -PpkDesignVersion="${TAG#v}"
+      - run: ./gradlew -p consumers/android testDebugUnitTest assembleDebug -PorielDesignVersion="${TAG#v}"
 
   apple:
     name: Swift

@@ -3,7 +3,7 @@ plugins {
 }
 
 android {
-    namespace = "com.pk.consumer"
+    namespace = "com.oriel.consumer"
     compileSdk = 37
 
     defaultConfig {
@@ -12,6 +12,6 @@ android {
 }
 
 dependencies {
-    implementation("com.pk:pk-design-android:${providers.gradleProperty("pkDesignVersion").get()}")
+    implementation("com.oriel:oriel-design-android:${providers.gradleProperty("orielDesignVersion").get()}")
     testImplementation("junit:junit:4.13.2")
 }
