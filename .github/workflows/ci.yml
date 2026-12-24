@@ -2,10 +2,15 @@ name: CI
 
 on:
   push:
-    branches: [main, "p3/**"]
+    branches: [main]
   pull_request:
   # The release workflow runs the same checks on the tag.
   workflow_call:
+
+# A newer push to a pull request replaces the run of the older one.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: true
 
 permissions:
   contents: read
@@ -65,6 +70,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 21
+      - uses: gradle/actions/setup-gradle@e8fca55a592a1b6a1217db26eec54c8faaf5aceb # v6.5.0
       - run: pnpm install --frozen-lockfile
       - run: pnpm release:dry-run
 
