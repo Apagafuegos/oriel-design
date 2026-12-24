@@ -81,10 +81,20 @@ jobs:
       - run: ./gradlew -p packages/android assembleRelease
 
   apple:
-    name: Apple package
-    runs-on: macos-latest
+    name: Apple package (${{ matrix.system }})
+    # The Macs with Apple's own processors are often all taken, and then GitHub gives up after 15
+    # minutes. A package without code for a processor is the same on both.
+    runs-on: macos-26-intel
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { system: macOS, build: swift build }
+          - {
+              system: iOS,
+              build: 'xcodebuild build -scheme OrielDesign -destination "generic/platform=iOS"',
+            }
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-      - run: swift build --package-path packages/apple
-      - run: xcodebuild build -scheme OrielDesign -destination "generic/platform=iOS"
+      - run: ${{ matrix.build }}
         working-directory: packages/apple
